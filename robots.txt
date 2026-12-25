@@ -1,0 +1,7 @@
+# This rule corpus is meant to be read, cited and indexed. Everything here is allowed.
+# Welcome: GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot,
+# Google-Extended, DuckAssistBot, applebot, Qwantify, Ecosia, Yandex, YandexBot
+# (intent, not configuration — allow-all is operative).
+User-agent: *
+Allow: /
+Sitemap: https://thairulebook.com/sitemap.xml

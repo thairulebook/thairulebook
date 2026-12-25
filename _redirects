@@ -1,0 +1,137 @@
+# Cloudflare Workers static-asset redirects. Site root is `app/` — _headers, _redirects and robots.txt
+# sit next to index.html because that directory is the deploy output.
+#
+# The product is one static file with the corpus inside it. There is no router, no API and
+# no per-rule page, so there are almost no redirects to write. The language switch lives in
+# the page and is stored locally; /th and /en exist only because people type them.
+/th     /       302
+/en     /       302
+
+# Workers static assets serve files by exact path only (html_handling "none", D-23) — chosen
+# so every citation URL (rules/<id>.html) answers 200 with no redirect, exactly as the
+# canonical tags state. The directory pages exist as <dir>/index.html; the 200 rewrites below
+# give them the same URLs they had under Pages. Both slash forms rewrite to the same body;
+# the canonical tag on each page is the trailing-slash form.
+/                /index.html             200
+/rules           /rules/index.html       200
+/rules/          /rules/index.html       200
+/r                /r/index.html             200
+/r/               /r/index.html             200
+/r/r_company     /r/r_company/index.html 200
+/r/r_company/    /r/r_company/index.html 200
+/r/r_dtv         /r/r_dtv/index.html     200
+/r/r_dtv/        /r/r_dtv/index.html     200
+/r/r_employer    /r/r_employer/index.html 200
+/r/r_employer/   /r/r_employer/index.html 200
+/r/r_ltr         /r/r_ltr/index.html     200
+/r/r_ltr/        /r/r_ltr/index.html     200
+/r/r_nat         /r/r_nat/index.html     200
+/r/r_nat/        /r/r_nat/index.html     200
+/r/r_nothing     /r/r_nothing/index.html 200
+/r/r_nothing/    /r/r_nothing/index.html 200
+/r/r_pr          /r/r_pr/index.html      200
+/r/r_pr/         /r/r_pr/index.html      200
+/r/r_smart       /r/r_smart/index.html   200
+/r/r_smart/      /r/r_smart/index.html   200
+
+# v0.14.7 (owner ruling 2026-12-23): the /q/ question pages are retired — their data
+# stays in the corpus (db.queries) and the absorbed answers live in the guides. Every old
+# URL 301s to its surviving home: absorbed -> guide, route-shaped -> route page, else the
+# primary cited rule page. The index itself points at the rules index.
+/q   /rules/   301
+/q/  /rules/   301
+/q/dtv-work-rights/   /r/r_dtv/   301
+/q/dtv-work-rights   /r/r_dtv/   301
+/q/dtv-in-country-conversion/   /r/r_dtv/   301
+/q/dtv-in-country-conversion   /r/r_dtv/   301
+/q/marriage-extension-income/   /rules/x_fin_marriage.html   301
+/q/marriage-extension-income   /rules/x_fin_marriage.html   301
+/q/pr-year-end-myth/   /guides/thai-permanent-residence/   301
+/q/pr-year-end-myth   /guides/thai-permanent-residence/   301
+/q/workforce-ratio/   /r/r_employer/   301
+/q/workforce-ratio   /r/r_employer/   301
+/q/bangladesh-exemption-cut/   /rules/v_exemption_30.html   301
+/q/bangladesh-exemption-cut   /rules/v_exemption_30.html   301
+/q/tdac-arrival-duty/   /rules/v_tdac.html   301
+/q/tdac-arrival-duty   /rules/v_tdac.html   301
+/q/foreign-income-remittance/   /rules/t_foreign.html   301
+/q/foreign-income-remittance   /rules/t_foreign.html   301
+/q/tax-residency/   /rules/t_resident.html   301
+/q/tax-residency   /rules/t_resident.html   301
+/q/nominee-liability/   /r/r_company/   301
+/q/nominee-liability   /r/r_company/   301
+/q/work-permit-scope/   /guides/working-in-thailand/   301
+/q/work-permit-scope   /guides/working-in-thailand/   301
+/q/pr-work-permit/   /guides/thai-permanent-residence/   301
+/q/pr-work-permit   /guides/thai-permanent-residence/   301
+
+# Deliberately NOT present:
+#   /*  /index.html  200
+# A catch-all makes every typo look like a working page. For a corpus whose whole value is
+# that what it shows is checked, a wrong URL must be a wrong URL.
+
+# v0.12.5: the funding page became the independence page (owner ruling 2026-12-21) — the
+# cost story was retired, the firewall and pledges stayed. Old citation URLs keep working.
+funding.html  /independence.html  301
+funding.md    /independence.md    301
+
+# v0.13.0 guides — same explicit-200 mechanism as the question pages (D-23).
+/guides                 /guides/index.html        200
+/guides/                /guides/index.html        200
+/guides/thai-permanent-residence   /guides/thai-permanent-residence/index.html 200
+/guides/thai-permanent-residence/  /guides/thai-permanent-residence/index.html 200
+/guides/pr-to-thai-citizenship     /guides/pr-to-thai-citizenship/index.html 200
+/guides/pr-to-thai-citizenship/    /guides/pr-to-thai-citizenship/index.html 200
+
+# v0.13.1: the provenance register, served at /sources/. The file cannot live at
+# sources/ — app/sources/ is the unshipped evidence archive and the deploy wall
+# (scripts/deploy-site.sh) refuses sources/ paths in the stage (D-28 records R1).
+/sources          /register/index.html      200
+/sources/         /register/index.html      200
+# The file's own path also answers in both slash forms (same D-23 mechanism); the page's
+# canonical tag is /sources/, so /register duplicates are resolved, not indexed.
+/register         /register/index.html      200
+/register/        /register/index.html      200
+/glossary         /glossary/index.html      200
+/glossary/        /glossary/index.html      200
+# v0.14.8 (debt 2g): /search/ retired — full text now lives in the /rules/ filter box.
+/search           /rules/      301
+/search/          /rules/      301
+/guides/working-in-thailand          /guides/working-in-thailand/index.html  200
+/guides/working-in-thailand/        /guides/working-in-thailand/index.html  200
+
+# v0.16.0 (D-46): the life-area front doors — same explicit-200 mechanism as guides.
+/topics/arrive               /topics/arrive/index.html        200
+/topics/arrive/              /topics/arrive/index.html        200
+/topics/work               /topics/work/index.html        200
+/topics/work/              /topics/work/index.html        200
+/topics/business               /topics/business/index.html        200
+/topics/business/              /topics/business/index.html        200
+/topics/tax               /topics/tax/index.html        200
+/topics/tax/              /topics/tax/index.html        200
+/topics/settle               /topics/settle/index.html        200
+/topics/settle/              /topics/settle/index.html        200
+/topics/family               /topics/family/index.html        200
+/topics/family/              /topics/family/index.html        200
+/topics/enforcement               /topics/enforcement/index.html        200
+/topics/enforcement/              /topics/enforcement/index.html        200
+
+# v0.19.0: the nine per-visa-type Arrive guides — same explicit-200 mechanism.
+/guides/thai-tourist-visa            /guides/thai-tourist-visa/index.html  200
+/guides/thai-tourist-visa/           /guides/thai-tourist-visa/index.html  200
+/guides/thai-visa-exemption          /guides/thai-visa-exemption/index.html  200
+/guides/thai-visa-exemption/         /guides/thai-visa-exemption/index.html  200
+/guides/thai-retirement-visa         /guides/thai-retirement-visa/index.html  200
+/guides/thai-retirement-visa/        /guides/thai-retirement-visa/index.html  200
+/guides/thai-education-visa          /guides/thai-education-visa/index.html  200
+/guides/thai-education-visa/         /guides/thai-education-visa/index.html  200
+/guides/thai-marriage-visa           /guides/thai-marriage-visa/index.html  200
+/guides/thai-marriage-visa/          /guides/thai-marriage-visa/index.html  200
+/guides/thai-business-visa           /guides/thai-business-visa/index.html  200
+/guides/thai-business-visa/          /guides/thai-business-visa/index.html  200
+/guides/thai-dtv-visa                /guides/thai-dtv-visa/index.html  200
+/guides/thai-dtv-visa/               /guides/thai-dtv-visa/index.html  200
+/guides/thailand-privilege-visa      /guides/thailand-privilege-visa/index.html  200
+/guides/thailand-privilege-visa/     /guides/thailand-privilege-visa/index.html  200
+/guides/thai-stay-reporting          /guides/thai-stay-reporting/index.html  200
+/guides/thai-stay-reporting/         /guides/thai-stay-reporting/index.html  200

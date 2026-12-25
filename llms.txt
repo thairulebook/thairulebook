@@ -1,0 +1,62 @@
+# thairulebook
+
+> Rule-level, source-dated reference on Thai status, work and tax rules — not legal advice. Source bytes are retained and re-hashed.
+
+Rule corpus version 0.19.0, researched 2026-12-23.
+Status vocabulary: published (primary text read), discretionary (official judgement), unverified (reported, not seen at source), negative (documented absence — silence is not permission).
+
+## Language
+
+- English is primary; every page's default render is English.
+- Every rule and guide page carries its Thai translation inline on the same URL, as elements tagged `lang="th"` beside their English twins.
+- Thai is machine-translated and not every part has been reviewed by a professional; English governs.
+- The per-rule markdown twins include the Thai statement; /dataset/rules.json ships every `*_th` field.
+
+## Register
+
+- [Source register](/sources/): every cited document with publisher, tier, dates and digest
+- [Register markdown](/sources.md): the same register with full SHA-256 digests
+
+## Glossary
+
+- [Glossary](/glossary/): every term the rule corpus uses, with its Thai form
+- [Glossary markdown](/glossary.md)
+
+## Topics
+
+- [Arrive & stay](/topics/arrive/): Visa exemption, the TDAC arrival card, the e-Visa channel, DTV terms and extensions — Thai visa rules plus a short guide for each visa type.
+- [Work](/topics/work/): What counts as work, permit penalties for worker and employer, salary bands by nationality and the SMART visa thresholds.
+- [Run a business](/topics/business/): Thai-to-foreigner ratios, paid-up capital, permit fees, nominee exposure and sole proprietorships — rules for running a business.
+- [Pay tax](/topics/tax/): Residency at 180 days, rate bands, filing thresholds, VAT registration and the remittance rule — how income is taxed in Thailand.
+- [Settle permanently](/topics/settle/): PR quotas, the three-year gate, fees, re-entry, and the naturalisation path — permanent residence and Thai citizenship.
+- [Bring family](/topics/family/): The marriage extension's income floor, its work limits, marriage duration for citizenship and DTV dependants.
+- [When it goes wrong](/topics/enforcement/): Fines and removal for unlicensed work, the two-year bar, and how files fail — what the enforcement side of the corpus holds.
+
+## Guides
+
+- [How Thai permanent residence actually works](/guides/thai-permanent-residence/): Can you file, where and when, the documents by category, the interview, the pending years and the fees — every claim cited to its dated rule.
+- [From PR to Thai citizenship](/guides/pr-to-thai-citizenship/): The naturalisation conditions after permanent residence — the eligibility checklist, the police desks that take the file, section 11(4), the income floors, the 475- and 730-day waits and the Minister’s discretion.
+- [Working in Thailand — the permit, the definition, the price](/guides/working-in-thailand/): A ten-second self-check first — does your activity count as work, does your stay allow it, can you apply — then the permit definition, the employer route, the scope, and what each wrong step costs, every number cited to its dated rule.
+- [Thailand Tourist Visa (TR): What You Need and What It Costs](/guides/thai-tourist-visa/): The tourist visa is the fallback for passports the exemption no longer covers — this page gives the five-paper document list, the 1,000-baht fee, the apply-from-outside rule and the arrival card, each number tied to its dated rule.
+- [Entering Thailand Without a Visa: The 30-Day Exemption, Explained](/guides/thai-visa-exemption/): No visa to apply for, but real limits since September 2026 — the 30-day cap, the near-dead visa-on-arrival list, the land-entry counter and the arrival card that exemption does not waive, every claim dated.
+- [Thailand Retirement Visa: O-A and O-X Requirements Compared](/guides/thai-retirement-visa/): Two portal lanes for applicants aged 50 or older — the one-year O-A on 65,000 baht a month or 800,000 in bank, the five-plus-five O-X on 3,000,000 — with each document list quoted from the dated portal record.
+- [Thailand Education (ED) Visa: Which Code, Which Documents](/guides/thai-education-visa/): The portal splits study into five education codes and each one carries its own paper trail — this page maps the codes, lists the enrollment, money and ministry documents, and names what the record does not answer.
+- [Thailand Marriage Visa (Non-O): Entering on a Thai-Spouse File](/guides/thai-marriage-visa/): The portal's family lane for staying with Thai family more than 60 days, its four-document roster, and the two different money tests — the one the embassy applies and the wider one Immigration applies to the extension.
+- [Thailand Non-B Visa: Meetings, Business, and Taking a Job](/guides/thai-business-visa/): One portal code covers two very different stays — the business visit and employment — and the lists differ in exactly one document, the labour-side paper, with the permit run as its own separate filing.
+- [Thailand DTV: What the 5-Year Visa Requires](/guides/thai-dtv-visa/): The Destination Thailand Visa in one screen: five years of multiple entries at 180 days a go, the two portal strands and their documents, and the two conversion traps that trip holders up.
+- [Thailand Privilege Visa: Membership Tiers and the Entry Paper](/guides/thailand-privilege-visa/): The paid-membership route to a long stay — the five tiers and their prices as published, the certification letter with its ninety-day clock, and the one thing membership never buys.
+- [Thailand's Four Stay Clocks: TDAC, TM.30, the 90-Day Report, Re-Entry](/guides/thai-stay-reporting/): Four filings people constantly swap — who owes which one, on what deadline, and what each miss costs — from the arrival card you file yourself to the residence report your hotel files for you.
+
+## Data
+
+- [Rule corpus JSON](/dataset/rules.json): every rule with citation and provenance fields
+- [Evidence manifest](/dataset/MANIFEST.json): retained source bytes, digests, retrieval dates
+- [Rule texts](/rules/): per-rule markdown at /rules/<rule-id>.md, grouped by topic and by the status routes the corpus models
+
+## Corrections
+
+Corrections are published publicly with dates; the rule corpus reverses its own errors rather than editing silently.
+
+## Independence
+
+The editorial firewall, corrections intake and the site's pledges: /independence.html

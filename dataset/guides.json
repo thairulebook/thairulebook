@@ -1,0 +1,1032 @@
+{
+  "meta": {
+    "name": "thairulebook guides corpus",
+    "corpus_version": "0.19.0",
+    "generated": "2026-12-19",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"thairulebook rule corpus\", https://thairulebook.com/dataset/guides.json",
+    "disclaimer": "Not legal advice. Every rule carries its instrument, its retrieval date and a status flag. Rules flagged unverified or discretionary are rendered as such and are never presented as settled."
+  },
+  "areas": [
+    {
+      "id": "arrive",
+      "nav": "Arrive",
+      "nav_th": "เข้าเมือง",
+      "title": "Arrive & stay",
+      "title_th": "เข้าเมืองและพำนัก",
+      "seo": "Thai visa and entry rules",
+      "blurb": "Visa exemption, the TDAC arrival card, the e-Visa channel, DTV terms and extensions — Thai visa rules plus a short guide for each visa type.",
+      "blurb_th": "การยกเว้นวีซ่า บัตร TDAC เมื่อเดินทางเข้า ช่องทางวีซ่าอิเล็กทรอนิกส์ เงื่อนไข DTV และการต่อวีซ่า รวมกฎวีซ่าไทยและคู่มือสั้น ๆ ทีละประเภทวีซ่า",
+      "state": "guides",
+      "topics": [
+        "visa",
+        "imm"
+      ]
+    },
+    {
+      "id": "work",
+      "nav": "Work",
+      "nav_th": "ทำงาน",
+      "title": "Work",
+      "title_th": "การทำงาน",
+      "seo": "Thailand work permit rules",
+      "blurb": "What counts as work, permit penalties for worker and employer, salary bands by nationality and the SMART visa thresholds.",
+      "blurb_th": "ลักษณะงานที่นับว่าเป็นการทำงาน โทษค่าปรับเรื่องใบอนุญาตทำงานทั้งฝ่ายลูกจ้างและนายจ้าง เกณฑ์เงินเดือนตามสัญชาติ และเงื่อนไขเงินเดือนของวีซ่า SMART",
+      "state": "guides",
+      "topics": [
+        "work"
+      ]
+    },
+    {
+      "id": "business",
+      "nav": "Business",
+      "nav_th": "ธุรกิจ",
+      "title": "Run a business",
+      "title_th": "ดำเนินธุรกิจ",
+      "seo": "Foreign business and company rules",
+      "blurb": "Thai-to-foreigner ratios, paid-up capital, permit fees, nominee exposure and sole proprietorships — rules for running a business.",
+      "blurb_th": "สัดส่วนคนไทยต่อคนต่างด้าว ทุนจดทะเบียนที่ชำระแล้ว ค่าธรรมเนียมใบอนุญาตทำงาน ความเสี่ยงจากการถือหุ้นแทน และกิจการเฉพาะตัว รวมกฎการดำเนินธุรกิจในไทย",
+      "state": "rules",
+      "topics": [
+        "company"
+      ]
+    },
+    {
+      "id": "tax",
+      "nav": "Tax",
+      "nav_th": "ภาษี",
+      "title": "Pay tax",
+      "title_th": "เสียภาษี",
+      "seo": "Thai tax rules for residents",
+      "blurb": "Residency at 180 days, rate bands, filing thresholds, VAT registration and the remittance rule — how income is taxed in Thailand.",
+      "blurb_th": "ความเป็นผู้อยู่อาศัยเมื่ออยู่ครบ 180 วัน ช่วงอัตราภาษี เกณฑ์การยื่นแบบ ภาษีมูลค่าเพิ่ม และการนำเงินได้เข้าประเทศ รวมถึงหลักการจัดเก็บภาษีเงินได้ในไทย",
+      "state": "rules",
+      "topics": [
+        "tax"
+      ]
+    },
+    {
+      "id": "settle",
+      "nav": "Settle",
+      "nav_th": "พำนักถาวร",
+      "title": "Settle permanently",
+      "title_th": "พำนักถาวร",
+      "seo": "Permanent residence and citizenship",
+      "blurb": "PR quotas, the three-year gate, fees, re-entry, and the naturalisation path — permanent residence and Thai citizenship.",
+      "blurb_th": "โควตา PR เงื่อนไขสามปี ค่าธรรมเนียม สิทธิกลับเข้าประเทศ และเส้นทางแปลงสัญชาติสำหรับถิ่นที่อยู่ถาวรและสัญชาติไทย",
+      "state": "guides",
+      "topics": [
+        "pr",
+        "nat",
+        "nationality"
+      ]
+    },
+    {
+      "id": "family",
+      "nav": "Family",
+      "nav_th": "ครอบครัว",
+      "title": "Bring family",
+      "title_th": "พาครอบครัวมา",
+      "seo": "Marriage and dependant visa rules",
+      "blurb": "The marriage extension's income floor, its work limits, marriage duration for citizenship and DTV dependants.",
+      "blurb_th": "เกณฑ์รายได้ขั้นต่ำของการต่อวีซ่าคู่สมรส ข้อจำกัดด้านการทำงาน ระยะเวลาสมรสเพื่อการแปลงสัญชาติ และผู้ติดตามตามวีซ่า DTV",
+      "state": "rules",
+      "rule_ids": [
+        "n_marriage_dur",
+        "x_fin_marriage",
+        "w_marriage_no_right"
+      ]
+    },
+    {
+      "id": "enforcement",
+      "nav": "Penalties",
+      "nav_th": "ค่าปรับ",
+      "title": "When it goes wrong",
+      "title_th": "เมื่อมีปัญหา",
+      "seo": "Penalties and enforcement rules",
+      "blurb": "Fines and removal for unlicensed work, the two-year bar, and how files fail — what the enforcement side of the corpus holds.",
+      "blurb_th": "ค่าปรับและการเนรเทศเมื่อทำงานไม่มีใบอนุญาต ข้อห้ามกลับเข้าประเทศสองปี และเหตุผลที่เอกสารไม่ผ่าน ซึ่งครอบคลุมในหมวดการบังคับใช้ของคลังข้อมูลกฎ",
+      "state": "rules",
+      "topics": [
+        "enforcement"
+      ]
+    },
+    {
+      "id": "banking",
+      "title": "Money & banking",
+      "title_th": "การเงินและธนาคาร",
+      "state": "not-covered",
+      "note": "planned vertical — D-17 roadmap"
+    },
+    {
+      "id": "property",
+      "title": "Property",
+      "title_th": "อสังหาริมทรัพย์",
+      "state": "not-covered",
+      "note": "planned vertical — D-17 roadmap"
+    },
+    {
+      "id": "vehicles",
+      "title": "Vehicles",
+      "title_th": "ยานพาหนะ",
+      "state": "not-covered",
+      "note": "planned vertical — D-17 roadmap"
+    }
+  ],
+  "guides": [
+    {
+      "id": "thai-permanent-residence",
+      "area": "settle",
+      "title": "How Thai permanent residence actually works",
+      "summary": "Can you file, where and when, the documents by category, the interview, the pending years and the fees — every claim cited to its dated rule.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_pr"
+      ],
+      "sources": [
+        "s_pr_quota2569",
+        "s_pr_crit2546",
+        "s_imm_fees",
+        "s_nat_act",
+        "s_pr_docs2567",
+        "s_pr_angthong",
+        "s_tceb",
+        "s_imm_act2522"
+      ],
+      "sections": [
+        {
+          "id": "can-you-file",
+          "heading": "Can you file this year?",
+          "kind": "checklist",
+          "body": "- **Three years of annual extensions of stay** — the ordinary yearly stamps, counted to the day the application is lodged [[pr_gate3y]] (verified 2026-12-19)\n- **Non-immigrant entry, not tourist** — the passport must carry a temporary-stay (non-immigrant) visa stamp; the extension record is built on top of that class [[pr_visa_class]] (verified 2026-12-25)\n- **Work category: permit and income** — a Thai work permit held at least 3 years to the filing date, at least 1 year of it at the sponsoring company, and either average income of 80,000 baht a month or personal income tax paid from 100,000 baht upward, for at least 2 consecutive years [[pr_income_work]] (verified 2026-12-25)\n- **Work category, executive variant** — a chairman or director of a Thai-registered company with capital of at least 10 million baht and signing authority, in office at least 1 year, earning at least 50,000 baht a month for 2 consecutive years with correct tax records, in a business type of economic benefit [[pr_income_exec]] (verified 2026-12-25)\n- **Spouse category: marriage and supporter** — registered marriage of at least 2 years with children together (a government hospital certificate if childlessness has a medical cause; failing both, 5 registered years), and a supporter with average income of at least 30,000 baht a month for 2 consecutive years, with correct tax records [[pr_income_family]] (verified 2026-12-25)\n- **A place inside the year's ceiling** — 100 places per nationality and 50 for stateless persons, and a filing date inside the announced window; the window opens each spring with that year's opening announcement [[pr_quota]] (verified 2026-12-23)\n- **The right desk, in person** — the permanent-residence desk at the Government Center on Chaengwattana in Bangkok, or the immigration office of the province where you live [[pr_filing_place]] (verified 2026-12-25)\n\n**Every bullet is a gate, none is a promise.** Clear them all and the decision still sits above the desk — with the Immigration Committee, subject to the Minister's approval [[pr_interview]] (verified 2026-12-19).",
+          "heading_th": "ยื่นได้ไหมในปีนี้?",
+          "body_th": "- [[pr_gate3y]] — **การอยู่ต่อรายปีครบ 3 ปี** ตราประทับรายปีที่เป็นการต่ออายุตามปกติ ซึ่งนับไปจนถึงวันยื่นคำขอจริง (ตรวจสอบแล้ว 2026-12-19)\n- [[pr_visa_class]] — **ประเภทตรวจลงตราต้องเป็นคนอยู่ชั่วคราว ไม่ใช่ประเภทท่องเที่ยว** หนังสือเดินทางต้องมีตราตรวจลงตราประเภทคนอยู่ชั่วคราว และประวัติการอยู่ต่อรายปีนับ 3 ปีก็ตั้งอยู่บนฐานประเภทนี้ (ตรวจสอบแล้ว 2026-12-25)\n- [[pr_income_work]] — **หมวดการทำงาน: เกณฑ์ใบอนุญาตและรายได้** ถือใบอนุญาตทำงานในไทยไม่น้อยกว่า 3 ปีนับถึงวันยื่น ทำงานในบริษัทที่ยื่นคำขอมาแล้วไม่น้อยกว่า 1 ปี และมีรายได้เฉลี่ยไม่น้อยกว่าเดือนละ 80,000 บาท หรือเสียภาษีเงินได้บุคคลธรรมดาตั้งแต่ 100,000 บาทขึ้นไป เป็นเวลาไม่น้อยกว่า 2 ปีติดต่อกัน (ตรวจสอบแล้ว 2026-12-25)\n- [[pr_income_exec]] — **ทางเลือกผู้บริหารของหมวดการทำงาน** ประธานกรรมการหรือกรรมการของนิติบุคคลที่จดทะเบียนในไทย ทุนจดทะเบียนไม่น้อยกว่า 10 ล้านบาท มีอำนาจลงนามผูกพันบริษัท ดำรงตำแหน่งมาแล้วไม่น้อยกว่า 1 ปี มีรายได้เฉลี่ยไม่น้อยกว่าเดือนละ 50,000 บาท ติดต่อกันไม่น้อยกว่า 2 ปี พร้อมหลักฐานการเสียภาษีที่ถูกต้อง และกิจการอยู่ในประเภทที่เป็นประโยชน์ต่อเศรษฐกิจ (ตรวจสอบแล้ว 2026-12-25)\n- [[pr_income_family]] — **หมวดคู่สมรส: เกณฑ์การสมรสและผู้อุปการะ** จดทะเบียนสมรสโดยชอบด้วยกฎหมายไม่น้อยกว่า 2 ปีและมีบุตรด้วยกันจริง ถ้ามีบุตรไม่ได้ต้องมีใบรับรองแพทย์จากโรงพยาบาลของรัฐแสดงเหตุผล หากไม่มีทั้งสองอย่างต้องจดทะเบียนครบ 5 ปี และต้องมีผู้อุปการะที่มีรายได้เฉลี่ยไม่น้อยกว่าเดือนละ 30,000 บาท ติดต่อกันไม่น้อยกว่า 2 ปี พร้อมหลักฐานการเสียภาษีโดยถูกต้อง (ตรวจสอบแล้ว 2026-12-25)\n- [[pr_quota]] — **ที่ว่างใต้เพดานของปี** สัญชาติละ 100 คน ผู้ไร้สัญชาติ 50 คน และวันยื่นต้องอยู่ภายในรอบเวลาที่ประกาศ ซึ่งเปิดพร้อมประกาศเปิดรับของแต่ละปีในฤดูใบไม้ผลิ (ตรวจสอบแล้ว 2026-12-23)\n- [[pr_filing_place]] — **ช่องยื่นที่ถูกต้อง ยื่นด้วยตนเอง** งานขอมีถิ่นที่อยู่ที่ศูนย์ราชการแจ้งวัฒนะในกรุงเทพฯ หรือสำนักงานตรวจคนเข้าเมืองประจำจังหวัดที่ตนอยู่ (ตรวจสอบแล้ว 2026-12-25)\n\n[[pr_interview]] — **ทุกข้อคือด่าน ไม่ใช่คำสัญญา** ผ่านครบทุกข้อ คำวินิจฉัยก็ยังอยู่เหนือโต๊ะบริการ อยู่ที่คณะกรรมการพิจารณาคนเข้าเมือง ซึ่งต้องได้รับความเห็นชอบจากรัฐมนตรีด้วย (ตรวจสอบแล้ว 2026-12-19)"
+        },
+        {
+          "id": "where-and-when",
+          "heading": "Where and when to file",
+          "kind": "prose",
+          "body": "**Bangkok files at one desk.** The permanent-residence section of Sub-Division 1, Immigration Division 1, sits at the Government Center on Chaengwattana Road: building B, second floor, south side [[pr_filing_place]] (verified 2026-12-25).\n\n**Upcountry files closer to home.** In the provinces, the application is lodged at the immigration office of the province where you live; where a province has none, at the nearest one [[pr_filing_place]] (verified 2026-12-25).\n\n**Once a year, inside the announced window.** The window opens with the year's opening announcement, which comes each spring: the 2026 announcement issued 26 February and the window opened 9 March, closing 3 April 2026 [[pr_quota]] (verified 2026-12-23). The corpus records no fixed opening date for any later year: the next announcement is itself the signal to file, so watch for it rather than for a calendar date. A file that misses the window loses no queue position, because there is no queue; it waits for the next announcement.\n\n**Venue facts age faster than law text.** The address above was read off the current opening announcement (quota year B.E. 2568, issued February 2026) on 2026-12-25 [[pr_filing_place]] (verified 2026-12-25), and it is re-checked every quota year. If your office has moved, the year's announcement is the authority, not this page.",
+          "heading_th": "ยื่นที่ไหน และเมื่อไร",
+          "body_th": "**ในกรุงเทพฯ มีที่ยื่นแห่งเดียว** กองกำกับการ 1 กองบังคับการตรวจคนเข้าเมือง 1 (งานขอมีถิ่นที่อยู่) อยู่ที่ศูนย์ราชการฯ ถนนแจ้งวัฒนะ อาคารรัฐประศาสนภักดี ชั้น 2 ด้านทิศใต้ [[pr_filing_place]] (ตรวจสอบแล้ว 2026-12-25)\n\n**ในส่วนภูมิภาคนยื่นใกล้บ้านกว่านั้น** ในต่างจังหวัดให้ยื่น ณ ที่ทำการตรวจคนเข้าเมืองในท้องที่ที่ตนอยู่ ถ้าท้องที่นั้นไม่มีที่ทำการฯ ให้ยื่นที่ทำการฯ ที่ใกล้เคียงที่สุด [[pr_filing_place]] (ตรวจสอบแล้ว 2026-12-25)\n\n**ยื่นปีละครั้ง ภายในรอบเวลาที่ประกาศ** รอบยื่นเปิดพร้อมประกาศเปิดรับของแต่ละปี ซึ่งออกมาทุกฤดูใบไม้ผลิ: ประกาศปี 2026 ออกเมื่อ 26 กุมภาพันธ์ รอบยื่นเปิด 9 มีนาคมและปิด 3 เมษายน 2026 [[pr_quota]] (ตรวจสอบแล้ว 2026-12-23) สารบบไม่มีวันเปิดตายตัวสำหรับปีถัดไป: ประกาศรอบใหม่คือสัญญาณให้ยื่นเอง จึงต้องจับตาดูประกาศ ไม่ใช่รอวันในปฏิทิน แฟ้มที่ยื่นไม่ทันไม่ได้เสียตำแหน่งในคิว เพราะคิวไม่มีอยู่จริง เพียงต้องรอประกาศรอบถัดไป\n\n**ข้อมูลสถานที่เก่าเร็วกว่าตัวบทกฎหมาย** ที่อยู่ข้างบนอ่านจากประกาศเปิดรับประจำปี พ.ศ. 2568 (ออกเมื่อ 26 กุมภาพันธ์ 2569) ตรวจล่าสุด 2026-12-25 [[pr_filing_place]] (ตรวจสอบแล้ว 2026-12-25) และจะตรวจใหม่ทุกปีโควตา ถ้าสำนักงานย้ายที่ ประกาศของปีนั้นคือสิ่งที่ต้องเชื่อ ไม่ใช่หน้านี้"
+        },
+        {
+          "id": "what-pr-is",
+          "heading": "What permanent residence actually is",
+          "kind": "prose",
+          "body": "**There is a ceiling, and there is no line to join.** Each spring the Minister of Interior announces the year's permanent-residence places: for the B.E. 2568 quota year, announced February 2026, **100 places per nationality** and **50 for stateless persons** — the same for every passport, no per-country breakdown published anywhere [[pr_quota]] (verified 2026-12-23). **Waiting earns nothing:** the ceiling resets each spring, unused places are not carried forward, and the published text says nothing about queue positions, priority lists, or any ranking — there are none [[pr_quota]] (verified 2026-12-23).\n\n**Getting to the window is a test counted rather than bought: three years** of annual extensions of stay, counted to the filing date [[pr_gate3y]] (verified 2026-12-19) — the ordinary yearly stamps any long-staying resident collects, which the office reads up to the day the application is lodged.\n\n**Three filing categories** are commonly quoted: investment, work or expertise, and family — marriage to a Thai national, or a head of family sponsoring a Thai child. The category changes the document list and the income test [[pr_income_work]] [[pr_income_family]] (verified 2026-12-25), not the arithmetic; the three-year extension gate and the ceiling apply inside every one of them [[pr_fees]] (verified 2026-12-19).\n\n**Two dates frame every permanent-residence story:** the spring announcement that sets the year's ceiling, and the filing date that ends the count of the extension record [[pr_quota]] [[pr_gate3y]] (verified 2026-12-23 and 2026-12-19). Everything else in this guide — the documents, the interview, the fees, the waiting years — sits between them, and both are published in advance. If you ticked every bullet in the checklist above, the rest of this page is the path between those two dates.",
+          "heading_th": "ถิ่นที่อยู่ถาวรคืออะไรจริง ๆ",
+          "body_th": "**มีเพดาน แต่ไม่มีแถวคอยให้เข้าคิวรอ** รัฐมนตรีว่าการกระทรวงมหาดไทยประกาศจำนวนถิ่นที่อยู่ถาวรประจำปีทุกฤดูใบไม้ผลิ: สำหรับปี B.E. 2568 ที่ประกาศเดือนกุมภาพันธ์ 2026 คือสัญชาติละ **100 คน** และผู้ไร้สัญชาติ **50 คน** — เท่ากันทุกหนังสือเดินทาง ไม่มีตัวเลขแยกรายสัญชาติประกาศอยู่ที่ใด [[pr_quota]] (ตรวจสอบแล้ว 2026-12-23) **การนั่งรอไม่สะสมสิทธิใด ๆ** เพดานตั้งใหม่ทุกฤดูใบไม้ผลิ โควตาที่ใช้ไม่หมดไม่ยกไปปีถัดไป และตัวบทประกาศไม่พูดถึงลำดับคิว บัญชีความสำคัญ หรือการจัดอันดับใดเลย — ของเหล่านั้นไม่มี [[pr_quota]] (ตรวจสอบแล้ว 2026-12-23)\n\n**กว่าจะถึงรอบยื่นคือด่านที่นับด้วยเวลา ไม่ได้ซื้อด้วยเงิน: การอยู่ต่อแบบรายปีครบ 3 ปี** นับถึงวันที่ยื่นคำขอ [[pr_gate3y]] (ตรวจสอบแล้ว 2026-12-19) ตราประทับรายปีที่ผู้พำนักระยะยาวได้เป็นปกติ และสำนักงานอ่านประวัติตราประทับเหล่านี้ไปจนถึงวันยื่นเรื่องจริง\n\n**หมวดที่ยื่นได้มีสามกลุ่ม** ที่มักถูกอ้างถึง: การลงทุน งานหรือความเชี่ยวชาญ และครอบครัว — ได้แก่การสมรสกับคนสัญชาติไทย หรือการเป็นหัวหน้าครอบครัวที่อุปการะบุตรสัญชาติไทย สิ่งที่หมวดเปลี่ยนคือรายการเอกสารและเกณฑ์เรื่องรายได้ [[pr_income_work]] [[pr_income_family]] (ตรวจสอบแล้ว 2026-12-25) ส่วนเกณฑ์การอยู่ต่อรายปีครบ 3 ปีกับเพดานโควตาใช้เหมือนกันทุกหมวด [[pr_fees]] (ตรวจสอบแล้ว 2026-12-19)\n\n**วันสองวันกำหนดเรื่องถิ่นที่อยู่ถาวรทุกเรื่อง:** วันประกาศฤดูใบไม้ผลิที่ตรึงเพดานของปี กับวันยื่นคำขอที่ปิดการนับประวัติการอยู่ต่อ [[pr_quota]] [[pr_gate3y]] (ตรวจสอบแล้ว 2026-12-23 และ 2026-12-19) เนื้อหาที่เหลือของคู่มือนี้ — เอกสาร การสัมภาษณ์ ค่าธรรมเนียม ปีแห่งการรอ — ล้วนเกิดไประหว่างสองวันนั้น และทั้งสองวันประกาศล่วงหน้า ถ้าคุณติ๊กถูกทุกข้อในรายการข้างต้น เส้นทางที่เหลือในคู่มือนี้คือขั้นระหว่างสองวันนั้นเอง"
+        },
+        {
+          "id": "quota-window",
+          "heading": "The annual window and the two clocks",
+          "kind": "prose",
+          "body": "**Outside the announced window there is nothing to file into.** The B.E. 2568 announcement paired the 100/50 quota with a window running 9 March to 3 April 2026, which the corpus records as closed [[pr_quota]] (verified 2026-12-23). A file that misses the window is not displaced within the year; it simply waits for the next announcement.\n\n**The certificate starts a longer clock.** Naturalisation counts its five-year domicile period from the residence certificate, not from arrival in Thailand [[pr_clock]] (verified 2026-11-27). The published wording counts from the certificate itself, an alien identity document, or a house-registration record — and the years accumulated on extension stamps before the certificate issues are not domicile years at all.\n\n**So the order is fixed by the instruments:**\n\n- the extension record that clears the **three-year extension gate** [[pr_gate3y]] (verified 2026-12-19)\n- the window whose quota admits the application\n- the certificate, from which the **five-year count** begins\n\nPermanent residence arrives inside that sequence and does not end it: the citizenship path is the companion guide's subject, and it starts by reading the very same certificate.\n\n**Missing a window costs a year, not progress.** The gate is counted to the filing date [[pr_gate3y]] (verified 2026-12-19) — the waiting year neither erodes a finished record nor advances an unfinished one; the published rule fixes the counting method and says nothing about the years between windows. And the certificate closes the annual-extension cycle while opening the domicile count [[pr_clock]] (verified 2026-11-27): it deserves more attention than a receipt.",
+          "heading_th": "รอบยื่นประจำปี กับนาฬิกาอีกเรือน",
+          "body_th": "**นอกช่วงที่ประกาศไว้ ไม่มีอะไรให้ยื่น** ประกาศปี B.E. 2568 จับคู่เพดาน 100/50 คนไว้กับช่วงยื่น 9 มีนาคมถึง 3 เมษายน 2026 ซึ่งสารบบบันทึกไว้ว่าปิดแล้ว [[pr_quota]] (ตรวจสอบแล้ว 2026-12-23) แฟ้มที่ยื่นไม่ทันไม่ได้เสียตำแหน่งภายในปี เพียงต้องรอประกาศรอบถัดไป\n\n**ใบสำคัญฯ เริ่มนาฬิกาอีกเรือนที่ยาวกว่า** การแปลงสัญชาตินับระยะเวลาภูมิลำเนา 5 ปีตั้งแต่วันในใบสำคัญฯ ไม่ใช่ตั้งแต่วันแรกที่เดินทางเข้าประเทศ [[pr_clock]] (ตรวจสอบแล้ว 2026-11-27) ถ้อยคำที่ประกาศไว้ระบุต้นทางของการนับสามแบบ คือตัวใบสำคัญฯ ใบสำคัญประจำตัวคนต่างด้าว หรือหลักฐานทางทะเบียนราษฎร — และปีที่สะสมจากตราประทับอยู่ต่อก่อนใบสำคัญฯ ออก ไม่นับเป็นปีภูมิลำเนาในความหมายนี้เลย\n\n**ลำดับจึงตายตัวตามตัวเอกสาร:**\n\n- ประวัติอยู่ต่อที่ผ่าน**เกณฑ์การอยู่ต่อรายปีครบ 3 ปี** [[pr_gate3y]] (ตรวจสอบแล้ว 2026-12-19)\n- รอบยื่นที่โควตาเปิดรับคำขอ\n- ใบสำคัญฯ ซึ่ง**การนับ 5 ปี**เริ่มขึ้น\n\nถิ่นที่อยู่ถาวรเกิดในลำดับนี้ แต่ไม่ได้ปิดทุกอย่างไว้ตรงนี้ เส้นทางสู่สัญชาติเป็นเนื้อหาของคู่มือคู่กัน และเริ่มจากการอ่านใบสำคัญฯ ฉบับเดียวกันนั้น\n\n**การพลาดรอบหนึ่งเสียหนึ่งปี ไม่ได้เสียความคืบหน้า** เพราะเกณฑ์การอยู่ต่อรายปี 3 ปีนับถึงวันยื่น [[pr_gate3y]] (ตรวจสอบแล้ว 2026-12-19) ปีที่รอไปจึงไม่กัดกร่อนบันทึกที่ครบแล้ว และไม่เลื่อนบันทึกที่ยังไม่ครบ — ตัวบทกำหนดวิธีนับไว้ชัด แต่ไม่พูดอะไรถึงปีระหว่างรอบเลย และตัวใบสำคัญฯ เองก็ปิดวงจรการอยู่ต่อรายปีพร้อมเปิดการนับภูมิลำเนาในตัว [[pr_clock]] (ตรวจสอบแล้ว 2026-11-27): เอกสารแผ่นนี้ควรได้รับความสนใจมากกว่าใบเสร็จรับเงิน"
+        },
+        {
+          "id": "documents",
+          "heading": "The documents, by category",
+          "kind": "checklist",
+          "body": "**The employment category carries the longest list** [[pr_docs_work]] (list verified 2026-12-25):\n\n- **A government-hospital medical certificate** issued within 3 months of filing [[pr_docs_work]]\n- **A criminal record from your home country**, endorsed by a Thai consul abroad or that country's consul in Thailand, translated into Thai and certified by the Legalisation Division of the Ministry of Foreign Affairs [[pr_docs_work]]\n- **A work-history certificate** from the Alien Employment Administration of the Department of Employment, plus every work permit ever held, copied every book and every page [[pr_docs_work]]\n- **A salary letter** from the employer, signed by its authorised signatory on the prescribed form, covering the two years before filing [[pr_docs_work]]\n- **Personal tax returns** for the three tax years before the filing year, with section-50 withholding certificates and receipts, every copy certified by a Revenue officer [[pr_docs_work]]\n- **The employer's papers** — company registration, its tax and VAT filings and financial statements, with the trade-specific extras the form calls for [[pr_docs_work]]\n- **The life set: 18 photographs**, mounted on A4 sheets with Thai captions [[pr_docs_work]]\n- **And the catch-all:** whatever else the officer deems appropriate [[pr_docs_work]]\n\n**The same announcement lists the investment, humanitarian and expert categories separately** [[pr_docs_work]] (verified 2026-12-25); the spouse-category file below is the humanitarian one.\n\n**The spouse category splits into your papers and the supporter's** [[pr_docs_own]]:\n\n- **Every work permit ever held** — all books and pages, plus the work-history certificate from the Alien Employment Administration of the Department of Employment [[pr_docs_own]] (list verified 2026-12-19)\n- **Salary letter from the supporting employer** — signed by its authorised signatory on the prescribed form, covering the two years before filing [[pr_docs_own]] (verified 2026-12-19)\n- **Supporter's tax records, not the applicant's** — the Thai supporter's personal income-tax returns for the three tax years before the filing year, with section-50 withholding certificates and receipts; copies certified by a Revenue officer [[pr_docs_own]] (spans verified 2026-12-19)\n- **Thai spouse's identity papers** — national ID card and house registration: copies lodged, originals brought for inspection [[pr_docs_spouse]] (list verified 2026-12-19)\n- **Spouse's employer and company papers** — plus, where such accounts exist, a bank certificate with fixed-deposit statements [[pr_docs_spouse]]\n- **These support the file; they cannot replace it** — the rule states plainly that spouse-side papers cannot stand in for the applicant's own permit history [[pr_docs_spouse]]\n- **Government-hospital DNA test** — proving the parent-child relationship whenever a child is in the file, sponsored Thai child or child of the marriage [[pr_dna]] (verified 2026-12-19)\n- **The DNA test turns on the child, not the calendar** — the document rule requires the test whenever a child is in the file and sets no marriage-duration condition of its own [[pr_dna]]; the marriage-length conditions live in the eligibility criteria [[pr_income_family]] (verified 2026-12-25)\n- **The application form itself** — filed per person, inside the announced window [[pr_docs_own]] (list verified 2026-12-19)\n- **Two halves, one file** — a continuous permit record on the applicant's side; identity, household, employer and tax papers spanning two and three years on the supporter's side [[pr_docs_spouse]] (verified 2026-12-19)",
+          "heading_th": "เอกสาร แยกรายหมวด",
+          "body_th": "**หมวดการจ้างงานมีรายการเอกสารยาวที่สุด** [[pr_docs_work]] (บัญชีเอกสารตรวจสอบแล้ว 2026-12-25):\n\n- [[pr_docs_work]] — ใบรับรองแพทย์จากโรงพยาบาลรัฐบาล อายุไม่เกิน 3 เดือนนับถึงวันยื่น\n- [[pr_docs_work]] — หนังสือรับรองว่าไม่เคยมีประวัติอาชญากรรมจากประเทศภูมิลำเนา ผ่านการรับรองจากกงสุล แปลเป็นภาษาไทย และรับรองโดยกองสัญชาติและนิติกรณ์ กรมการกงสุล กระทรวงการต่างประเทศ\n- [[pr_docs_work]] — หนังสือรับรองประวัติการทำงานจากสำนักบริหารแรงงานต่างด้าว กรมการจัดหางาน พร้อมสำเนาใบอนุญาตทำงานทุกเล่มที่เคยถือ ทุกหน้า\n- [[pr_docs_work]] — หนังสือรับรองเงินเดือนจากกิจการที่ผู้ยื่นทำงานอยู่ ลงนามโดยผู้มีอำนาจตามแบบที่กำหนด ย้อนหลัง 2 ปี\n- [[pr_docs_work]] — แบบแสดงรายการภาษีเงินได้บุคคลธรรมดาของผู้ยื่น 3 ปีก่อนปีที่ยื่น พร้อมหลักฐานการหักภาษี ณ ที่จ่ายตามมาตรา 50 ทวิ และใบเสร็จรับเงิน โดยสำเนาต้องรับรองโดยเจ้าหน้าที่ของสรรพากร\n- [[pr_docs_work]] — เอกสารของกิจการ ทั้งหนังสือทะเบียน ภาษีของกิจการ ภาษีมูลค่าเพิ่ม และงบการเงิน พร้อมเอกสารเฉพาะประเภทธุรกิจตามที่แบบคำขอเรียก\n- [[pr_docs_work]] — ภาพถ่ายส่วนตัว 18 ภาพ จัดบนกระดาษขนาด A4 พร้อมคำบรรยายภาษาไทย\n- [[pr_docs_work]] — และข้อกำหนดครอบ: เอกสารอื่น ๆ ที่พนักงานเจ้าหน้าที่เห็นสมควรเรียกเพิ่มเติม\n\n**ประกาศเดียวกันมีบัญชีเอกสารของหมวดการลงทุน หมวดเหตุผลทางมนุษยธรรม และหมวดความเชี่ยวชาญแยกต่างหาก** [[pr_docs_work]] (ตรวจสอบแล้ว 2026-12-25) และแฟ้มหมวดคู่สมรสข้างล่างคือบัญชีฝ่ายมนุษยธรรม\n\n**หมวดคู่สมรสแยกเป็นเอกสารของผู้ยื่นกับเอกสารของผู้อุปการะ** [[pr_docs_own]]:\n\n- [[pr_docs_own]] — **ใบอนุญาตทำงานทุกเล่มที่เคยถือ** ทุกหน้า พร้อมหนังสือรับรองประวัติการทำงานจากกองบริหารแรงงานต่างด้าว กรมการจัดหางาน (บัญชีเอกสารตรวจสอบแล้ว 2026-12-19)\n- [[pr_docs_own]] — **หนังสือรับรองเงินเดือนจากนายจ้างผู้ให้การอุปการะ** ลงนามโดยผู้มีอำนาจตามแบบที่ทางราชการกำหนด ครอบคลุม 2 ปีก่อนวันยื่น (ตรวจสอบแล้ว 2026-12-19)\n- [[pr_docs_own]] — **ภาษีของผู้อุปการะ ไม่ใช่ของผู้ยื่น** — แบบแสดงรายการภาษีเงินได้บุคคลธรรมดาของผู้ให้การอุปการะฝ่ายไทย 3 ปีภาษีก่อนปีกที่ยื่น พร้อมหนังสือรับรองการหักภาษีตามมาตรา 50 ทวิ และใบเสร็จรับเงิน โดยสำเนาต้องให้เจ้าหน้าที่กรมสรรพากรรับรอง (ตรวจสอบช่วงปี 2026-12-19)\n- [[pr_docs_spouse]] — **บัตรประชาชนและทะเบียนบ้านของคู่สมรสคนไทย** ยื่นสำเนาพร้อมแสดงต้นฉบับ (บัญชีเอกสารตรวจสอบแล้ว 2026-12-19)\n- [[pr_docs_spouse]] — **เอกสารนายจ้างและบริษัทของคู่สมรส** ถ้ามีบัญชีเงินฝากประจำก็แนบหนังสือรับรองธนาคารพร้อมรายการเดินบัญชีด้วย\n- [[pr_docs_spouse]] — **เป็นเครื่องประกอบ ไม่ใช่ตัวแฟ้ม** — กฎระบุไว้ตรง ๆ ว่าเอกสารฝั่งคู่สมรสใช้แทนประวัติใบอนุญาตทำงานของผู้ยื่นเองไม่ได้\n- [[pr_dna]] — **ผลตรวจ DNA จากโรงพยาบาลของรัฐ** ที่ยืนยันความสัมพันธ์ระหว่างบิดามารดากับบุตร ทุกครั้งที่บุตรอยู่ในแฟ้มคำขอ ไม่ว่าจะเป็นบุตรสัญชาติไทยที่ได้รับการอุปการะหรือบุตรที่เกิดจากการสมรส (ตรวจสอบแล้ว 2026-12-19)\n- [[pr_dna]] — **ผลตรวจผูกกับบุตร ไม่ผูกกับปฏิทินสมรส** — กฎรายการเอกสารกำหนดการตรวจดีเอ็นเอทุกครั้งที่บุตรอยู่ในแฟ้ม และไม่ได้ตั้งเงื่อนไขระยะเวลาสมรสไว้ในตัวเอง ส่วนเงื่อนไขระยะเวลาการสมรสอยู่ที่เกณฑ์คุณสมบัติ [[pr_income_family]] (ตรวจสอบแล้ว 2026-12-25)\n- [[pr_docs_own]] — **แบบคำขอ** ยื่นเป็นรายบุคคล ภายในช่วงเวลาที่ประกาศ (บัญชีเอกสารตรวจสอบแล้ว 2026-12-19)\n- [[pr_docs_spouse]] — **สองฝั่ง หนึ่งแฟ้ม** — ฝั่งผู้ยื่นคือประวัติใบอนุญาตทำงานที่ต่อเนื่องไม่ขาดตอน ฝั่งผู้อุปการะคือเอกสารตัวตน ทะเบียนบ้าน นายจ้าง และภาษีที่ครอบคลุมช่วง 2 ปีและ 3 ปี (ตรวจสอบแล้ว 2026-12-19)"
+        },
+        {
+          "id": "interview",
+          "heading": "The interview and the checks",
+          "kind": "prose",
+          "body": "**There is an interview, and related parties must attend with you.** The published procedure schedules it, calls the applicant and the related parties, and carries a Thai listening-and-speaking test [[pr_interview]] (verified 2026-12-19). Missing the appointment without a reason the office accepts is recorded, in the published text itself, as abandoning the whole application.\n\n**The screening is several layers, not one:**\n\n- every applicant **over fourteen**, counted to the filing date, is fingerprinted against the criminal-history registry [[pr_interview]] (verified 2026-12-19)\n- the passport is searched against the watchlist kept under the Immigration Act B.E. 2522\n- blacklist and Interpol records are examined in the same pass\n\n**The decision is not the officer's.** The published text places it with the Immigration Committee, subject to the Minister's approval — office examination, committee decision, ministerial approval — and the interview result, the criminal check and the quota ceiling all arrive inside that order [[pr_interview]] (verified 2026-12-19). The corpus treats none of the three as a formality.\n\n**One honest gap:** the test's existence and the checks' scope are published, but no pass mark and no scoring method are [[pr_interview]] (verified 2026-12-19). Nor are the related parties optional attendees — the notice extends to them, and the family file rides on the single appointment [[pr_interview]] (verified 2026-12-19).",
+          "heading_th": "การสัมภาษณ์และการตรวจสอบ",
+          "body_th": "**มีการสัมภาษณ์ และผู้เกี่ยวข้องต้องไปพร้อมคุณ** กระบวนการที่ประกาศไว้กำหนดวันนัด เรียกผู้ยื่นคำขอและผู้เกี่ยวข้องมาพบ พร้อมทดสอบการฟังและการพูดภาษาไทย [[pr_interview]] (ตรวจสอบแล้ว 2026-12-19) การไม่ไปตามนัดโดยไม่มีเหตุอันสมควรที่สำนักงานจะรับฟัง ถูกระบุไว้ในตัวบทเองว่าการยื่นนั้นเป็นอันสละทิ้งไปทั้งฉบับ\n\n**การตรวจคัดกรองมีหลายชั้น ไม่ใช่ชั้นเดียว:**\n\n- ผู้ยื่นที่อายุ**เกิน 14 ปี**นับถึงวันยื่นทุกคน ถูกพิมพ์ลายนิ้วมือเทียบทะเบียนประวัติอาชญากรรม [[pr_interview]] (ตรวจสอบแล้ว 2026-12-19)\n- หนังสือเดินทางถูกค้นเทียบกับบัญชีเฝ้าระวังตามพระราชบัญญัติคนเข้าเมือง B.E. 2522\n- รายชื่อต้องห้ามและบันทึกตำรวจสากลตรวจในรอบเดียวกัน\n\n**คำวินิจฉัยไม่ใช่อำนาจของเจ้าหน้าที่ผู้ตรวจ** ตัวบทมอบไว้กับคณะกรรมการพิจารณาคนเข้าเมือง โดยต้องได้รับความเห็นชอบจากรัฐมนตรีด้วย — เจ้าหน้าที่ตรวจ คณะกรรมการวินิจฉัย แล้วรัฐมนตรีเห็นชอบ [[pr_interview]] (ตรวจสอบแล้ว 2026-12-19) ผลสัมภาษณ์ ประวัติอาชญากรรม และเพดานโควตาที่เหลือ ล้วนเข้ามาตัดสินใจในลำดับนี้ และสารบบไม่บันทึกขั้นใดไว้ว่าเป็นเพียงพิธีกรรม\n\n**ช่องว่างหนึ่งเรื่องควรบอกตรง ๆ:** สารบบประกาศไว้เพียงว่าการทดสอบมีอยู่และครอบคลุมแค่ไหน แต่ไม่ประกาศคะแนนผ่านหรือวิธีให้คะแนน [[pr_interview]] (ตรวจสอบแล้ว 2026-12-19) และผู้เกี่ยวข้องที่ถูกเรียกมาพร้อมกันก็ไม่ใช่คนที่จะไปหรือไม่ไปก็ได้ — หมายเรียกครอบคลุมถึงทุกคน และแฟ้มครอบครัวผูกติดกับนัดเดียวกัน [[pr_interview]] (ตรวจสอบแล้ว 2026-12-19)"
+        },
+        {
+          "id": "pending-years",
+          "heading": "While the file waits",
+          "kind": "prose",
+          "body": "**The wait is stamped but not bounded.** The published procedure grants 180 days of stay on application and renews it in further 180-day blocks while the file remains undecided, and it states openly that the consideration period has no fixed term [[pr_pending]] (verified 2026-12-19). No number of blocks is published, and no end date is promised to anyone at filing.\n\n**The wait never grants the right to work, because it never suspended one.** Permanent residence does not remove the work-permit requirement [[pr_still_permit]] (verified 2026-12-19) — the permit cycle runs through the pending years unchanged. After approval the duty survives too: the certificate removes only the visa precondition, and the recorded practice is to file directly on form Tor Tor 1 with the certificate in hand [[pr_still_permit]] (verified 2026-12-19).\n\n**Keep the two counts apart.** The eligibility rule reads the annual extensions up to the filing date [[pr_gate3y]] (verified 2026-12-19); the 180-day blocks that follow keep the stay lawful without adding to that recorded count. And what is absent from the record is just as plain: no published statistics on how long files take, and no queue number issued at filing [[pr_pending]] (verified 2026-12-19).",
+          "heading_th": "ปีแห่งการรอ",
+          "body_th": "**การรอมีตราประทับกำกับ แต่ไม่มีกำหนดเวลา** กระบวนการที่ประกาศให้พำนักต่อได้ 180 วันนับแต่วันยื่น และต่ออายุเป็นช่วง ๆ ช่วงละ 180 วันจนกว่าแฟ้มจะยุติ พร้อมบอกไว้ชัดว่าระยะเวลาพิจารณาไม่มีกำหนดแน่นอน [[pr_pending]] (ตรวจสอบแล้ว 2026-12-19) ไม่มีตัวเลขจำนวนช่วงประกาศไว้ และไม่มีคำมั่นเรื่องวันสิ้นสุดแนบมากับการยื่น\n\n**การรอไม่เคยให้สิทธิ์ทำงาน เพราะไม่เคยพักหน้าที่นั้นไว้** ถิ่นที่อยู่ถาวรไม่ได้ถอดข้อกำหนดใบอนุญาตทำงานออก [[pr_still_permit]] (ตรวจสอบแล้ว 2026-12-19) วงจรใบอนุญาตเดินต่อไประหว่างรอโดยไม่เปลี่ยน และยังคงอยู่แม้หลังได้รับอนุมัติ ใบสำคัญฯถอดออกเพียงเงื่อนไขด้านวีซ่า วิธีปฏิบัติที่บันทึกไว้คือยื่นตรงด้วยแบบ ตท.1 พร้อมใบสำคัญฯ ในมือ [[pr_still_permit]] (ตรวจสอบแล้ว 2026-12-19)\n\n**แยกสองการนับให้ออกจากกัน** เกณฑ์ 3 ปีอ่านตราประทับอยู่ต่อรายปีถึงวันยื่นเท่านั้น [[pr_gate3y]] (ตรวจสอบแล้ว 2026-12-19) ส่วนช่วง 180 วันหลังยื่นทำให้การพำนักชอบด้วยกฎหมายต่อไป แต่ไม่เพิ่มจำนวนปีที่เกณฑ์นับไว้แล้ว และสิ่งที่ไม่มีในบันทึกก็สำคัญพอ ๆ กัน: ไม่มีสถิติระยะเวลาดำเนินการประกาศไว้ และไม่มีหมายเลขคิวออกให้วันยื่น [[pr_pending]] (ตรวจสอบแล้ว 2026-12-19)"
+        },
+        {
+          "id": "fees-and-reentry",
+          "heading": "What it costs, and the one way to forfeit",
+          "kind": "prose",
+          "body": "**Three numbers.** The application costs THB 7,600 per person, non-refundable in every case [[pr_fees]] (verified 2026-12-19). The certificate costs THB 191,400 in the investment and employment categories, or THB 95,700 where the case rests on marriage to a Thai national or on sponsoring a Thai child [[pr_fees]] (verified 2026-12-19).\n\n**The split places money on both sides of the decision** — the smaller fee inside the window, before any ruling; the larger one after approval — so the schedule doubles as a map of the categories: each price names a route into the quota [[pr_fees]] (verified 2026-12-19).\n\n**The sharpest rule in the guide: leaving Thailand without a re-entry permit forfeits permanent residence** [[pr_reentry]] (verified 2026-12-19). The forfeiture is automatic at departure, and it can catch a status held for years without the rule ever being tested. The same published text supplies the counterweight — trap and tool stand side by side [[pr_reentry]] (verified 2026-12-19).\n\n**Two duties outlive the grant:** TM.30 reporting and the 90-day reports continue after permanent residence exactly as before [[pr_reentry]] (verified 2026-12-19) — the certificate closes the extension cycle and opens no new one.",
+          "heading_th": "ค่าธรรมเนียม และทางเดียวที่ทำให้เสียสถานะ",
+          "body_th": "**สามตัวเลข** ค่าคำขอคนละ 7,600 บาท และไม่คืนทุกกรณี [[pr_fees]] (ตรวจสอบแล้ว 2026-12-19) ค่าใบสำคัญถิ่นที่อยู่ 191,400 บาทในหมวดการลงทุนและการทำงาน หรือ 95,700 บาท ถ้ากรณีตั้งอยู่บนการสมรสกับคนสัญชาติไทยหรือการอุปการะบุตรสัญชาติไทย [[pr_fees]] (ตรวจสอบแล้ว 2026-12-19)\n\n**การแบ่งนี้วางเงินไว้ทั้งสองฝั่งของคำวินิจฉัย** — ก้อนเล็กจ่ายพร้อมคำขอภายในรอบที่เปิด ก่อนจะมีคำวินิจฉัยใด ก้อนใหญ่จ่ายหลังอนุมัติ — ตารางเดียวกันจึงเป็นแผนที่ของหมวดไปพร้อมกัน เพราะราคาแต่ละตัวระบุทางเข้าโควตาของมันเอง [[pr_fees]] (ตรวจสอบแล้ว 2026-12-19)\n\n**กฎที่เฉียบขาดที่สุดในคู่มือ: ออกจากไทยโดยไม่ถือใบอนุญาตกลับเข้าประเทศ = ถิ่นที่อยู่ถาวรสิ้นสุดทันที** [[pr_reentry]] (ตรวจสอบแล้ว 2026-12-19) การสิ้นสิทธิเกิดอัตโนมัติ ณ ตัวการเดินทางออก และเล่นงานสถานะที่ถือไว้หลายปีได้โดยเจ้าของไม่เคยลองกฎเลย เครื่องมือที่ข้อความเดียวกันเสนอไว้คือใบอนุญาตกลับเข้าประเทศ — กับดักและทางออกอยู่ในกฎบรรทัดเดียวกัน [[pr_reentry]] (ตรวจสอบแล้ว 2026-12-19)\n\n**หน้าที่สองอย่างอยู่รอดหลังได้รับสถานะ** แบบ TM.30 และการรายงานตัวทุก 90 วันต้องปฏิบัติต่อไปเหมือนก่อนมีใบสำคัญฯ ทุกประการ [[pr_reentry]] (ตรวจสอบแล้ว 2026-12-19) — ใบสำคัญฯ ปิดวงจรการอยู่ต่อแต่ไม่ได้เปิดวงจรใหม่"
+        },
+        {
+          "id": "not-citizenship",
+          "heading": "What permanent residence is not",
+          "kind": "prose",
+          "body": "**Not citizenship — and the instruments show it by what they withhold.** Naturalisation, the change of nationality itself, sits entirely at the Minister's discretion, on no entitlement list [[n_discretion]] (verified 2026-11-27); no number of residence years converts the certificate into a claim on that decision.\n\n**What the certificate does give is the start of a clock.** Naturalisation counts its five-year domicile period from the residence certificate [[pr_clock]] (verified 2026-11-27) — so permanent residence advances the citizenship timeline without touching its discretionary head.\n\n**For the husband of a Thai national there is one statutory shortcut:** section 11(4) of the Nationality Act waives the five-year domicile period and the Thai-language tests, and nothing else [[n_category]] (verified 2026-11-27). The income requirement, the nationality conditions and the renunciation declaration remain attached to the same application.\n\n**The money says the same thing:** THB 191,400 — or THB 95,700 in the family categories — buys a residence document, and no citizenship benefit attaches to either figure [[pr_fees]] (verified 2026-12-19). The border rules keep their hold: re-entry and reporting duties continue around the certificate [[pr_reentry]] (verified 2026-12-19), while naturalisation stays permission or refusal at the Minister — a different act entirely [[n_discretion]] (verified 2026-11-27).\n\nThe full naturalisation route — income floor, nationality conditions, the wait, the renunciation declarations — belongs to the companion guide, which cites the same corpus. Read in order, the two guides describe one staircase: the quota and its gate, the certificate and its clock, and at the top a ministerial decision that no step guarantees.\n\n**Four moves while the window is shut.** Start the slow paperwork: ask the Revenue department to certify the section-50 withholding returns for the three tax years before the filing year [[pr_docs_work]] (verified 2026-12-25). Copy every work-permit book and page and request the work-history certificate from the Department of Employment [[pr_docs_own]] (list verified 2026-12-19). Confirm the desk and the next window against the current year's announcement — Chaengwattana for Bangkok, the provincial immigration office elsewhere [[pr_filing_place]] (verified 2026-12-25) [[pr_quota]] (verified 2026-12-23). And before the window opens, carry the assembled set to that desk and ask for it to be checked: the list ends with any other documents the officer deems appropriate [[pr_docs_work]] (verified 2026-12-25), and a pre-window visit is the cheapest place to hear that request.",
+          "heading_th": "ถิ่นที่อยู่ถาวรไม่ใช่สัญชาติ",
+          "body_th": "**ไม่ใช่สัญชาติ — และตัวเอกสารแสดงให้เห็นจากสิ่งที่มันไม่ให้** การแปลงสัญชาติคือการเปลี่ยนสัญชาติจริง ๆ ซึ่งอยู่ในดุลพินิจของรัฐมนตรีล้วน ๆ ไม่ได้อยู่ในบัญชีสิทธิใด ๆ [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27) และไม่ว่าจะถือใบสำคัญฯ มานานเพียงไร ก็ไม่กลายเป็นสิทธิที่จะเรียกเอาคำอนุญาตได้\n\n**สิ่งที่ใบสำคัญฯ ให้ คือจุดเริ่มของนาฬิกา** การแปลงสัญชาตินับระยะเวลาภูมิลำเนา 5 ปีตั้งแต่ใบสำคัญถิ่นที่อยู่ [[pr_clock]] (ตรวจสอบแล้ว 2026-11-27) — ถิ่นที่อยู่ถาวรจึงเลื่อนเส้นเวลาของเส้นทางสู่สัญชาติให้เร็วขึ้น แต่ไม่ได้แตะส่วนที่เป็นดุลพินิจเลย\n\n**ทางลัดตามกฎหมายมีอยู่ทางเดียว:** สำหรับสามีของคนสัญชาติไทย มาตรา 11(4) แห่งพระราชบัญญัติสัญชาติยกเว้นให้เฉพาะระยะเวลาภูมิลำเนา 5 ปีและการทดสอบภาษาไทย และไม่มีอื่นใดอีก [[n_category]] (ตรวจสอบแล้ว 2026-11-27) เงื่อนไขด้านรายได้ เงื่อนไขด้านสัญชาติ และการสละสัญชาติ ยังติดมากับคำขอเดิมทั้งหมด\n\n**ฝั่งค่าธรรมเนียมก็พูดเรื่องเดียวกัน** 191,400 บาท — หรือ 95,700 บาทในหมวดครอบครัว — ซื้อเอกสารแสดงถิ่นที่อยู่ และไม่มีการผูกประโยชน์ด้านสัญชาติไว้กับตัวเลขใด [[pr_fees]] (ตรวจสอบแล้ว 2026-12-19) กฎการเดินทางยังรัดสถานะไว้ หน้าที่กลับเข้าประเทศและรายงานตัวเดินต่อไปรอบ ๆ ใบสำคัญฯ [[pr_reentry]] (ตรวจสอบแล้ว 2026-12-19) ส่วนการแปลงสัญชาติยังคงเป็นอนุญาตหรือไม่อนุญาตที่รัฐมนตรี — คนละแบบกับการต่อสถานะโดยสิ้นเชิง [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27)\n\nเส้นทางแปลงสัญชาติฉบับเต็ม ทั้งเพดานรายได้ เงื่อนไขด้านสัญชาติ ระยะเวลา และการแสดงเจตนาสละสัญชาติ เป็นเนื้อหาของคู่มือคู่กันที่อ้างสารบบเดียวกัน อ่านตามลำดับแล้วคู่มือสองเล่มอธิบายบันไดเดียวกัน: โควตาพร้อมเกณฑ์ของมัน ใบสำคัญฯพร้อมนาฬิกาของมัน และปลายทางคือคำวินิจฉัยของรัฐมนตรีที่ไม่มีขั้นใดรับประกัน\n\n**สี่สิ่งที่เริ่มได้ก่อนรอบหน้าเปิด** เริ่มจากกลุ่มเอกสารที่ใช้เวลารวมนาน: ขอรับรองสำเนาแบบภาษีเงินได้บุคคลธรรมดาพร้อมใบรับรองการหักภาษีตามมาตรา 50 ทวิ ของ 3 ปีภาษีก่อนปีกที่ยื่น จากกรมสรรพากร [[pr_docs_work]] (ตรวจสอบแล้ว 2026-12-25) ถ่ายสำเนาใบอนุญาตทำงานทุกเล่มทุกหน้าและขอหนังสือรับรองประวัติการทำงานจากกรมการจัดหางาน [[pr_docs_own]] (ตรวจสอบแล้ว 2026-12-19) ยืนยันที่ตั้งของช่องยื่นกับประกาศของปีปัจจุบันว่ายังอยู่ที่เดิมหรือไม่ — แจ้งวัฒนะสำหรับกรุงเทพฯ ที่ทำการตรวจคนเข้าเมืองประจำจังหวัดสำหรับที่อื่น [[pr_filing_place]] (ตรวจสอบแล้ว 2026-12-25) ส่วนวันเปิดรอบของแต่ละปีประกาศตามปฏิทินฤดูใบไม้ผลิ [[pr_quota]] (ตรวจสอบแล้ว 2026-12-23) และก่อนรอบเปิด ให้นำชุดเอกสารที่รวมเสร็จแล้วไปให้เจ้าหน้าที่ที่ช่องนั้นตรวจดู: รายการเอกสารปิดท้ายด้วยข้อ \"เอกสารอื่น ๆ ที่พนักงานเจ้าหน้าที่เห็นสมควรเรียกเพิ่มเติม\" [[pr_docs_work]] (ตรวจสอบแล้ว 2026-12-25) การไปตรวจก่อนรอบเปิดคือจุดที่ถูกที่สุดในการได้ยินคำขอนั้น"
+        }
+      ],
+      "title_th": "ถิ่นที่อยู่ถาวรในไทย ได้มาอย่างไรจริง ๆ",
+      "summary_th": "เกณฑ์ว่ายื่นได้ไหม ยื่นที่ไหนและเมื่อไร เอกสารแยกตามหมวด การสัมภาษณ์ ปีแห่งการรอ และค่าธรรมเนียม โดยทุกข้อความอ้างอิงกับกฎที่มีวันที่ตรวจสอบกำกับ"
+    },
+    {
+      "id": "pr-to-thai-citizenship",
+      "area": "settle",
+      "title": "From PR to Thai citizenship",
+      "summary": "The naturalisation conditions after permanent residence — the eligibility checklist, the police desks that take the file, section 11(4), the income floors, the 475- and 730-day waits and the Minister’s discretion.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nat"
+      ],
+      "sources": [
+        "s_nat_act",
+        "s_doe_leaflet",
+        "s_helsinki_nat",
+        "s_ord12",
+        "s_nation_may2569",
+        "s_dtv_helsinki",
+        "s_pr_angthong",
+        "s_bd_cit",
+        "s_tceb",
+        "s_imm_act2522"
+      ],
+      "sections": [
+        {
+          "id": "can-you-file",
+          "heading": "Can you file?",
+          "kind": "checklist",
+          "body": "- **The route** — the husband of a Thai national applies under section 11(4), which waives only the five-year domicile period and the Thai-language tests [[n_category]] (verified 2026-11-27)\n- **The marriage clock** — registered at least three years, cut to one year if the couple has a child together [[n_marriage_dur]] (verified 2026-11-27)\n- **The income floor with Thai ties** — a work permit, income of at least THB 40,000 a month, and three years of tax records (or THB 50,000+ of personal income tax in each of three years) [[n_income]] (verified 2026-11-27)\n- **Without Thai ties the floor is higher** — THB 80,000 a month, or THB 100,000+ of personal income tax in each of three years; a Thai spouse or child counts as a tie, so the marriage file reads at 40,000 [[n_income_general]] (verified 2026-12-25)\n- **The domicile clock** — five years counted from the residence certificate, not from arrival [[pr_clock]] (verified 2026-11-27)\n- **The renunciation declaration** — lodged with the applicant's own diplomatic mission, with evidence that it was made [[n_renounce]] (verified 2026-11-27)\n- **The right desk** — Bangkok domicile files with the police Special Branch, upcountry with the provincial police commander [[nat_filing_place]] (verified 2026-12-25)\n\n**Every bullet is a gate, none is a promise.** A file that clears all of them can still be refused: permission or refusal sits wholly in the Minister's discretion [[n_discretion]] (verified 2026-11-27).",
+          "heading_th": "ยื่นได้หรือยัง",
+          "body_th": "- [[n_category]] — **เส้นทาง** สามีของคนสัญชาติไทยยื่นตามมาตรา 11(4) ซึ่งยกเว้นให้เฉพาะระยะเวลาภูมิลำเนา 5 ปีกับการทดสอบภาษาไทยเท่านั้น (ตรวจสอบแล้ว 2026-11-27)\n- [[n_marriage_dur]] — **นาฬิกาสมรส** จดทะเบียนมาแล้วไม่น้อยกว่า 3 ปี และลดเหลือ 1 ปีถ้าคู่สมรสมีบุตรร่วมกัน (ตรวจสอบแล้ว 2026-11-27)\n- [[n_income]] — **เพดานรายได้เมื่อมีความเกี่ยวพันกับไทย** ต้องมีใบอนุญาตทำงาน รายได้ไม่ต่ำกว่าเดือนละ 40,000 บาท และหลักฐานการเสียภาษี 3 ปี หรือภาษีเงินได้บุคคลธรรมดา 50,000 บาทขึ้นไปต่อปีครบสามปี (ตรวจสอบแล้ว 2026-11-27)\n- [[n_income_general]] — **ถ้าไม่มีความเกี่ยวพันกับไทย เพดานสูงกว่า** รายได้ไม่ต่ำกว่าเดือนละ 80,000 บาท หรือภาษีเงินได้บุคคลธรรมดา 100,000 บาทขึ้นไปต่อปีครบสามปี — คู่สมรสหรือบุตรสัญชาติไทยนับเป็นความเกี่ยวพัน แฟ้มตามทางสมรสจึงใช้ตัวเลข 40,000 (ตรวจสอบแล้ว 2026-12-25)\n- [[pr_clock]] — **นาฬิกาภูมิลำเนา** นับ 5 ปีตั้งแต่ได้รับใบสำคัญถิ่นที่อยู่ ไม่ใช่วันแรกที่เดินทางเข้ามา (ตรวจสอบแล้ว 2026-11-27)\n- [[n_renounce]] — **คำแสดงเจตนาสละสัญชาติ** ยื่นต่อสถานทูตหรือสถานกงสุลของประเทศตน พร้อมหลักฐานว่าได้ทำคำแสดงเจตนานั้นจริง (ตรวจสอบแล้ว 2026-11-27)\n- [[nat_filing_place]] — **ช่องยื่นที่ถูกต้อง** ภูมิลำเนาในกรุงเทพฯ ยื่นต่อผู้บัญชาการกองบัญชาการตำรวจสันติบาล ต่างจังหวัดยื่นต่อผู้บังคับการตำรวจภูธรจังหวัด (ตรวจสอบแล้ว 2026-12-25)\n\n**ทุกข้อคือประตู ไม่ใช่คำสัญญา** แฟ้มที่ผ่านครบทุกข้อก็ยังถูกปฏิเสธได้: การอนุญาตหรือปฏิเสธการแปลงสัญชาติอยู่ในดุลพินิจของรัฐมนตรีทั้งหมด [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27)"
+        },
+        {
+          "id": "where-and-when",
+          "heading": "Where and when to file",
+          "kind": "prose",
+          "body": "**Naturalisation goes to the police, not to immigration.** A Bangkok domicile files with the Commissioner of the Special Branch Investigation Division, Royal Thai Police; an upcountry domicile files with the provincial police commander [[nat_filing_place]] (verified 2026-12-25).\n\n**The spouse route has a third door.** A section 9 applicant whose domicile is abroad files with a Thai diplomatic or consular officer; the ordinary naturalisation chart shows only the two domestic desks [[nat_filing_place]] (verified 2026-12-25).\n\n**There is no annual window here.** The permanent-residence year opens and shuts on an announcement; the nationality instruments record no filing window at all — the published charts show standing intake desks, not a spring season [[nat_filing_place]] (verified 2026-12-25). Once the gates above are met, the file can be carried to its desk on an ordinary working day.\n\n**Two published totals measure the road after filing.** The ordinary route under section 10 runs 730 days end to end [[n_730]] (verified 2026-11-27); the section 9 spouse-route chart closes at 475 days [[n_475]] (verified 2026-12-25). Both are published standards for the pipeline, not promises of an answer at the end.\n\n**The desks are steadier than a quota notice.** These venues sit in published procedure, not in a yearly announcement, so they drift slower than the permanent-residence desk — still, confirm the address before travelling; the current reading is from 2026-12-25 [[nat_filing_place]] (verified 2026-12-25).",
+          "heading_th": "ยื่นที่ไหน และเมื่อไหร่",
+          "body_th": "**การแปลงสัญชาติยื่นต่อตำรวจ ไม่ใช่ต่อตรวจคนเข้าเมือง** ผู้มีภูมิลำเนาในกรุงเทพฯ ยื่นต่อผู้บัญชาการ กองบัญชาการตำรวจสันติบาล สำนักงานตำรวจแห่งชาติ ส่วนต่างจังหวัดยื่นต่อผู้บังคับการตำรวจภูธรจังหวัด [[nat_filing_place]] (ตรวจสอบแล้ว 2026-12-25)\n\n**ทางสมรสมีประตูที่สาม** ผู้ยื่นตามมาตรา 9 ที่มีภูมิลำเนาอยู่ในต่างประเทศยื่นต่อพนักงานทูตหรือกงสุลไทยได้ ขณะที่ผังของมาตรา 10 แสดงเพียงสองช่องในประเทศ [[nat_filing_place]] (ตรวจสอบแล้ว 2026-12-25)\n\n**ที่นี่ไม่มีรอบเปิดปีละครั้ง** ถิ่นที่อยู่ถาวรเปิดปิดตามประกาศของแต่ละปี แต่เอกสารสัญชาติไม่บันทึกช่วงเวลารับยื่นใดเลย — ผังที่ประกาศแสดงช่องรับแฟ้มต่อเนื่อง ไม่ใช่ฤดูประกาศ [[nat_filing_place]] (ตรวจสอบแล้ว 2026-12-25) เมื่อผ่านประตูข้างต้นครบแล้ว แฟ้มหนึ่งเดินไปยื่นที่ช่องนั้นได้เลยในวันทำการปกติ\n\n**สองตัวเลขที่ประกาศไว้ วัดเส้นทางหลังการยื่น** เส้นทางทั่วไปตาม มาตรา 10 ใช้เวลา 730 วันทั้งสาย [[n_730]] (ตรวจสอบแล้ว 2026-11-27) ส่วนผังทางสมรส มาตรา 9 ปิดที่ยอด 475 วัน [[n_475]] (ตรวจสอบแล้ว 2026-12-25) ทั้งสองคือมาตรฐานของกระบวนการที่ประกาศไว้ ไม่ใช่คำสัญญาว่าจะมีคำตอบ ณ วันสุดท้าย\n\n**ช่องยื่นขยับช้ากว่าประกาศโควตา** ที่ทำการเหล่านี้ อยู่ในกระบวนการที่ประกาศไว้ถาวร ไม่ใช่ประกาศรายปี จึงเปลี่ยนช้ากว่าโต๊ะถิ่นที่อยู่ถาวร — แต่ก็ควรยืนยันก่อนเดินทางอีกครั้ง ตรวจล่าสุด 2026-12-25 [[nat_filing_place]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "two-paths",
+          "heading": "What section 11(4) waives — and what it leaves",
+          "kind": "prose",
+          "body": "**The Nationality Act is not one door with one set of knocks: it is a list of qualifying conditions with a discretionary decision above them, and exactly one statutory shortcut — section 11(4)** [[n_category]].\n\n**The shortcut is narrow: two waivers, nothing more.** For the husband of a Thai national, section 11(4) waives the five-year domicile period and the Thai-language tests [[n_category]] (verified 2026-11-27). Everything else — the income condition, the nationality conditions, the renunciation declaration — survives the waiver untouched and waits in the same file.\n\n**Marriage brings its own clock, separate from domicile:** registered for **at least three years**, reduced to **one year** if the couple has a child together [[n_marriage_dur]] (verified 2026-11-27). The count follows the date in the marriage register, not years lived in Thailand, and no extension stamp or certificate can lengthen or shorten it.\n\n**So two clocks tick on the same desk:** domicile years from the certificate, register years from the wedding date. The child-linked reduction is a nationality condition with dates of its own, not an echo of the permanent-residence document list [[n_marriage_dur]] (verified 2026-11-27) — and which clock fills first depends on the file: a marriage register can be complete years before a residence certificate exists [[n_marriage_dur]] [[pr_clock]] (verified 2026-11-27).\n\nBecause section 11(4) removes two requirements and names no third, every condition cited after here survives it intact [[n_category]] (verified 2026-11-27). The checklist above ticks these gates one by one; the sections that follow give each its dated, citable source — income, then the nationality paperwork, then the wait, the decision, and the renunciations. None is optional; none is sufficient by itself.",
+          "heading_th": "สิ่งที่มาตรา 11(4) ยกเว้น และสิ่งที่ยังอยู่",
+          "body_th": "**พระราชบัญญัติสัญชาติไม่ใช่ประตูบานเดียวที่เคาะวิธีเดียว** มันคือบัญชีเงื่อนไขคุณสมบัติที่มีคำวินิจฉัยตามดุลพินิจอยู่ข้างบน และมอบทางลัดตามกฎหมายไว้ทางเดียว คือมาตรา 11(4) [[n_category]]\n\n**ทางลัดนี้แคบ: ยกเว้นให้แค่สองเรื่อง ไม่มีอื่นใด** สำหรับสามีของคนสัญชาติไทย มาตรา 11(4) ยกเว้นให้เฉพาะระยะเวลาภูมิลำเนา 5 ปีกับการทดสอบภาษาไทย [[n_category]] (ตรวจสอบแล้ว 2026-11-27) ที่เหลือยังอยู่ครบ — เงื่อนไขด้านรายได้ เงื่อนไขด้านสัญชาติ และคำแสดงเจตนาสละสัญชาติ ล้วนรออยู่ในแฟ้มเดียวกันโดยไม่ถูกยกเว้นไปด้วย\n\n**การสมรสพานาฬิกาของตัวเองมาด้วย ซึ่งคนละเรือนกับนาฬิกาภูมิลำเนา:** จดทะเบียนมาแล้ว **ไม่น้อยกว่า 3 ปี** และลดเหลือ **1 ปี** ถ้าคู่สมรสมีบุตรร่วมกัน [[n_marriage_dur]] (ตรวจสอบแล้ว 2026-11-27) การนับยึดวันในทะเบียนสมรส ไม่ใช่ระยะเวลาที่อยู่ในประเทศไทย และตราประทับขยายเวลาหรือหนังสือรับรองใดก็ย่นหรือยืดให้ไม่ได้\n\n**สองนาฬิกาจึงเดินแยกกันบนโต๊ะเดียวกัน:** ปีภูมิลำเนานับจากใบสำคัญฯ ปีทะเบียนสมรสนับจากวันแต่งงาน การลดเวลาเมื่อมีบุตรเป็นเงื่อนไขด้านสัญชาติที่มีวันที่เป็นของมันเอง ไม่ใช่เสียงสะท้อนของรายการเอกสารถิ่นที่อยู่ถาวร [[n_marriage_dur]] (ตรวจสอบแล้ว 2026-11-27) — และเรือนไหนเดินถึงก่อนขึ้นอยู่กับแฟ้ม: ทะเบียนสมรสอาจครบกำหนดมานานแล้วก่อนใบสำคัญฯ จะมีเสียอีก [[n_marriage_dur]] [[pr_clock]] (ตรวจสอบแล้ว 2026-11-27)\n\nเพราะมาตรา 11(4) ปลดข้อกำหนดออกเพียงสองข้อโดยไม่เอ่ยถึงข้อที่สาม ทุกเงื่อนไขที่กล่าวถึงหลังจากนั้นจึงอยู่รอดครบถ้วน [[n_category]] (ตรวจสอบแล้ว 2026-11-27) รายการข้างต้นติ๊กประตูเหล่านี้ทีละข้อ ส่วนบทถัดไปให้แหล่งอ้างอิงที่มีวันที่กำกับของแต่ละข้อ: รายได้ เอกสารด้านสัญชาติ การรอ คำวินิจฉัย แล้วจึงการสละสัญชาติ ไม่มีข้อใดที่เลือกทำตามได้ และไม่มีข้อใดที่เพียงพอในตัวเอง"
+        },
+        {
+          "id": "income-test",
+          "heading": "The occupation condition and its money floors",
+          "kind": "prose",
+          "body": "**Three figures, stated in full:** a work permit, monthly income of at least **THB 40,000**, and evidence of tax payments covering **no fewer than three years** [[n_income]] (verified 2026-11-27). The record also carries an alternative reading of that last clause: personal income tax of **THB 50,000 or more in each of three years** [[n_income]] (verified 2026-11-27).\n\n**Marriage is a Thai tie, so the spouse file reads at that floor.** An applicant without any connection to Thailand faces the higher one: **THB 80,000 a month**, or personal income tax of **THB 100,000 or more in each of three years**, under the same guideline [[n_income_general]] (verified 2026-12-25).\n\n**A different number sits below the income floor, from a different instrument.** A Ministry of Labour notification sets a minimum salary for the work permit itself, varying by nationality: the same skilled job clears at **THB 25,000** on a band-4 passport but needs **THB 50,000** on a band-1 passport [[nat_salary]] (verified 2026-11-27).\n\n**These are two floors, not one seen twice.** A band-4 holder whose permit is lawful at THB 25,000 has satisfied the salary notification and still stands under the naturalisation income condition of THB 40,000 [[n_income]] (verified 2026-11-27). Nationality moves the permit floor; it leaves the naturalisation floor where it is.\n\n**The third piece is duration:** three years of records under whichever reading of the tax clause governs, and the corpus notes no substitute for that earlier period [[n_income]] (verified 2026-11-27). The permit itself is named inside the naturalisation file as the document to produce [[n_income]] (verified 2026-11-27) — the very same permit the salary notification prices by nationality.\n\n**Two points of honesty.** No waiver of the income condition is recorded for any category, not even beneath section 11(4)'s short list [[n_income]] (verified 2026-11-27). And the two figures stay side by side as dated numbers, not one policy: THB 40,000 belongs to the nationality file [[n_income]] (verified 2026-11-27), the THB 25,000–50,000 band to the permit desk [[nat_salary]] (verified 2026-11-27). The evidence is Revenue Department paper, stated in years.",
+          "heading_th": "เงื่อนไขด้านอาชีพกับตัวเลขรายได้",
+          "body_th": "**สามตัวเลข ระบุไว้ครบทุกตัว:** ใบอนุญาตทำงาน รายได้ไม่ต่ำกว่าเดือนละ **40,000 บาท** และหลักฐานการเสียภาษีครอบคลุม **ไม่น้อยกว่า 3 ปี** [[n_income]] (ตรวจสอบแล้ว 2026-11-27) สารบบยังมีคำอ่านข้อกำหนดส่วนสุดท้ายอีกแบบหนึ่ง คือเสียภาษีเงินได้บุคคลธรรมดา **ไม่ต่ำกว่า 50,000 บาทต่อปี ครบสามปี** [[n_income]] (ตรวจสอบแล้ว 2026-11-27)\n\n**การสมรสคือความเกี่ยวพันกับไทย แฟ้มทางสมรสจึงอ่านที่เพดานต่ำ** ผู้ยื่นที่ไม่มีความเกี่ยวพันใด ๆ กับประเทศไทย เจอเพดานที่สูงกว่าตามแนวทางฉบับเดียวกัน: รายได้ไม่ต่ำกว่าเดือนละ **80,000 บาท** หรือภาษีเงินได้บุคคลธรรมดา **ไม่ต่ำกว่า 100,000 บาทต่อปี ครบสามปี** [[n_income_general]] (ตรวจสอบแล้ว 2026-12-25)\n\n**ใต้เพดานรายได้ของกฎหมายสัญชาติยังมีอีกตัวเลข จากคนละฉบับ** ประกาศกระทรวงแรงงานกำหนดเงินเดือนขั้นต่ำของตัวใบอนุญาตทำงานตามสัญชาติ: ตำแหน่งช่างฝีมือเดียวกันผ่านได้ที่ **25,000 บาท** สำหรับหนังสือเดินทางกลุ่ม 4 แต่ต้องถึง **50,000 บาท** สำหรับกลุ่ม 1 [[nat_salary]] (ตรวจสอบแล้ว 2026-11-27)\n\n**เพดานสองชั้นนี้คนละเพดานกัน ไม่ใช่เพดานเดียวที่มองสองมุม** ผู้ถือหนังสือเดินทางกลุ่ม 4 ที่มีใบอนุญาตถูกต้องที่เงินเดือน 25,000 บาท ผ่านประกาศกระทรวงแรงงานแล้ว แต่ยังอยู่ใต้เงื่อนไขรายได้ 40,000 บาทของการแปลงสัญชาติอยู่ดี [[n_income]] (ตรวจสอบแล้ว 2026-11-27) สัญชาติเลื่อนเพดานของใบอนุญาต แต่ไม่แตะเพดานของการแปลงสัญชาติเลย\n\n**ส่วนสุดท้ายของการคำนวณคือความยาวบันทึก:** 3 ปีของหลักฐานไม่ว่าคำอ่านใดของข้อกำหนดภาษีจะใช้บังคับ และสารบบไม่มีบันทึกทางทดแทนสำหรับช่วงก่อนหน้านั้น [[n_income]] (ตรวจสอบแล้ว 2026-11-27) ตัวใบอนุญาตเองถูกเอ่ยชื่อไว้ในแฟ้มแปลงสัญชาติว่าเป็นเอกสารที่ต้องนำแสดง [[n_income]] (ตรวจสอบแล้ว 2026-11-27) — ใบอนุญาตเดียวกับที่ประกาศเงินเดือนจำแนกตามสัญชาติข้างต้นนั่นเอง\n\n**สองเรื่องที่ต้องพูดตรง ๆ** ไม่มีการบันทึกการยกเว้นเงื่อนไขรายได้สำหรับหมวดใดเลย แม้แต่ใต้รายการแคบ ๆ ของมาตรา 11(4) [[n_income]] (ตรวจสอบแล้ว 2026-11-27) และตัวเลขสองชุดอยู่คู่กันเป็นตัวเลขที่มีวันที่กำกับ ไม่ใช่แนวทางเดียว: 40,000 บาทเป็นตัวเลขของแฟ้มสัญชาติ [[n_income]] (ตรวจสอบแล้ว 2026-11-27) ส่วนช่วง 25,000 ถึง 50,000 บาทเป็นตัวเลขของโต๊ะใบอนุญาต [[nat_salary]] (ตรวจสอบแล้ว 2026-11-27) หลักฐานทั้งหมดคือเอกสารของกรมสรรพากร วัดเป็นปี ไม่ใช่เดือน — และ 3 ปีก็นิ่งพอกับเพดานรายเดือน"
+        },
+        {
+          "id": "nationality-conditioned",
+          "heading": "Where nationality enters the file",
+          "kind": "prose",
+          "body": "**Nationality enters the process twice: through published instruments, and through mechanisms the instruments describe without ever completing.** Each entry below carries the status the corpus gives it.\n\n- **At the consular stage — a published roster.** Thirty nationalities, including Bangladesh, Pakistan, India, Nepal, Sri Lanka, China, Nigeria, Ghana, Somalia and Sudan, must file extra documents for a Thai visa at some missions, and they file everything in triplicate [[nat_consular]] (verified 2026-11-28). The list governs applications lodged abroad by residents of the mission's district — not files opened inside Thailand.\n- **Inside the country — a mechanism, not a roster.** An extension of stay for tourism purposes is barred to any person of a nationality or class specified by the Immigration Bureau's monitoring committee; the instrument states that the list exists and who sets it, but the list itself has never been published [[x_nat_class]] (verified 2026-11-28).\n- **At the work-permit desk — discretion, the corpus's own word.** Extra scrutiny applies to nationality groups that require security monitoring, and the officer applying the order decides which groups qualify, because the group list is unpublished [[nat_scrutiny]] (verified 2026-11-27).\n- **Beyond the instruments — reported practice, flagged unverified out loud.** Nationals of some South Asian and African countries report being asked for fingerprints and police verification when extending status inside Thailand, yet no published instrument imposes any such condition by nationality [[nat_ext_practice]] (verified 2026-11-28). Reports exist; text does not.\n\n**One 2026 change runs the other way, showing nationality is not the only lever:** since late August 2026, every DTV applicant regardless of nationality must add a criminal-record clearance and proof of at least seven nights of accommodation [[nat_dtv_docs]] (verified 2026-11-27).\n\n**Read together, a graded system:** one published roster at the missions, one published mechanism inside the country, one named-but-unpublished monitoring category, one practice the corpus carries as report rather than rule [[nat_consular]] [[x_nat_class]] [[nat_scrutiny]] [[nat_ext_practice]] (verified 2026-11-27 to 2026-11-28). Here, at least, an extra burden is visible on a published page — other lists in this section are not published at all [[nat_consular]] (verified 2026-11-28).",
+          "heading_th": "สัญชาติเข้ามาในแฟ้มตรงไหนบ้าง",
+          "body_th": "**สัญชาติเข้ามาในกระบวนการนี้สองทาง:** ผ่านเอกสารที่ประกาศไว้จริง และผ่านกลไกที่เอกสารบรรยายไว้แต่ไม่เคยเปิดรายชื่อให้ครบ แต่ละรายการข้างล่างถือสถานะตามที่สารบบบันทึกไว้\n\n- **ที่ขั้นสถานกงสุล — บัญชีรายชื่อที่ประกาศตรง ๆ** มีสัญชาติ 30 ชาติ รวมถึงบังกลาเทศ ปากีสถาน อินเดีย เนปาล ศรีลังกา จีน ไนจีเรีย กานา โซมาเลีย และซูดาน ที่ต้องยื่นเอกสารเพิ่มเติมสำหรับวีซ่าไทยในบางสถานกงสุล และต้องยื่นสามชุดเสมอ [[nat_consular]] (ตรวจสอบแล้ว 2026-11-28) รายการนี้ใช้กับคำร้องที่ยื่นในต่างประเทศโดยผู้อยู่ในเขตอำนาจของสถานกงสุลนั้น — ไม่ใช่แฟ้มที่เปิดภายในประเทศไทย\n- **ภายในประเทศ — กลไก ไม่ใช่บัญชีรายชื่อ** การขออยู่ต่อเพื่อวัตถุประสงค์การท่องเที่ยวห้ามทำสำหรับบุคคลที่มีสัญชาติหรือจำพวกที่คณะกรรมการติดตามของสำนักงานตรวจคนเข้าเมืองกำหนด ตัวประกาศบอกว่ารายการมีอยู่และใครเป็นผู้ตั้ง แต่ไม่เคยประกาศตัวรายการเอง [[x_nat_class]] (ตรวจสอบแล้ว 2026-11-28)\n- **ที่โต๊ะใบอนุญาตทำงาน — ดุลพินิจ ตามคำของสารบบเอง** การตรวจสอบเพิ่มเติมบังคับใช้กับกลุ่มสัญชาติที่ต้องจับตาด้านความมั่นคง และเจ้าหน้าที่ผู้บังคับใช้คำสั่งคือผู้ตัดสินว่ากลุ่มใดเข้าข่าย เพราะรายชื่อกลุ่มไม่เคยถูกประกาศ [[nat_scrutiny]] (ตรวจสอบแล้ว 2026-11-27)\n- **พ้นจากตัวบท — ปฏิบัติที่ถูกรายงาน และกำกับไว้เองว่ายังไม่ยืนยัน** ผู้ถือสัญชาติบางประเทศในเอเชียใต้และแอฟริกรายงานว่าถูกขอให้พิมพ์ลายนิ้วมือและตรวจสอบประวัติตำรวจระหว่างขออยู่ต่อในประเทศ แต่ไม่มีเอกสารที่ประกาศฉบับใดกำหนดเงื่อนไขตามสัญชาติแบบนี้ [[nat_ext_practice]] (ตรวจสอบแล้ว 2026-11-28) มีรายงาน ไม่มีตัวบท\n\n**การเปลี่ยนแปลงปี 2026 หนึ่งครั้งชี้ว่าสัญชาติไม่ใช่คานเดียวของระบบ:** ตั้งแต่ปลายเดือนสิงหาคม 2026 ผู้ยื่น DTV ทุกคนไม่ว่าสัญชาติใด ต้องแนบหนังสือรับรองความประพฤติและหลักฐานที่พักอาศัยอย่างน้อย 7 คืนเพิ่มเติม [[nat_dtv_docs]] (ตรวจสอบแล้ว 2026-11-27)\n\n**มองสี่รายการรวมกันจะเห็นระบบเป็นขั้นบันได:** บัญชีรายชื่อที่ประกาศหนึ่งใบที่สถานกงสุล กลไกที่ประกาศหนึ่งตัวภายในประเทศ ประเภทการจับตาที่ตั้งชื่อไว้แต่ไม่ประกาศรายชื่อหนึ่งกลุ่ม และปฏิบัติที่เก็บไว้ในฐานะรายงานไม่ใช่กฎหนึ่งข้อ [[nat_consular]] [[x_nat_class]] [[nat_scrutiny]] [[nat_ext_practice]] (ตรวจสอบแล้ว 2026-11-27 ถึง 2026-11-28) ภาระสามชุดของรายการระดับกงสุลก็มีนัยของมัน: อย่างน้อยตรงนี้ก็เป็นภาระที่เห็นได้บนหน้าที่ประกาศไว้ ต่างจากรายการอื่นในส่วนนี้ที่ไม่เคยเปิดเผยเลย [[nat_consular]] (ตรวจสอบแล้ว 2026-11-28)"
+        },
+        {
+          "id": "the-wait",
+          "heading": "The published wait",
+          "kind": "prose",
+          "body": "**Naturalisation has a published processing time: 730 days, end to end** — running from the National Police Special Branch checks through Cabinet approval, the oath, and Gazette publication [[n_730]] (verified 2026-11-27).\n\n**Every stop is part of the number.** The checks come first, then the Cabinet decision, then the oath, then the naturalisation is announced in the Gazette: the published 730 days covers all four stages, not the drafting desk alone [[n_730]] (verified 2026-11-27) — and the Gazette publication is itself the moment the change becomes published fact [[n_730]] (verified 2026-11-27).\n\n**Two qualifications keep the number honest.** The corpus records no shorter published time for any category of applicant, and the text fixes the duration without promising a decision at its end — a published total, not a guarantee. The pipeline crosses three separate authorities, police, Cabinet and Gazette, and the standard measures the whole crossing rather than any single office [[n_730]] (verified 2026-11-27).\n\n**Meanwhile the other clocks keep running.** Domicile years from the certificate and register years from the marriage continue to count while the file travels through Special Branch and Cabinet [[n_730]] (verified 2026-11-27) — and the conditions verified at filing are verified against the record as it stood that day.\n\nSomeone arriving from the permanent-residence guide holds one number already: the five-year domicile count starts at the certificate, and the 730 days of published processing sit on top of it, a span from a different statute running at its own speed. The oath and the Gazette also complete what the renunciation condition begins — the file reaches publication with its declarations already lodged [[n_renounce]] (verified 2026-11-27).\n\n**One comparison the corpus itself invites:** a pending permanent-residence file carries no fixed term [[pr_pending]] (verified 2026-12-19), while the naturalisation file carries a published 730 days [[n_730]] (verified 2026-11-27). Two waits — one numbered, one deliberately not.\n\n**And one comparison inside the own statute:** the section 9 spouse-route chart publishes its own total, **475 days**, against the 730 of ordinary naturalisation [[n_475]] (verified 2026-12-25) — a shorter published pipeline for the narrower claim, with the same reading: a standard, not a guarantee [[n_475]] (verified 2026-12-25).",
+          "heading_th": "ระยะเวลาที่ประกาศไว้",
+          "body_th": "**การแปลงสัญชาติมีระยะเวลาดำเนินการที่ประกาศไว้: รวมทั้งสิ้น 730 วัน ทั้งสาย** นับจากการตรวจสอบของตำรวจสันติบาล ผ่านคณะรัฐมนตรี คำปฏิญาณ และการประกาศในราชกิจจานุเบกษา [[n_730]] (ตรวจสอบแล้ว 2026-11-27)\n\n**ทุกชื่อในสายเป็นส่วนหนึ่งของตัวเลข** การตรวจมาก่อน ตามด้วยมติคณะรัฐมนตรี จากนั้นกล่าวคำปฏิญาณ แล้วจึงประกาศในราชกิจจานุเบกษา: ยอดรวม 730 วันครอบคลุมทั้งสี่ขั้น ไม่ใช่แค่ขั้นจัดทำเอกสาร [[n_730]] (ตรวจสอบแล้ว 2026-11-27) และการประกาศในราชกิจจานุเบกษานี่เองคือช่วงที่การเปลี่ยนสถานะกลายเป็นข้อเท็จจริงที่ประกาศต่อสาธารณะ\n\n**ข้อจำกัดสองข้อที่รักษาความซื่อสัตย์ของตัวเลข** สารบบไม่มีบันทึกเวลาที่ประกาศว่าสั้นกว่านี้สำหรับผู้ขอหมวดใดเลย และตัวบทกำหนดระยะเวลาโดยไม่รับสัญญาว่าจะมีผลภายในวันนั้น — ยอดรวมที่ประกาศ ไม่ใช่การรับประกัน เส้นทางยังผ่านสามหน่วยงานแยกกัน คือตำรวจ คณะรัฐมนตรี และราชกิจจานุเบกษา มาตรฐานที่ประกาศจึงวัดทั้งเส้นทาง ไม่ใช่สำนักงานใดสำนักงานหนึ่ง [[n_730]] (ตรวจสอบแล้ว 2026-11-27)\n\n**ระหว่างที่แฟ้มเดินทาง นาฬิกาอีกสองเรือนยังเดินต่อ** ปีภูมิลำเนานับจากใบสำคัญฯ และปีทะเบียนสมรสเดินต่อไปขณะแฟ้มอยู่ที่สันติบาลและคณะรัฐมนตรี [[n_730]] (ตรวจสอบแล้ว 2026-11-27) และเงื่อนไขที่ยืนยันกันวันยื่นคือยืนยันกับเอกสาร ณ วันยื่นนั้น\n\nผู้อ่านที่ผ่านคู่มือถิ่นที่อยู่ถาวรมาถึงตรงนี้มีตัวเลขอยู่ในมือหนึ่งตัวแล้ว — การนับ 5 ปีที่เริ่มที่ใบสำคัญฯ — และ 730 วันของการประมวลผลตามเวลาประกาศซ้อนอยู่ข้างบน เป็นช่วงเวลาคนละฉบับกฎหมายที่เดินคนละความเร็ว คำปฏิญาณและการประกาศในราชกิจจานุเบกษายังปิดจบสิ่งที่เงื่อนไขการสละสัญชาติเริ่มไว้: แฟ้มมาถึงการประกาศพร้อมคำแสดงเจตนาที่ยื่นไว้ก่อนแล้ว [[n_renounce]] (ตรวจสอบแล้ว 2026-11-27)\n\n**การเทียบที่สารบบชวนไว้เอง:** แฟ้มถิ่นที่อยู่ถาวรระหว่างพิจารณาไม่มีกำหนดเวลาเลย [[pr_pending]] (ตรวจสอบแล้ว 2026-12-19) ขณะที่แฟ้มแปลงสัญชาติมีตัวเลขที่ประกาศไว้ 730 วัน [[n_730]] (ตรวจสอบแล้ว 2026-11-27) การรอสองแบบนี้ — หนึ่งมีตัวเลขกำกับ อีกหนึ่งถูกกำหนดไว้ว่าไม่มีตัวเลข\n\n**และการเทียบภายในกฎหมายฉบับเดียวกัน:** ผังทางสมรส มาตรา 9 ประกาศยอดของมันเอง — **475 วัน** เทียบกับ 730 วันของการแปลงสัญชาติทั่วไป [[n_475]] (ตรวจสอบแล้ว 2026-12-25) สายที่สั้นกว่าสำหรับข้ออ้างที่แคบกว่า และต้องอ่านแบบเดียวกัน: มาตรฐานที่ประกาศ ไม่ใช่คำสัญญา [[n_475]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "discretion",
+          "heading": "Discretion, named as discretion",
+          "kind": "prose",
+          "body": "**This is the centre of the guide, and the law states it plainly: permission or refusal of naturalisation sits wholly in the Minister's discretion** [[n_discretion]] (verified 2026-11-27). The published text names the decision-maker and attaches no entitlement to any combination of conditions.\n\n**Discretion means what the corpus records.** Every condition above — the section 11(4) framing, the income floor, the renunciation declarations — describes what a complete file contains; none of them describes how the Minister decides [[n_discretion]] (verified 2026-11-27). A file can satisfy every published condition and still be refused, and the instruments record that outcome as lawful on its face.\n\n**The 730-day standard does not soften this.** It describes the pipeline's stages and duration, not the substance of the decision, which stays exactly where the Act places it [[n_730]] (verified 2026-11-27).\n\n**Nor is there, on the record, a published way to argue back.** No appeal against a refusal appears anywhere in the nationality instruments collected here, and the honest rendering of that silence is silence itself: the recorded answer to \"what happens after a refusal?\" is that the corpus has none.\n\n**Hold the proportion fixed:** the conditions are citable, dated and checkable; the decision is none of those, because the instrument assigns it to a person holding an office [[n_discretion]] (verified 2026-11-27). Permanent residence is a status granted inside published rules; naturalisation is a decision made on top of them. The published process — Special Branch, Cabinet, Gazette — stands in the record as named stages: the instruments publish the journey and reserve the verdict [[n_730]] (verified 2026-11-27).\n\n**One ministry sits at two different heights.** The same ministerial approval that closes a permanent-residence file, after a committee has decided it [[pr_interview]] (verified 2026-12-19), sits over naturalisation with no published committee answer above it at all [[n_discretion]] (verified 2026-11-27).",
+          "heading_th": "ดุลพินิจที่กฎหมายระบุว่าเป็นดุลพินิจ",
+          "body_th": "**นี่คือใจกลางของคู่มือ และกฎหมายเขียนไว้ไม่อ้อมค้อม:** การอนุญาตหรือปฏิเสธการแปลงสัญชาติอยู่ในดุลพินิจของรัฐมนตรีทั้งหมด [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27) ตัวบทระบุชื่อผู้ตัดสินไว้ชัดเจน โดยไม่ผูกสิทธิใด ๆ ไว้กับเงื่อนไขชุดใดชุดหนึ่ง\n\n**ดุลพินิจหมายความว่าอย่างที่สารบบบันทึกไว้ทุกประการ** เงื่อนไขทั้งหมดในตอนก่อนหน้า ทั้งกรอบมาตรา 11(4) เพดานรายได้ และคำแสดงเจตนาสละสัญชาติ อธิบายได้แค่ว่าแฟ้มที่สมบูรณ์ต้องมีอะไรบ้าง แต่ไม่มีข้อใดอธิบายว่ารัฐมนตรีตัดสินใจอย่างไร [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27) แฟ้มที่ผ่านทุกเงื่อนไขที่ประกาศแล้วก็ยังอาจถูกปฏิเสธได้ และตัวเอกสารบันทึกผลแบบนั้นไว้ว่าชอบด้วยกฎหมาย\n\n**มาตรฐาน 730 วันไม่ทำให้นุ่มลง** มันอธิบายได้แค่ขั้นตอนและความยาวของกระบวนการ ไม่แตะเนื้อของคำวินิจฉัย ซึ่งอยู่ที่ตำแหน่งที่พระราชบัญญัติกำหนดไว้นั่นเอง [[n_730]] (ตรวจสอบแล้ว 2026-11-27)\n\n**และไม่มีกลไกโต้แย้งที่ประกาศไว้ปรากฏในบันทึก** การอุทธรณ์การปฏิเสธไม่ปรากฏในเอกสารสัญชาติที่เก็บรวบรวมที่นี่เลย และคำตอบที่ซื่อสัตย์ที่สุดต่อความเงียบนี้ก็คือตัวความเงียบเอง: ส่วนที่บันทึกไว้สำหรับคำถามว่าอะไรเกิดหลังการปฏิเสธ คือสารบบไม่มีคำตอบให้\n\n**คงสัดส่วนให้อ่านออก:** เงื่อนไขอ้างอิงได้ มีวันที่กำกับ และตรวจสอบได้ ส่วนคำวินิจฉัยไม่เข้าสักข้อ เพราะกฎหมายมอบมันไว้กับบุคคลที่ดำรงตำแหน่ง [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27) ถิ่นที่อยู่ถาวรคือสถานะที่ได้รับภายในกฎที่ประกาศ ส่วนการแปลงสัญชาติคือคำวินิจฉัยที่อยู่เหนือกฎนั้น กระบวนการที่ประกาศไว้ ทั้งการตรวจของสันติบาล ขั้นคณะรัฐมนตรี และราชกิจจานุเบกษา ล้วนอยู่ในสารบบในฐานะขั้นตอนที่ระบุชื่อ [[n_730]] (ตรวจสอบแล้ว 2026-11-27): เอกสารเผยแพร่เส้นทางเดิน แต่สงวนคำตัดสินไว้\n\n**กระทรวงเดียวนั่งอยู่สองระดับไม่เท่ากัน** ความเห็นชอบของรัฐมนตรีเดียวกันที่ปิดแฟ้มถิ่นที่อยู่ถาวร หลังจากคณะกรรมการได้วินิจฉัยไปแล้ว [[pr_interview]] (ตรวจสอบแล้ว 2026-12-19) ยืนอยู่เหนือการแปลงสัญชาติโดยไม่มีคำวินิจฉัยของคณะกรรมการใดประกาศไว้คั่นกลางเลย [[n_discretion]] (ตรวจสอบแล้ว 2026-11-27)"
+        },
+        {
+          "id": "renouncing",
+          "heading": "The renunciation declarations",
+          "kind": "checklist",
+          "body": "- **Declaration of intention to renounce** the original nationality, lodged with the applicant's own diplomatic mission — with evidence that the declaration was actually made [[n_renounce]] (verified 2026-11-27)\n- **The other edge of the same rule:** evidence of continued use of the original nationality is recorded as a ground for revocation after naturalisation [[n_renounce]]\n- **Bangladeshi nationals: automatic loss** on voluntary acquisition of another nationality, unless a renunciation declaration is made under the laws of the country being naturalised into [[n_bd_loss]] [[n_bd_loss]] (verified 2026-11-27)\n- **The loss attaches to the act of acquisition**, not to anything done later — and the mission declaration above is that instrument [[n_bd_loss]]\n- **No OCI-style fallback** stands between the two citizenships for a Bangladeshi naturalising in Thailand [[n_bd_loss]]\n- **Made to your own mission, not to Thai authorities** — the declaration's shape is specific in the record, and evidence of it belongs in the file [[n_renounce]] (verified 2026-11-27)\n- **A fact of the other state's law, not a Thai condition** — the recorded consequence is stated at acquisition [[n_bd_loss]] (verified 2026-11-27)",
+          "heading_th": "คำแสดงเจตนาสละสัญชาติ",
+          "body_th": "- [[n_renounce]] — **คำแสดงเจตนาที่จะสละ** สัญชาติเดิม ยื่นไว้ต่อสถานทูตหรือสถานกงสุลของประเทศตน พร้อมหลักฐานว่าได้ทำคำแสดงเจตนานั้นจริง (ตรวจสอบแล้ว 2026-11-27)\n- [[n_renounce]] — **อีกด้านหนึ่งของกฎเดียวกัน:** หลักฐานว่ายังใช้สัญชาติเดิมอยู่ ถูกบันทึกเป็นเหตุแห่งการเพิกถอนสัญชาติภายหลังแปลงสัญชาติแล้ว\n- [[n_bd_loss]] — **ผู้ถือสัญชาติบังกลาเทศ: สิ้นสุดโดยอัตโนมัติ** เมื่อได้สัญชาติอื่นโดยสมัครใจ เว้นแต่จะได้ทำคำแสดงเจตนาสละสัญชาติตามกฎหมายของประเทศที่แปลงสัญชาติ [[n_bd_loss]] (ตรวจสอบแล้ว 2026-11-27)\n- [[n_bd_loss]] — **ความสิ้นสุดผูกกับการได้มาซึ่งสัญชาติใหม่** ไม่ใช่การกระทำในภายหลัง — และคำแสดงเจตนาที่ยื่นต่อสถานทูตของตนข้างบนคือเอกสารตามบทนั้น\n- [[n_bd_loss]] — **ไม่มีสถานะสำรองทำนอง OCI** คั่นกลางระหว่างสัญชาติทั้งสองสำหรับผู้แปลงสัญชาติจากบังกลาเทศในประเทศไทย\n- [[n_renounce]] — **กระทำต่อหน่วยงานของประเทศตน ไม่ใช่ต่อเจ้าหน้าที่ไทย** — รูปแบบของคำแสดงเจตนาถูกระบุไว้ในสารบบชัดเจน และหลักฐานของมันต้องอยู่ในแฟ้มด้วย (ตรวจสอบแล้ว 2026-11-27)\n- [[n_bd_loss]] — **เป็นข้อเท็จจริงตามกฎหมายอีกรัฐ ไม่ใช่เงื่อนไขของไทย** — ผลที่บันทึกไว้ผูกกับเวลาที่ได้มา (ยืนยันแล้ว 2026-11-27)"
+        },
+        {
+          "id": "what-pr-gives-first",
+          "heading": "What permanent residence gives first",
+          "kind": "prose",
+          "body": "**The citizenship path is long, and permanent residence is the published way to be inside it early.** Three facts from the PR guide read differently from this end of the road.\n\n- **The clock.** Naturalisation counts its five-year domicile period from the residence certificate, not from arrival [[pr_clock]] (verified 2026-11-27). Every year spent on extension stamps before the certificate exists counts toward the three-year extension gate — and toward nothing here.\n- **The paper trail.** Permanent residence does not remove the work-permit duty [[pr_still_permit]] (verified 2026-12-19) — and that surviving duty is precisely what builds the record the income condition later reads: permits, salary letters and tax years, assembled under the PR file and cited again in the nationality file.\n- **The travel rule — the sharpest of the three.** Leaving without a re-entry permit forfeits permanent residence [[pr_reentry]] (verified 2026-12-19), and a forfeit mid-wait reaches past the status itself: the certificate on which the domicile clock runs is the very certificate that is lost.\n\nThe certificate even ends the rhythm that produced it: the annual extensions and the 180-day pending blocks belong to the pre-certificate file [[pr_pending]] (verified 2026-12-19). The two guides meet at that one document — read from either side, it is where the counted years change which clock they fill.\n\n**Each of the three facts points the same way: a duty from the permanent-residence era becomes evidence in the citizenship era.** The numbers in this guide — 730 days, THB 40,000, section 11(4) — all rest on a certificate that stays valid, a permit that stays current, and a re-entry permit that stays in the passport.\n\nNothing in the corpus merges the two paths into a single promise; what it offers is a dated, citable staircase — the quota, then the gate, then the certificate, then the clock it starts — and at the top of those years, a ministerial decision that no step guarantees.\n\n**Three moves before the file opens.** Build the tax years the income condition will read: keep the permit current and the withholding records clean for three full years [[n_income]] (verified 2026-11-27). Lodge the renunciation declaration with your own mission early — it is the one document another state controls [[n_renounce]] (verified 2026-11-27). And before filing, carry the assembled set to the desk that owns your domicile and ask for a pre-filing check: the published pipeline is checks all the way up, and a review before filing is the cheapest place to learn what the first check will ask for [[nat_filing_place]] (verified 2026-12-25) [[n_730]] (verified 2026-11-27).",
+          "heading_th": "ถิ่นที่อยู่ถาวรให้อะไรก่อน",
+          "body_th": "**เส้นทางสู่สัญชาติยาว และการมีถิ่นที่อยู่ถาวรคือทางที่ประกาศไว้สำหรับเข้าไปอยู่ในเส้นทางนั้นตั้งแต่ต้น** ข้อเท็จจริงสามข้อจากคู่มือถิ่นที่อยู่ถาวรอ่านต่างออกไปเมื่อมองจากปลายทางนี้\n\n- **นาฬิกา** การแปลงสัญชาตินับระยะเวลาภูมิลำเนา 5 ปีตั้งแต่ใบสำคัญถิ่นที่อยู่ ไม่ใช่วันแรกที่เดินทางเข้ามา [[pr_clock]] (ตรวจสอบแล้ว 2026-11-27) ทุกปีที่อยู่ภายใต้ตราประทับอยู่ต่อก่อนมีใบสำคัญฯ นับให้เกณฑ์การอยู่ต่อรายปีครบ 3 ปีได้ — แต่นับให้เรือนนี้ไม่ได้แม้ปีเดียว\n- **เอกสารหลักฐาน** ถิ่นที่อยู่ถาวรไม่ถอดหน้าที่ใบอนุญาตทำงานออก [[pr_still_permit]] (ตรวจสอบแล้ว 2026-12-19) — และหน้าที่ที่อยู่รอดนั้นเองคือสิ่งที่สร้างบันทึกซึ่งเงื่อนไขรายได้จะอ่านในภายหลัง: ใบอนุญาต หนังสือรับรองเงินเดือน และปีภาษี ที่ประกอบขึ้นใต้แฟ้มถิ่นที่อยู่ถาวร แล้วถูกอ้างอีกครั้งในแฟ้มสัญชาติ\n- **กฎการเดินทาง — แรงที่สุดในสามข้อ** การออกนอกประเทศโดยไม่ถือใบอนุญาตกลับเข้าประเทศทำให้ถิ่นที่อยู่ถาวรสิ้นสุด [[pr_reentry]] (ตรวจสอบแล้ว 2026-12-19) และการสิ้นสิทธิกลางการรอส่งผลไกลกว่าตัวสถานะเอง เพราะใบสำคัญฯ ที่เป็นจุดเริ่มของนาฬิกาภูมิลำเนาคือใบสำคัญฯ ที่จะสูญเสียไปนั่นเอง\n\nใบสำคัญฯ ยังปิดจบช่วงเวลาก่อนหน้ามัน: ตราประทับอยู่ต่อรายปีและช่วง 180 วันระหว่างรอเป็นของแฟ้มก่อนมีใบสำคัญฯ [[pr_pending]] (ตรวจสอบแล้ว 2026-12-19) คู่มือสองเล่มจึงพบกันที่เอกสารชิ้นเดียวนี้ และไม่ว่าอ่านจากฝั่งไหน มันคือจุดที่บอกว่าการนับปีที่เดินอยู่คือนาฬิกาเรือนใด\n\n**ข้อเท็จจริงทั้งสามชี้ทิศเดียวกัน: หน้าที่ในยุคถิ่นที่อยู่ถาวรอ่านเป็นหลักฐานในยุคสัญชาติในภายหลัง** ตัวเลขของคู่มือนี้ทั้ง 730 วัน 40,000 บาท และมาตรา 11(4) ล้วนตั้งอยู่บนใบสำคัญฯ ที่ยังมีผล ใบอนุญาตที่ไม่ขาดช่วง และใบอนุญาตกลับเข้าประเทศที่ยังอยู่ในหนังสือเดินทาง\n\nไม่มีสิ่งใดในสารบบรวมเส้นทางสองสายเข้าเป็นคำมั่นเดียว สิ่งที่มันให้คือบันไดที่อ้างอิงได้และมีวันที่กำกับ: โควตา แล้วเกณฑ์ แล้วใบสำคัญฯ แล้วนาฬิกาที่ใบนั้นเริ่ม — และบนยอดของปีเหล่านั้นคือคำวินิจฉัยของรัฐมนตรีที่ไม่มีขั้นใดรับประกัน\n\n**สามสิ่งที่เริ่มได้ก่อนแฟ้มเปิด** สร้างปีภาษีที่เงื่อนไขรายได้จะอ่านในภายหลัง: รักษาใบอนุญาตทำงานให้ไม่ขาดช่วง และใบรับรองการหักภาษีให้เรียบร้อยครบสามปีเต็ม [[n_income]] (ตรวจสอบแล้ว 2026-11-27) ยื่นคำแสดงเจตนาสละสัญชาติต่อสถานทูตของตนแต่เนิ่น ๆ — นั่นคือเอกสารชิ้นเดียวที่อีกประเทศเป็นผู้ถือ [[n_renounce]] (ตรวจสอบแล้ว 2026-11-27) และก่อนยื่นจริง ให้นำชุดเอกสารที่รวมเสร็จแล้วไปให้ช่องที่รับผิดชอบภูมิลำเนาของคุณตรวจดู ทั้งสายที่ประกาศไว้คือการตรวจสอบตั้งแต่ต้นจนจบ และการให้ตรวจก่อนยื่นคือจุดที่ถูกที่สุดในการรู้ว่าด่านแรกจะขออะไร [[nat_filing_place]] (ตรวจสอบแล้ว 2026-12-25) [[n_730]] (ตรวจสอบแล้ว 2026-11-27)"
+        }
+      ],
+      "title_th": "จากถิ่นที่อยู่ถาวรสู่สัญชาติไทย",
+      "summary_th": "เงื่อนไขการแปลงสัญชาติหลังมีถิ่นที่อยู่ถาวร — รายการตรวจคุณสมบัติ ช่องยื่นของตำรวจ มาตรา 11(4) เพดานรายได้ กลไกด้านสัญชาติ การรอ 475 และ 730 วัน และดุลพินิจของรัฐมนตรี"
+    },
+    {
+      "id": "working-in-thailand",
+      "area": "work",
+      "title": "Working in Thailand — the permit, the definition, the price",
+      "summary": "A ten-second self-check first — does your activity count as work, does your stay allow it, can you apply — then the permit definition, the employer route, the scope, and what each wrong step costs, every number cited to its dated rule.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_employer",
+        "r_company",
+        "r_nothing"
+      ],
+      "sources": [
+        "s_tvc_gaz",
+        "s_ed2560",
+        "s_doe_leaflet",
+        "s_mol_prohibited"
+      ],
+      "sections": [
+        {
+          "id": "can-you-work",
+          "heading": "Are you allowed to work? Check the five doors",
+          "kind": "checklist",
+          "body": "- **Does the activity count as work?** Engaging in any occupation or business — self-employed, unpaid, or paid from abroad — all count [[w_def]] (verified 2026-11-28) [[w_self]] (verified 2026-11-27)\n- **Does your stay carry a work right?** No: the marriage-based extension is permission to remain and confers no right to work [[w_marriage_no_right]] (verified 2026-11-27)\n- **Can you apply at all?** Domiciled or temporarily admitted applies; tourist or transit entry does not [[w_eligibility]] (verified 2026-11-27)\n- **Is the occupation open to foreigners?** Check the job against the prohibited list — programming and software development are not on it [[w_prohibited]] (verified 2026-11-27)\n- **Is there an employer to file?** The published route runs through the employing side: section 59, form บต.25, filed by the employer [[w_form]] (verified 2026-11-27)\n\n**Five doors, one order.** The admission class is read before the employment record [[w_eligibility]] (verified 2026-11-27); any door that stays shut is the next thing to fix, not something to file around [[w_false]] (verified 2026-11-27). The sections below give each door its dated source.",
+          "heading_th": "ทำงานได้ไหม ตรวจห้าประตูก่อน",
+          "body_th": "- [[w_def]] [[w_self]] — **กิจกรรมนับเป็นงานไหม** การประกอบอาชีพหรือกิจการใด ๆ — ทำเอง ไม่ได้เงิน หรือมีผู้จ่ายอยู่ต่างประเทศ — นับเป็นงานทั้งหมด (ตรวจสอบแล้ว 2026-11-28 และ 2026-11-27)\n- [[w_marriage_no_right]] — **การอยู่ต่อให้สิทธิ์ทำงานไหม** ไม่ให้: การอยู่ต่อตามฐานคู่สมรสคือสิทธิ์อยู่ในราชอาณาจักร ไม่มีสิทธิ์ทำงานแฝงอยู่ (ตรวจสอบแล้ว 2026-11-27)\n- [[w_eligibility]] — **คุณมีสิทธิ์ยื่นไหม** มีภูมิลำเนาหรือได้รับอนุญาตให้เข้ามาชั่วคราว = ยื่นได้ นักท่องเที่ยวหรือคนผ่านแดน = ไม่ได้ (ตรวจสอบแล้ว 2026-11-27)\n- [[w_prohibited]] — **สาขาอาชีพเปิดให้คนต่างด้าวไหม** เทียบตำแหน่งงานกับบัญชีห้าม — โปรแกรมมิงและพัฒนาซอฟต์แวร์ไม่อยู่ในบัญชี (ตรวจสอบแล้ว 2026-11-27)\n- [[w_form]] — **มีนายจ้างที่ยื่นให้ไหม** เส้นทางที่ประกาศไว้วิ่งผ่านฝั่งผู้จ้าง: มาตรา ๕๙ แบบ บต.25 และผู้ยื่นคือนายจ้าง (ตรวจสอบแล้ว 2026-11-27)\n\n**ห้าประตู หนึ่งลำดับ** ประเภทการเข้าเมืองถูกอ่านก่อนทะเบียนการจ้างงานเสมอ [[w_eligibility]] (ตรวจสอบแล้ว 2026-11-27) ประตูไหนที่ยังปิดอยู่คือสิ่งถัดที่ต้องแก้ ไม่ใช่สิ่งที่ข้ามด้วยการยื่น [[w_false]] (ตรวจสอบแล้ว 2026-11-27) บทข้างล่างให้แหล่งอ้างอิงที่มีวันที่กำกับของแต่ละประตู"
+        },
+        {
+          "id": "what-counts-as-work",
+          "heading": "The definition is wider than it feels",
+          "kind": "prose",
+          "body": "**One sentence in the Emergency Decree decides everything else in this guide.** Work is defined in section 5 — not section 4, which lists what the Act does not reach — and as amended by (No. 2) B.E. 2561, the definition is engaging in any occupation or business, whether or not there is an employer [[w_def]] (verified 2026-11-28). The law looks at the activity, not the payroll.\n\n**Working for yourself falls inside the definition; so does work that pays nothing, and work whose payer sits in another country** [[w_self]] (verified 2026-11-27). The remote freelancer, the founder of an unpaid project, the teacher paid from abroad — the Act calls all three workers, and each needs what an office employee needs: a permit. Without one, nothing else here matters yet.\n\n**Labels change nothing.** \"Helping out\", \"interning\", \"just for now\" — work that feels informal sits inside the definition all the same [[w_def]]. The question is not \"do I technically have a job here?\" but \"are you engaging in an occupation?\" — one section 5 answers without looking at contracts or bank statements [[w_self]].",
+          "heading_th": "คำว่า \"ทำงาน\" กว้างกว่าที่คิด",
+          "body_th": "**ทุกสิ่งในคู่มือนี้แขวนอยู่กับประโยคเดียวในพระราชกำหนดฯ** คำนิยาม \"การทำงาน\" อยู่ในมาตรา ๕ — ไม่ใช่มาตรา ๔ ที่บัญชีไว้ว่ากฎหมายไม่ครอบคลุม — และตามฉบับแก้ไข (ฉบับที่ ๒) พ.ศ. ๒๕๖๑ การทำงานหมายความว่า ทำงานในอาชีพหรือกิจการใด ๆ โดยมีนายจ้างหรือไม่มีก็ได้ [[w_def]] (ตรวจสอบแล้ว 2026-11-28) กฎหมายมองที่ตัวกิจกรรม ไม่ใช่ที่สลิปเงินเดือน\n\n**งานทำเองอยู่ในนิยาม งานที่ไม่ได้เงินก็อยู่ และงานที่ผู้จ่ายอยู่ต่างประเทศก็อยู่ด้วย** [[w_self]] (ตรวจสอบแล้ว 2026-11-27) ฟรีแลนซ์ระยะไกล ผู้ก่อตั้งโปรเจกต์ที่ยังไม่เคยจ่ายเงินเดือนให้ใคร ครูที่รับค่าสอนจากต่างประเทศ — กฎหมายเรียกทั้งสามว่าเป็นคนทำงานเท่ากันหมด และแต่ละคนต้องการสิ่งเดียวกับพนักงานออฟฟิศ: ใบอนุญาต ถ้ายังไม่มี อื่นทั้งหมดในคู่มือนี้ยังไม่ต้องพูดถึง\n\n**ป้ายกำกับไม่เปลี่ยนอะไร** \"มาช่วยงาน\" \"มาฝึกงาน\" \"ทำไปพลาง ๆ ก่อน\" — งานที่รู้สึกไม่เป็นทางการก็อยู่ในนิยามเหมือนกัน [[w_def]] และคำถามที่ถูกไม่ใช่ \"ที่นี่ฉันมีงานทำในทางเทคนิคไหม\" แต่คือ \"คุณกำลังประกอบอาชีพหรือกิจการอยู่หรือไม่\" ซึ่งมาตรา ๕ ตอบโดยไม่ดูสัญญาจ้างหรือบัญชีธนาคาร [[w_self]]"
+        },
+        {
+          "id": "staying-is-not-working",
+          "heading": "Your extension of stay is not a licence to work",
+          "kind": "prose",
+          "body": "**The marriage-based extension is permission to remain in the Kingdom, and nothing more: it confers no right to work** [[w_marriage_no_right]] (verified 2026-11-27). It is the most misunderstood document in this whole area — the stamp that keeps the household legal keeps the spouse lawful at home, not at a desk, and the text of the stamp itself says so.\n\n**The confusion is forgivable, because the extension reads like a status.** In a sense it is one — a status of the stay. Permission to remain and permission to work issue under different instruments, from different offices, against different lists [[w_def]]. A valid extension over unpermitted work is precisely the offence the penalty section describes: stay paper cannot pull work back into legality.\n\n**\"Not working\" is a real position, not a default setting.** If no activity inside the section 5 definition happens at all, none of the permit machinery below is needed [[w_marriage_no_right]] — and what that choice costs or saves is a question for the employer route's own page, not this one.",
+          "heading_th": "อยู่ต่อได้ ไม่ได้แปลว่าทำงานได้",
+          "body_th": "**การอยู่ต่อตามฐานคู่สมรสคือใบอนุญาตให้อยู่ในราชอาณาจักรต่อไปเท่านั้น — ไม่มีสิทธิ์ทำงานแฝงอยู่แม้แต่น้อย** [[w_marriage_no_right]] (ตรวจสอบแล้ว 2026-11-27) นี่คือเอกสารที่ถูกเข้าใจผิดมากที่สุดในพื้นที่ทั้งหมดนี้ รอยตราที่ทำให้ครัวเรือนอยู่ในไทยอย่างถูกกฎหมาย ทำให้คู่สมรสถูกกฎหมายเฉพาะที่บ้าน ไม่ใช่ที่โต๊ะทำงาน และตัวหนังสือบนตราก็เขียนไว้เช่นนั้นเอง\n\n**ความสับสนนี้พออภัยได้ เพราะการอยู่ต่ออ่านดูเหมือนสถานะ** — และมันก็ใช่ ในแง่หนึ่ง แต่เป็นสถานะของการอยู่ ไม่ใช่ของการทำงาน สิทธิ์อยู่ในกับสิทธิ์ทำงานออกภายใต้กฎหมายคนละฉบับ คนละสำนักงาน และคนละบัญชีรายการ [[w_def]] การอยู่ต่อที่ยังสมบูรณ์อยู่เหนืองานที่ไม่ได้รับอนุญาต คือความผิดพอดีตามที่หัวข้อบทลงโทษอธิบาย — เอกสารการอยู่ไม่ได้ดึงงานกลับเข้ามาในกรอบกฎหมาย\n\n**\"การไม่ทำงาน\" เป็นตำแหน่งจริง ไม่ใช่ค่าตั้งต้น** — ถ้าไม่มีกิจกรรมใดเข้านิยามมาตรา ๕ เลย กลไกใบอนุญาตทั้งหมดข้างล่างก็ไม่จำเป็น [[w_marriage_no_right]] — และการเลือกนั้นมีต้นทุนหรือข้อประหยัดอย่างไร เป็นคำถามของหน้าเส้นทางนายจ้าง ไม่ใช่หน้านี้"
+        },
+        {
+          "id": "who-may-apply",
+          "heading": "Who may ask for a permit — and who may not",
+          "kind": "prose",
+          "body": "**Not everyone can apply.** A work permit may be applied for by an alien domiciled in the Kingdom or temporarily admitted to it — but not by someone admitted as a tourist or in transit [[w_eligibility]] (verified 2026-11-27). The class of entry is the gate before every other gate: the application form itself bars the tourist and the transiting entrant, no matter what job stands behind them.\n\n**For a spouse, this usually sorts out cleanly** — a marriage-based extension is a temporary admission continued inside the Kingdom, squarely on the permitted side of the line [[w_eligibility]]. The hard cases are the improvised ones: arriving visa-exempt or on a tourist stamp, then finding an employer after arrival. The published rule does not open that door from the inside.\n\n**What is worth keeping is the sequence, not a pessimistic conclusion:** eligibility is read off the immigration record before the employment record is even looked at, so the lawful route is to hold a qualifying admission first and file afterward [[w_eligibility]].",
+          "heading_th": "ใครขอใบอนุญาตได้ และใครขอไม่ได้",
+          "body_th": "**ไม่ใช่ทุกคนที่ยื่นได้** คนต่างด้าวซึ่งมีภูมิลำเนาในราชอาณาจักร หรือได้รับอนุญาตให้เข้ามาชั่วคราว ยื่นขอใบอนุญาตทำงานได้ — แต่ไม่ใช่คนที่เข้ามาในฐานะนักท่องเที่ยวหรือคนผ่านแดน [[w_eligibility]] (ตรวจสอบแล้ว 2026-11-27) ประเภทของการเข้าเมืองคือประตูประตูก่อนประตูทั้งหมด แบบฟอร์มคำขอปิดทางของคนเข้ามาเที่ยวหรือผ่านแดนไว้ตรงนั้น ไม่ว่างานที่รออยู่ข้างหลังจะดีเพียงใด\n\n**สำหรับคู่สมรส เรื่องนี้มักจัดเรียงตัวเองได้ลงตัว** — การอยู่ต่อตามฐานคู่สมรสคือการได้รับอนุญาตให้เข้ามาชั่วคราวที่ต่ออยู่ในราชอาณาจักร อยู่ฝั่งที่อนุญาตของเส้นอย่างชัดเจน [[w_eligibility]] กรณียากคือกรณีที่ต้องการแก้หน้างาน: เข้ามาด้วยสิทธิ์ยกเว้นวีซ่าหรือตราท่องเที่ยว แล้วค่อยหานายจ้างภายหลัง — กฎที่ประกาศไว้ไม่ได้เปิดประตูนั้นจากข้างใน\n\n**สิ่งที่ควรจำคือลำดับ ไม่ใช่ข้อสรุปในเชิงท้อแท้:** คุณสมบัติถูกอ่านจากทะเบียนคนเข้าเมืองก่อนจะดูทะเบียนงานด้วยซ้ำ เส้นทางที่ถูกกฎหมายคือการถือการเข้าเมืองที่มีคุณสมบัติก่อน แล้วจึงยื่นคำขอภายหลัง [[w_eligibility]]"
+        },
+        {
+          "id": "the-open-route",
+          "heading": "The route that is actually open",
+          "kind": "prose",
+          "body": "**For a Non-Immigrant in a job requiring knowledge or skill, the published route is section 59 of the Emergency Decree, form บต.25, filed by the employer** [[w_form]] (verified 2026-11-27). The direction of the filing matters as much as the form number: the employing side submits — which is why this guide keeps pointing back to a qualifying Thai employer.\n\n**The other half of the question runs the other way — not whether you may apply, but whether the job may be done at all.** Certain occupations are closed to foreigners outright by ministerial list [[w_prohibited]] (verified 2026-11-27). Because list folklore routinely gets it wrong, say it plainly: on the 39-item list as published, programming and software development are not prohibited [[w_prohibited]].\n\n**The corridor a spouse can actually walk lies between those two texts:** a knowledge-or-skill job off the prohibited list, held by someone on a non-tourist admission, with an employer willing to file บต.25 [[w_form]] [[w_prohibited]]. The corpus also holds specialised alternatives — the long-term resident and BOI-promoted channels — but each has its own conditions and pages, and none changes what the section 59 route requires of a marriage-based stay.",
+          "heading_th": "เส้นทางที่เปิดอยู่จริง",
+          "body_th": "**สำหรับวีซ่าประเภทคนอยู่ชั่วคราว (Non-Immigrant) ในงานที่ต้องใช้ความรู้หรือทักษะ เส้นทางที่ประกาศไว้คือมาตรา ๕๙ แห่งพระราชกำหนดฯ แบบฟอร์ม บต.25 และผู้ยื่นคือนายจ้าง** [[w_form]] (ตรวจสอบแล้ว 2026-11-27) ทิศทางการยื่นสำคัญพอ ๆ กับเลขฟอร์ม ฝั่งที่จ้างเป็นคนยื่น — นั่นคือเหตุผลที่คู่มือนี้ชี้กลับไปที่นายจ้างไทยที่มีคุณสมบัติซ้ำแล้วซ้ำอีก\n\n**อีกครึ่งของคำถามวิ่งสวนทาง — ไม่ใช่คุณขอได้ไหม แต่งานนั้นทำได้หรือไม่** สาขาอาชีพจำนวนหนึ่งปิดสนิทสำหรับคนต่างด้าวตามบัญชีประกาศกระทรวง [[w_prohibited]] (ตรวจสอบแล้ว 2026-11-27) เพราะคำเล่าต่อมักจำผิด จึงขอพูดตรง ๆ: ในบัญชี ๓๙ รายการตามที่ประกาศ งานโปรแกรมมิงและพัฒนาซอฟต์แวร์ไม่ได้อยู่ในรายการห้าม [[w_prohibited]]\n\n**ทางเดินที่คู่สมรสเดินได้จริงอยู่ระหว่างข้อความสองชิ้นนี้:** งานที่ใช้ความรู้หรือทักษะซึ่งไม่อยู่ในบัญชีห้าม ถือโดยคนที่ไม่ได้เข้ามาในฐานะนักท่องเที่ยว และมีนายจ้างที่ยินดียื่น บต.25 [[w_form]] [[w_prohibited]] ฐานข้อมูลนี้เก็บทางเลือกเฉพาะทางไว้ด้วย — ช่องผู้พำนักอาศัยระยะยาว (LTR) และช่องได้รับส่งเสริมจากสำนักงานคณะกรรมการส่งเสริมการลงทุน — แต่แต่ละช่องมีเงื่อนไขและหน้าของตัวเอง และไม่มีช่องไหนเปลี่ยนสิ่งที่เส้นทางมาตรา ๕๙ เรียกจากคนที่อยู่ด้วยวีซ่าตามคู่สมรส"
+        },
+        {
+          "id": "the-shape-of-a-permit",
+          "heading": "What the permit itself covers",
+          "kind": "prose",
+          "body": "**A permit is not a general licence to be employed anywhere. It names three things — the occupation, the employer, and the place — and working beyond any one of them is a separate offence in itself** [[w_scope]] (verified 2026-11-27). Changing job, changing the nature of the work, or changing location each has to run through the registrar before it is lawful, not after.\n\n**This is where permit-holders most often talk themselves into believing they are compliant.** A permit valid for last year's role, last year's office, or last year's employer is exactly what the scope rule treats as expired along with those facts [[w_scope]]. What you actually do and what you were authorised to do must describe the same job on the day the work happens.\n\n**The same three-part shape is why the file must be kept after every change:** the permission the next application is counted against is the permission as scoped — and nothing earned outside it [[w_scope]].",
+          "heading_th": "ใบอนุญาตผูกไว้กับอะไร",
+          "body_th": "**ใบอนุญาตไม่ใช่ตั๋วทั่วไปที่จะทำงานกับใคร ที่ไหนก็ได้ มันระบุสามสิ่ง — ตำแหน่งงาน นายจ้าง และสถานที่ — และการทำงานเกินกว่าข้อใดข้อหนึ่งคือความผิดอีกข้อหนึ่งแยกต่างหาก** [[w_scope]] (ตรวจสอบแล้ว 2026-11-27) เปลี่ยนงาน เปลี่ยนลักษณะงาน หรือเปลี่ยนสถานที่ แต่ละเรื่องต้องต่อนายทะเบียนก่อนจึงจะถูกต้อง ไม่ใช่ทำก่อนแล้วค่อยแก้\n\n**ตรงนี้เองที่คนถือใบอนุญาตมักปลอบใจตัวเองว่าถูกต้องอยู่แล้ว** ใบอนุญาตที่สมบูรณ์สำหรับตำแหน่ง สำนักงาน หรือนายจ้างเมื่อปีก่อน คือวัตถุพอดีที่กฎเรื่องขอบเขตถือว่าหมดอายุไปพร้อมข้อเท็จจริงเหล่านั้น [[w_scope]] บันทึกว่าจริง ๆ คุณทำอะไร กับบันทึกว่าคุณได้รับอนุญาตให้ทำอะไร ต้องบรรยายงานเดียวกัน ในวันที่งานนั้นเกิดขึ้น\n\n**รูปสามส่วนเดียวกันนี้คือเหตุผลที่ควรเก็บเอกสารไว้ทุกครั้งที่มีการเปลี่ยนแปลง:** สิทธิ์ที่ถูกนับไว้ในคำขอครั้งถัดไปคือสิทธิ์ตามขอบเขตที่ระบุไว้ — และไม่มีสิ่งใดที่ทำนอกขอบเขตนั้นถูกนับด้วย [[w_scope]]"
+        },
+        {
+          "id": "what-wrong-steps-cost",
+          "heading": "What each wrong step costs",
+          "kind": "prose",
+          "body": "**Working without a permit: a fine of THB 5,000–50,000 and removal from the Kingdom** [[w_pen_alien]] (verified 2026-11-27). Remember that the activity test at the top of this guide is what makes an unpaid or foreign-paid arrangement capable of triggering this — and removal is not a fine that can simply be paid and forgotten.\n\n**The employing side carries the heavier column, and the arithmetic is per head.** THB 10,000–100,000 per unpermitted foreigner; on repetition, imprisonment of up to one year or a fine of THB 50,000–200,000 per person, plus a bar on hiring foreigners for three years [[w_pen_employer]] (verified 2026-11-27). A company with two undocumented spouses is not looking at one penalty.\n\n**False paper stands independently of both: it is a second offence.** A false statement or a false document in a permit, extension or status file is a criminal offence on its own footing, whatever the underlying immigration status would have been [[w_false]] (verified 2026-11-27). A tidy paper trail that is not true is not the cheap option.",
+          "heading_th": "แต่ละก้าวที่พลาดมีราคาเพียงใด",
+          "body_th": "**ทำงานโดยไม่มีใบอนุญาต: ปรับ ๕,๐๐๐–๕๐,๐๐๐ บาท และถูกส่งออกนอกราชอาณาจักร** [[w_pen_alien]] (ตรวจสอบแล้ว 2026-11-27) จำไว้ว่าการทดสอบด้วยตัวกิจกรรมที่ต้นคู่มือนี้เอง คือสิ่งที่ทำให้งานที่ไม่ได้จ่ายเงินเดือน หรือจ่ายเงินจากต่างประเทศ เข้าเงื่อนไขที่จะถูกลงโทษข้อนี้ได้ — และการถูกส่งออกไม่ใช่ค่าปรับที่จ่ายแล้วจบ\n\n**ฝั่งผู้จ้างมีตัวเลขที่หนักกว่า และคำนวณต่อหัว** ๑๐,๐๐๐–๑๐๐,๐๐๐ บาท ต่อคนต่างด้าวหนึ่งคนที่ทำงานโดยไม่มีใบอนุญาต ถ้าทำซ้ำอีก ระวางโทษจำคุกไม่เกินหนึ่งปี หรือปรับ ๕๐,๐๐๐–๒๐๐,๐๐๐ บาทต่อคน พร้อมห้ามจ้างคนต่างด้าวอีกสามปี [[w_pen_employer]] (ตรวจสอบแล้ว 2026-11-27) บริษัทที่มีคู่สมรสไม่ได้ใบอนุญาตสองคนไม่ได้เจอบทลงโทษเดียว\n\n**เอกสารเท็จยืนแยกจากทั้งสองข้อ: มันคือความผิดข้อที่สอง** คำเท็จหรือเอกสารเท็จในแฟ้มใบอนุญาต การอยู่ต่อ หรือสถานะใด ๆ เป็นความผิดทางอาญาด้วยตัวเอง ไม่ว่าสถานะเบื้องหลังจะเป็นอย่างไร [[w_false]] (ตรวจสอบแล้ว 2026-11-27) แฟ้มที่เรียบร้อยแต่ไม่เป็นความจริงไม่ใช่ทางเลือกที่ถูกกว่า"
+        },
+        {
+          "id": "before-you-file",
+          "heading": "Before you file",
+          "kind": "checklist",
+          "body": "- [[w_eligibility]] — **check the admission class first:** domiciled or temporarily admitted applies; tourist or transit entry does not (verified 2026-11-27)\n- [[w_form]] — **the employer files** the บต.25 under section 59 for a knowledge-or-skill job; the filing side is part of the design, not a convenience (verified 2026-11-27)\n- [[w_prohibited]] — **check the occupation against the prohibited list;** programming and software development are not on it, folklore aside (verified 2026-11-27)\n- [[w_def]] — **look honestly at the activity:** self-employment, unpaid work and foreign-paid work are all inside the definition the permit answers to (verified 2026-11-28)\n- [[w_scope]] — **the permit binds this occupation, this employer, this place** — plan the change path now, so the next move goes through the registrar before it happens (verified 2026-11-27)\n- [[w_marriage_no_right]] — **nothing in the extension-of-stay file** substitutes for any of the lines above (verified 2026-11-27)\n- [[w_pen_alien]] [[w_pen_employer]] — **read the costs on both sides of the contract** before filing, while they are still avoidable (verified 2026-11-27)\n- [[w_false]] — **every date, position and salary in the file gets said once and stays;** the false-paper offence stands independently of the status it documents (verified 2026-11-27)\n\n**Three moves this week.** Read the admission class off the passport stamp — it is the gate the form checks first [[w_eligibility]] (verified 2026-11-27). Test the job title against the published prohibited list rather than against folklore [[w_prohibited]] (verified 2026-11-27). And settle the employer side before anything is filed: the filing runs through them, and the heavier penalty column is theirs [[w_form]] (verified 2026-11-27) [[w_pen_employer]] (verified 2026-11-27).",
+          "heading_th": "ก่อนยื่นคำขอ",
+          "body_th": "- [[w_eligibility]] — **เช็กประเภทการเข้าเมืองก่อน:** มีภูมิลำเนาหรือได้รับอนุญาตให้เข้ามาชั่วคราว = ยื่นได้, นักท่องเที่ยวหรือคนผ่านแดน = ไม่ได้ (ตรวจสอบแล้ว 2026-11-27)\n- [[w_form]] — **นายจ้างยื่น** บต.25 ตามมาตรา ๕๙ สำหรับงานที่ใช้ความรู้หรือทักษะ ฝั่งที่ยื่นเป็นส่วนหนึ่งของตัวบท ไม่ใช่แค่ความสะดวก (ตรวจสอบแล้ว 2026-11-27)\n- [[w_prohibited]] — **เทียบตำแหน่งงานกับบัญชีห้าม:** โปรแกรมมิงและพัฒนาซอฟต์แวร์ไม่อยู่ในบัญชี แม้คำเล่าต่อจะว่าไว้ตรงกันข้าม (ตรวจสอบแล้ว 2026-11-27)\n- [[w_def]] — **มองกิจกรรมของตัวเองตามตรง:** งานทำเอง งานไม่ได้เงิน งานที่ต่างประเทศจ่าย ทั้งหมดอยู่ในนิยามที่ใบอนุญาตเข้ามาตอบ (ตรวจสอบแล้ว 2026-11-28)\n- [[w_scope]] — **ใบอนุญาตผูกกับงานนี้ นายจ้างนี้ สถานที่นี้** — วางแผนเส้นทางเปลี่ยนตั้งแต่วันนี้ ให้ก้าวถัดไปผ่านนายทะเบียนก่อนที่มันจะเกิด (ตรวจสอบแล้ว 2026-11-27)\n- [[w_marriage_no_right]] — **ไม่มีอะไรในแฟ้มการอยู่ต่อ** ที่ทดแทนบรรทัดใดข้างบนได้ (ตรวจสอบแล้ว 2026-11-27)\n- [[w_pen_alien]] [[w_pen_employer]] — **อ่านต้นทุนทั้งสองฝั่งของสัญญาจ้าง** ก่อนยื่น ขณะที่ยังเลี่ยงได้ (ตรวจสอบแล้ว 2026-11-27)\n- [[w_false]] — **ทุกวันที่ ตำแหน่ง และเงินเดือนในแฟ้ม ถูกพูดครั้งเดียวแล้วอยู่อย่างนั้น;** ความผิดเรื่องเอกสารเท็จยืนแยกจากสถานะที่มันบันทึก (ตรวจสอบแล้ว 2026-11-27)\n\n**สามสิ่งที่ทำได้สัปดาห์นี้** อ่านประเภทการเข้าเมืองจากตราประทับในหนังสือเดินทาง — นั่นคือด่านแรกที่แบบฟอร์มตรวจ [[w_eligibility]] (ตรวจสอบแล้ว 2026-11-27) เทียบชื่อตำแหน่งงานกับบัญชีห้ามที่ประกาศไว้จริง ไม่ใช่กับคำเล่าต่อ [[w_prohibited]] (ตรวจสอบแล้ว 2026-11-27) และตกลงกับฝั่งนายจ้างก่อนยื่นทุกอย่าง: การยื่นวิ่งผ่านเขา และบทลงโทษช่องที่หนักกว่าก็เป็นของเขา [[w_form]] (ตรวจสอบแล้ว 2026-11-27) [[w_pen_employer]] (ตรวจสอบแล้ว 2026-11-27)"
+        }
+      ],
+      "title_th": "การทำงานในไทย: ใบอนุญาต นิยาม และค่าใช้จ่าย",
+      "summary_th": "เริ่มด้วยการตรวจตัวเองห้าวินาที — กิจกรรมของคุณนับเป็นงานไหม การอยู่ต่ออนุญาตให้ทำงานไหม และคุณมีสิทธิ์ยื่นไหม — ต่อด้วยนิยามของงาน เส้นทางผ่านนายจ้าง ขอบเขตของใบอนุญาต และราคาของแต่ละก้าวที่ผิดพลาด โดยตัวเลขทุกตัวอ้างอิงกับกฎที่มีวันที่ตรวจสอบกำกับ"
+    },
+    {
+      "id": "thai-tourist-visa",
+      "area": "arrive",
+      "title": "Thailand Tourist Visa (TR): What You Need and What It Costs",
+      "summary": "The tourist visa is the fallback for passports the exemption no longer covers — this page gives the five-paper document list, the 1,000-baht fee, the apply-from-outside rule and the arrival card, each number tied to its dated rule.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nothing"
+      ],
+      "sources": [
+        "s_evisa_docs",
+        "s_evisa_types",
+        "s_evisa_purpose",
+        "s_imm_fees"
+      ],
+      "sections": [
+        {
+          "id": "check-the-exemption-first",
+          "heading": "Check the exemption before you apply",
+          "kind": "prose",
+          "body": "**The tourist visa is the fallback, not the front door.** Most passports may still enter Thailand for a short visit without any visa: the visa exemption was shortened to a maximum of 30 days effective 15 September 2026, but the scheme itself was not abolished [[v_exemption_30]] (verified 2026-11-28), and visa on arrival still exists for exactly three nationalities [[v_voa]] (verified 2026-12-25). If your passport is on neither list, the tourist visa under code TR is your channel — that is where the official portal files a plain holiday application [[v_categories]].",
+          "heading_th": "ตรวจสิทธิยกเว้นวีซ่าก่อนค่อยยื่น",
+          "body_th": "**วีซ่านักท่องเที่ยวเป็นประตูสำรอง ไม่ใช่ประตูหน้า** หนังสือเดินทางส่วนใหญ่ยังเข้าไทยได้สั้น ๆ โดยไม่ต้องมีสติกเกอร์วีซ่า: การยกเว้นถูกเหลือไม่เกิน ๓๐ วัน มีผล ๑๕ กันยายน ๒๕๖๙ แต่ตัวโครงการไม่ได้ถูกยกเลิก [[v_exemption_30]] (ตรวจสอบแล้ว 2026-11-28) และวีซ่าที่ด่านเมื่อเดินทางถึงเหลืออยู่เฉพาะสามสัญชาติ [[v_voa]] (ตรวจสอบแล้ว 2026-12-25) ถ้าหนังสือเดินทางของคุณไม่อยู่ในสองบัญชีนั้น วีซ่ารหัส ท่องเที่ยว ตามระบบวีซ่าอิเล็กทรอนิกส์คือช่องทางของคุณ [[v_categories]]"
+        },
+        {
+          "id": "the-document-list",
+          "heading": "The document list",
+          "kind": "checklist",
+          "body": "The portal asks a TR application for five things, a common core every mission builds on [[v_docs_tourist]] (verified 2026-12-25):\n\n- **Passport biodata page** [[v_docs_tourist]]\n- **Photograph taken within the last six months** [[v_docs_tourist]]\n- **Travel booking confirmation** [[v_docs_tourist]]\n- **Proof of accommodation in Thailand** [[v_docs_tourist]]\n- **Financial evidence of at least 20,000 baht** [[v_docs_tourist]]\n\nYour specific mission layers its own extras on top of that core when you pick it in the portal, so read the list the portal shows you before you upload anything [[v_docs_tourist]].",
+          "heading_th": "รายการเอกสาร",
+          "body_th": "ระบบขอห้าสิ่งสำหรับคำขอประเภทท่องเที่ยว ซึ่งเป็นแกนร่วมที่ทุกสถานทูตใช้ต่อเติม [[v_docs_tourist]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **หน้าข้อมูลส่วนตัวของหนังสือเดินทาง** [[v_docs_tourist]]\n- **รูปถ่ายที่ถ่ายไม่เกินหกเดือน** [[v_docs_tourist]]\n- **ยืนยันการจองการเดินทาง** [[v_docs_tourist]]\n- **หลักฐานที่พักในไทย** [[v_docs_tourist]]\n- **หลักฐานการเงินไม่ต่ำกว่า ๒๐,๐๐๐ บาท** [[v_docs_tourist]]\n\nสถานทูตที่คุณเลือกในระบบจะเพิ่มรายการเฉพาะของมันทับแกนร่วมนี้ ให้อ่านรายการที่ระบบแสดงก่อนอัปโหลดเอกสาร [[v_docs_tourist]]"
+        },
+        {
+          "id": "fee-and-channel",
+          "heading": "Fee and channel",
+          "kind": "prose",
+          "body": "**The statutory tourist fee is 1,000 baht** [[v_fees]] (verified 2026-12-25); the mission collects the local-currency equivalent and the portal adds a service charge on top [[v_fees]]. Applications run through the e-Visa system, live worldwide since 1 January 2025, and the opening notice expressly excludes applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28). Apply before you travel, not after you land.",
+          "heading_th": "ค่าธรรมเนียมและช่องทาง",
+          "body_th": "**ค่าธรรมเนียมตามกฎหมายสำหรับการท่องเที่ยวคือ ๑,๐๐๐ บาท** [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) สถานทูตเก็บเป็นสกุลเงินท้องถิ่นตามอัตรา และระบบวีซ่าอิเล็กทรอนิกส์คิดค่าบริการเพิ่ม [[v_fees]] คำร้องวิ่งผ่านระบบที่เปิดใช้ทั่วโลกตั้งแต่ ๑ มกราคม ๒๕๖๘ และประกาศเปิดระบบระบุชัดว่าไม่รับคำร้องที่ยื่นขณะอยู่ในราชอาณาจักร [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28) ยื่นก่อนเดินทาง ไม่ใช่หลังลงเครื่อง"
+        },
+        {
+          "id": "before-you-fly",
+          "heading": "Before you fly: the arrival card",
+          "kind": "prose",
+          "body": "**Every arriving foreigner files the Thailand Digital Arrival Card, free, within 72 hours before arrival** [[v_tdac]] (verified 2026-11-28). It replaces the paper TM.6 and nothing else, tourist-visa holder and visa-exempt visitor alike [[v_tdac]]. And note whose duty the next paper is: the 24-hour residence report (TM.30) falls on the householder, residence owner or hotel manager who takes you in, not on you [[v_tm30]] (verified 2026-12-25).",
+          "heading_th": "ก่อนขึ้นเครื่อง: บัตรเข้าเมือง",
+          "body_th": "**คนต่างด้าวทุกคนที่เดินทางเข้าต้องกรอกบัตรเข้าเมืองแบบอิเล็กทรอนิกส์ ฟรี ภายใน ๗๒ ชั่วโมงก่อนถึง** [[v_tdac]] (ตรวจสอบแล้ว 2026-11-28) บัตรนี้แทนแบบ ตม.๖ ฉบับกระดาษเพียงอย่างเดียว ใช้ทั้งคนถือวีซ่าท่องเที่ยวและคนเข้าแบบยกเว้น [[v_tdac]] และจดไว้ว่าเอกสารชิ้นถัดไปเป็นหน้าที่ของใคร: การแจ้งที่พักภายในยี่สิบสี่ชั่วโมง (ตม.๓๐) เป็นหน้าที่เจ้าบ้าน เจ้าของหรือผู้ครอบครองเคหสถาน หรือผู้จัดการโรงแรมที่รับคุณเข้าพัก ไม่ใช่หน้าที่ผู้เดินทาง [[v_tm30]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "what-the-stamp-is-not",
+          "heading": "What the stamp is not",
+          "kind": "prose",
+          "body": "**A tourist stay is a tourist stay.** The TR code marks the purpose the portal recorded [[v_categories]], and the work test runs separately from the visa: engaging in any occupation or business, paid from abroad or unpaid, is work under the Emergency Decree definition and needs a permit whatever your stamp says [[w_def]] (verified 2026-11-28). If the trip stretches long, the extension of stay is the standard 1,900-baht line in the fee schedule [[v_fees]] (verified 2026-12-25).",
+          "heading_th": "ตราประทับนี้คืออะไรไม่",
+          "body_th": "**การพำนักแบบท่องเที่ยวคือท่องเที่ยว** รหัสที่ระบบบันทึกไว้บอกจุดประสงค์ของคำขอ [[v_categories]] ส่วนข้อทดสอบเรื่องงานวิ่งแยกจากวีซ่า: การประกอบอาชีพหรือกิจการใด ๆ มีนายจ้างหรือไม่มี ได้เงินจากต่างประเทศหรือไม่ได้เงินล้วนเป็น \"การทำงาน\" ตามนิยามในพระราชกำหนดฯ และต้องมีใบอนุญาตไม่ว่าตราในหนังสือเดินทางจะเขียนว่าอะไร [[w_def]] (ตรวจสอบแล้ว 2026-11-28) ถ้าทริปยืดออกไป การขออยู่ต่อคือรายการ ๑,๙๐๐ บาทในตารางค่าธรรมเนียม [[v_fees]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_exemption_30]] — **check the exemption first:** 30 days, not abolished; the visa is only for passports the lists do not cover (verified 2026-11-28)\n- [[v_docs_tourist]] — **gather the five common-core papers,** then read your mission's extra list on the portal (verified 2026-12-25)\n- [[v_evisa_no_incountry]] — **apply from outside Thailand;** the channel does not open once you are in (verified 2026-11-28)\n- [[v_fees]] — **budget 1,000 baht plus the portal service charge** (verified 2026-12-25)\n- [[v_tdac]] — **file the arrival card within 72 hours before you land** (verified 2026-11-28)\n- [[w_def]] — **don't work on this stamp,** in any sense of the word work (verified 2026-11-28)\n\n**Refresh note:** the portal record behind this page was pulled 2026-12-25 and re-pulled every six months; portal requirements are the most volatile class of fact in this corpus.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_exemption_30]] — **เช็คว่ายกเว้นก่อน:** ๓๐ วัน ไม่ได้ยกเลิก วีซ่ามีไว้สำหรับบัญชีที่ระบบไม่ครอบคลุม (ตรวจสอบแล้ว 2026-11-28)\n- [[v_docs_tourist]] — **เก็บเอกสารแกนร่วมห้าชิ้น** แล้วอ่านรายการเพิ่มของสถานทูตในระบบ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_evisa_no_incountry]] — **ยื่นจากนอกประเทศไทย** ช่องทางไม่เปิดเมื่อคุณอยู่ในประเทศแล้ว (ตรวจสอบแล้ว 2026-11-28)\n- [[v_fees]] — **งบไว้ ๑,๐๐๐ บาทบวกค่าบริการระบบ** (ตรวจสอบแล้ว 2026-12-25)\n- [[v_tdac]] — **กรอกบัตรเข้าเมืองภายใน ๗๒ ชั่วโมงก่อนถึง** (ตรวจสอบแล้ว 2026-11-28)\n- [[w_def]] — **อย่าทำงานด้วยตรานี้** ในความหมายใด ๆ ของคำว่าทำงาน (ตรวจสอบแล้ว 2026-11-28)\n\n**หมายเหตุรอบตรวจสอบ:** หลักฐานของหน้านี้ดึงเมื่อ 2026-12-25 และดึงซ้ำทุกหกเดือน เงื่อนไขบนหน้าเว็บเป็นประเภทข้อเท็จจริงที่ผันผวนที่สุดในคลังนี้"
+        }
+      ],
+      "title_th": "วีซ่านักท่องเที่ยวไทย: ต้องใช้เอกสารอะไร จ่ายเท่าไหร่",
+      "summary_th": "วีซ่าท่องเที่ยวคือทางเลือกสำรองสำหรับหนังสือเดินทางที่ไม่อยู่ในบัญชายกเว้น — หน้านี้ให้รายการเอกสารห้าชิ้น ค่าธรรมเนียม ๑,๐๐๐ บาท กติกายื่นนอกประเทศ และบัตรเข้าเมืองดิจิทัล โดยทุกตัวเลขผูกกับกฎที่มีวันที่กำกับ"
+    },
+    {
+      "id": "thai-visa-exemption",
+      "area": "arrive",
+      "title": "Entering Thailand Without a Visa: The 30-Day Exemption, Explained",
+      "summary": "No visa to apply for, but real limits since September 2026 — the 30-day cap, the near-dead visa-on-arrival list, the land-entry counter and the arrival card that exemption does not waive, every claim dated.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nothing"
+      ],
+      "sources": [
+        "s_moi_exempt26",
+        "s_imm_fees",
+        "s_evisa_types"
+      ],
+      "sections": [
+        {
+          "id": "the-short-answer",
+          "heading": "The short answer",
+          "kind": "prose",
+          "body": "**This page is about not needing a visa at all — and the rules changed under it.** The 60-day visa exemption was cut to a maximum of 30 days with effect from 15 September 2026; the exemption scheme itself was not abolished, whatever English-language coverage reported [[v_exemption_30]] (verified 2026-11-28). If your passport is not on the exemption list, the tourist visa is the other road [[v_fees]] (verified 2026-12-25, tourist fee 1,000 baht).",
+          "heading_th": "คำตอบสั้น",
+          "body_th": "**หน้านี้คือเรื่องการไม่ต้องมีวีซ่า — และกติกาเปลี่ยนไปใต้เท้าแล้ว** การยกเว้นวีซ่า ๖๐ วันถูกลดเหลือไม่เกิน ๓๐ วัน มีผล ๑๕ กันยายน ๒๕๖๙ ตัวโครงการไม่ได้ถูกยกเลิก แม้ข่าวภาษาอังกฤษจำนวนมากจะรายงานแบบนั้น [[v_exemption_30]] (ตรวจสอบแล้ว 2026-11-28) ถ้าหนังสือเดินทางของคุณไม่อยู่ในบัญชายกเว้น วีซ่าท่องเที่ยวคืออีกทาง ค่าธรรมเนียม ๑,๐๐๐ บาท [[v_fees]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "visa-on-arrival-is-three-countries",
+          "heading": "Visa on arrival is now three countries wide",
+          "kind": "prose",
+          "body": "**Do not plan on getting a visa at the counter.** The same September 2026 change shrank visa on arrival to nationals of Azerbaijan, Belarus and Serbia, and repealed the previous list entirely [[v_voa]] (verified 2026-12-25). The old fifteen-day checkpoint regime is not restated in the new notification, so this corpus claims nothing about its length or fee — only that the list is now three names long [[v_voa]].",
+          "heading_th": "วีซ่าที่ด่านเหลือสามประเทศ",
+          "body_th": "**อย่าวางแผนขอวีซ่าตรงช่องตรวจ** การเปลี่ยนแปลงเดียวกันในเดือนกันยายน ๒๕๖๙ เหลือสิทธิตรวจลงตราที่ด่านเฉพาะผู้ถือหนังสือเดินทางอาเซอร์ไบจาน เบลารุส และเซอร์เบีย โดยบัญชีเดิมถูกยกเลิกทั้งผืน [[v_voa]] (ตรวจสอบแล้ว 2026-12-25) ประกาศใหม่ไม่เขียนซ้ำเรื่อง ๑๕ วันและค่าธรรมเนียมของระบบเดิม คลังนี้จึงอ้างเฉพาะว่าบัญชีเหลือสามชื่อ ไม่แตะความยาวพำนักแบบด่าน [[v_voa]]"
+        },
+        {
+          "id": "land-entries-are-counted",
+          "heading": "Land entries are counted",
+          "kind": "prose",
+          "body": "**The cheap border bounce has a counter on it.** Entries by land are capped at two per calendar year, except for arrivals from Malaysia, Brunei, Indonesia and Singapore [[v_exemption_30]] (verified 2026-11-28). Air entries are not capped this way in the retained text.",
+          "heading_th": "การเข้าทางบกมีตัวนับ",
+          "body_th": "**การออกแล้วกลับเข้าทางด่านชายแดนถูกนับ** การเข้ามาทางบกจำกัดไว้ ๒ ครั้งต่อปีปฏิทิน ยกเว้นผู้มาจากมาเลเซีย บรูไน อินโดนีเซีย และสิงคโปร์ [[v_exemption_30]] (ตรวจสอบแล้ว 2026-11-28) ข้อจำกัดนี้ไม่ปรากฏในข้อความที่เก็บไว้สำหรับการเข้าทางอากาศ"
+        },
+        {
+          "id": "what-the-exemption-still-needs",
+          "heading": "What the exemption still needs",
+          "kind": "prose",
+          "body": "Exempt does not mean paperwork-free. **Every arriving foreigner files the Thailand Digital Arrival Card, free, within 72 hours before arrival** [[v_tdac]] (verified 2026-11-28). It replaces the paper TM.6 and nothing else — it does not replace the TM.30 house-holder notification or the 90-day report, and filing it is not reporting your stay [[v_tdac]]. Those two belong to different hands, too: the TM.30 report within 24 hours of you moving in is the householder's or hotel manager's statutory duty, not the visitor's [[v_tm30]] (verified 2026-12-25), while the 90-day report is the traveller's own once the stay passes 90 days [[v_90report]] (verified 2026-12-25).",
+          "heading_th": "สิทธิยกเว้นยังต้องใช้อะไรบ้าง",
+          "body_th": "ยกเว้นวีซ่าไม่ใช่ยกเว้นเอกสาร **ผู้เดินทางเข้าทุกคนต้องกรอกบัตรเข้าเมืองแบบอิเล็กทรอนิกส์ ฟรี ภายใน ๗๒ ชั่วโมงก่อนถึง** [[v_tdac]] (ตรวจสอบแล้ว 2026-11-28) บัตรนี้แทนแบบ ตม.๖ กระดาษเพียงอย่างเดียว ไม่ได้แทนการแจ้งที่พักตามมาตรา ๓๘ หรือการรายงานตัว ๙๐ วัน และการกรอกบัตรไม่ใช่การรายงานการพำนัก [[v_tdac]] ทั้งสองเรื่องยังอยู่บนมือคนละคน: การแจ้งที่พักภายใน ๒๔ ชั่วโมงคือหน้าที่ตามกฎหมายของเจ้าบ้าน เจ้าของเคหสถาน หรือผู้จัดการโรงแรม ไม่ใช่ของผู้มาเยือน [[v_tm30]] (ตรวจสอบแล้ว 2026-12-25) ส่วนการรายงานตัวทุก ๙๐ วันเป็นหน้าที่ของผู้เดินทางเองเมื่อพำนักเกิน ๙๐ วัน [[v_90report]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "when-the-clock-runs-low",
+          "heading": "When the clock runs low",
+          "kind": "prose",
+          "body": "**Extend, or step out — and stepping out is the trickier option now.** The extension of stay is the 1,900-baht line in the fee schedule [[v_fees]] (verified 2026-12-25). Any longer horizon — retirement, study, family, business, DTV — runs through its own visa, and the e-Visa channel that issues them does not accept applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28). Plan the exit-and-apply while the 30-day clock is still ahead of you, not under it.",
+          "heading_th": "เมื่อเวลาใกล้หมด",
+          "body_th": "**ต่ออายุหรือออกมาแล้วยื่นใหม่ — และอย่างหลังเหนื่อยกว่าตอนนี้** การขออยู่ต่อคือรายการ ๑,๙๐๐ บาทในตารางค่าธรรมเนียม [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) แผนที่ไกลกว่านั้น — เกษียณ ศึกษา ครอบครัว ทำงาน หรือ DTV — ต้องใช้วีซ่าประเภทของตัวเองผ่านระบบอิเล็กทรอนิกส์ และไม่รับยื่นจากในประเทศ [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28) วางแผนออกมายื่นก่อนที่นาฬิกา ๓๐ วันจะไล่ทัน"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_exemption_30]] — **30 days, not abolished;** Bangladesh was never on the list, and the text caps the stay rather than ending the scheme (verified 2026-11-28)\n- [[v_voa]] — **checkpoint visas exist for three nationalities only** since 15 September 2026 (verified 2026-12-25)\n- [[v_exemption_30]] — **land entries: two per calendar year,** four neighbouring exceptions (verified 2026-11-28)\n- [[v_tdac]] — **file the arrival card within 72 hours before you land** — exemption waives the visa, not the card (verified 2026-11-28)\n- [[v_fees]] — **1,900 baht buys the extension request** if plans change (verified 2026-12-25)\n- [[v_evisa_no_incountry]] — **longer-stay plans start outside the country** (verified 2026-11-28)\n\n**Refresh note:** the notifications behind this page are retained gazette bytes (checked 2026-12-25); any new Ministry of Interior notification re-opens these facts.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_exemption_30]] — **๓๐ วัน ไม่ใช่ยกเลิก** บังกลาเทศไม่เคยอยู่ในบัญชี และข้อความคือเพดาน ไม่ใช่การปิดโครงการ (ตรวจสอบแล้ว 2026-11-28)\n- [[v_voa]] — **วีซ่าที่ด่านมีสามสัญชาติเท่านั้น** ตั้งแต่ ๑๕ กันยายน ๒๕๖๙ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_exemption_30]] — **เข้าทางบก ๒ ครั้งต่อปี** พร้อมข้อยกเว้นประเทศเพื่อนบ้านสี่ประเทศ (ตรวจสอบแล้ว 2026-11-28)\n- [[v_tdac]] — **กรอกบัตรก่อนถึงใน ๗๒ ชั่วโมง** — ยกเว้นวีซ่าไม่ยกเว้นบัตร (ตรวจสอบแล้ว 2026-11-28)\n- [[v_fees]] — **๑,๙๐๐ บาท สำหรับการขออยู่ต่อ** ถ้าวางแผนใหม่ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_evisa_no_incountry]] — **แผนที่พำนานเริ่มจากนอกประเทศ** (ตรวจสอบแล้ว 2026-11-28)\n\n**หมายเหตุรอบตรวจสอบ:** ประกาศที่รองรับหน้านี้คือไฟล์ราชกิจจาฯ ที่เก็บไว้ (ตรวจ 2026-12-25) และมีประกาศกระทรวงมหาดไทยฉบับใหม่ออกมาเมื่อไร ข้อเท็จจริงในหน้านี้ต้องเปิดดูใหม่"
+        }
+      ],
+      "title_th": "เข้าไทยโดยไม่ต้องขอวีซ่า: การยกเว้น ๓๐ วัน อธิบายครบ",
+      "summary_th": "ไม่ต้องยื่นวีซ่า แต่มีข้อจำกัดจริงหลังกันยายน ๒๕๖๙ — เพดาน ๓๐ วัน บัญชีวีซ่าที่ด่านที่ เหลือสามประเทศ ตัวนับการเข้าทางบก และบัตรเข้าเมืองที่ยังต้องกรอก ทุกข้ออ้างมีวันที่กำกับ"
+    },
+    {
+      "id": "thai-retirement-visa",
+      "area": "arrive",
+      "title": "Thailand Retirement Visa: O-A and O-X Requirements Compared",
+      "summary": "Two portal lanes for applicants aged 50 or older — the one-year O-A on 65,000 baht a month or 800,000 in bank, the five-plus-five O-X on 3,000,000 — with each document list quoted from the dated portal record.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nothing",
+        "r_ltr"
+      ],
+      "sources": [
+        "s_evisa_docs",
+        "s_evisa_purpose",
+        "s_imm_fees"
+      ],
+      "sections": [
+        {
+          "id": "two-lanes-one-age",
+          "heading": "Two lanes, one age line",
+          "kind": "prose",
+          "body": "**Both retirement lanes on the official portal require the applicant to be 50 or older; what you are buying is the length of stay.** The long-stay one-year class is the O-A, whose portal purpose text reads \"for foreigners aged 50 years or older… no longer than 1 year\"; the five-plus-five class is the O-X [[v_docs_retire]] (verified 2026-12-25). Both file under the portal's family-and-retirement code O [[v_categories]].",
+          "heading_th": "สองช่องทาง เส้นอายุเดียวกัน",
+          "body_th": "**ทั้งสองช่องทางผู้เกษียณบนระบบอิเล็กทรอนิกส์กำหนดอายุ ๕๐ ปีขึ้นไปเท่ากัน สิ่งที่ซื้อคือระยะเวลาพำนัก** ประเภทพำนักระยะยาวหนึ่งปีคือ โอ-เอ ซึ่งข้อความจุดประสงค์ในระบบเขียนว่าสำหรับคนต่างด้าวอายุ ๕๐ ปีขึ้นไป และพำนักได้ไม่เกินหนึ่งปี ส่วนประเภทห้าปีบวกห้าปีคือ โอ-เอ็กซ์ [[v_docs_retire]] (ตรวจสอบแล้ว 2026-12-25) ทั้งคู่ยื่นภายใต้รหัสกลุ่มครอบครัวและวัยเกษียณของระบบ [[v_categories]]"
+        },
+        {
+          "id": "the-o-a-paper-list",
+          "heading": "O-A: the one-year lane's papers",
+          "kind": "checklist",
+          "body": "The portal's O-A roster asks for [[v_docs_retire]] (verified 2026-12-25):\n\n- **Income of 65,000 baht a month, or an 800,000-baht balance** [[v_docs_retire]]\n- **A medical certificate issued within three months,** against the prohibitive-disease regulation [[v_docs_retire]]\n- **Health insurance covering at least 100,000 US dollars** [[v_docs_retire]]\n- **A criminal-clearance certificate** [[v_docs_retire]]",
+          "heading_th": "เอกสารของ โอ-เอ หนึ่งปี",
+          "body_th": "รายการที่ระบบร้องขอสำหรับ โอ-เอ คือ [[v_docs_retire]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **รายได้เดือนละ ๖๕,๐๐๐ บาท หรือเงินฝากคงเหลือ ๘๐๐,๐๐๐ บาท** [[v_docs_retire]]\n- **ใบรับรองแพทย์อายุไม่เกินสามเดือน** ตามกฎกระทรวงว่าด้วยโรคต้องห้าม [[v_docs_retire]]\n- **ประกันสุขภาพวงเงินไม่น้อยกว่า ๑๐๐,๐๐๐ ดอลลาร์สหรัฐ** [[v_docs_retire]]\n- **ใบรับรองความประพฤติ** [[v_docs_retire]]"
+        },
+        {
+          "id": "the-o-x-paper-list",
+          "heading": "O-X: the five-plus-five lane's papers",
+          "kind": "checklist",
+          "body": "The money bar jumps, and the insurance switches to a Thai issuer [[v_docs_retire]] (verified 2026-12-25):\n\n- **A 3,000,000-baht fixed deposit in Thailand, or 1,800,000 baht plus income of 1,200,000 baht a year** [[v_docs_retire]]\n- **Insurance from a Thai issuer covering 40,000 baht outpatient and 400,000 baht inpatient** [[v_docs_retire]]",
+          "heading_th": "เอกสารของ โอ-เอ็กซ์ ห้าบวกห้า",
+          "body_th": "ตัวเลขเงินกระโดดขึ้น และประกันต้องเปลี่ยนเป็นบริษัทไทย [[v_docs_retire]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **เงินฝากประจำในไทย ๓,๐๐๐,๐๐๐ บาท หรือ ๑,๘๐๐,๐๐๐ บาทคู่กับรายได้ปีละ ๑,๒๐๐,๐๐๐ บาท** [[v_docs_retire]]\n- **ประกันจากผู้ออกในไทย คุ้มครองผู้ป่วยนอก ๔๐,๐๐๐ บาทและผู้ป่วยใน ๔๐๐,๐๐๐ บาท** [[v_docs_retire]]"
+        },
+        {
+          "id": "the-ltr-pensioner-lane",
+          "heading": "The LTR pensioner lane, before you commit",
+          "kind": "prose",
+          "body": "**There is a third long-stay product for pensioners, and it is not a retirement visa.** The long-term resident programme runs five lanes, one of them for wealthy pensioners aged 50 or older on an annual pension; per-lane income tests beyond the one-million-dollar-assets line are not in the retained portal record, and each holder may register at most four dependants — spouse and children under 20 [[v_ltr_lanes]] (verified 2026-12-25). Treat the lane's existence as a pointer to check elsewhere, not as a plan this page can price.",
+          "heading_th": "ช่องทางผู้เกษียณของแอลทีอาร์ ก่อนตัดสินใจ",
+          "body_th": "**มีผลิตภัณฑ์ระยะยาวชิ้นที่สามสำหรับผู้รับบำนาญ และมันไม่ใช่ผู้สูงอายุ** โครงการผู้พำนักระยะยาวเดินห้าช่องทาง หนึ่งในนั้นคือวัยเกษียณ ๕๐ ปีขึ้นไปที่มีเงินบำนาญรายปี เกณฑ์รายได้ต่อช่องทางที่เกินกว่าเส้นทรัพย์สินหนึ่งล้านดอลลาร์สหรัฐไม่อยู่ในบันทึกที่เก็บไว้ และผู้ถือหนึ่งคนขึ้นทะเบียนผู้อยู่ติดตามได้สูงสุดสี่คน เป็นคู่สมรสและบุตรอายุต่ำกว่า ๒๐ ปี [[v_ltr_lanes]] (ตรวจสอบแล้ว 2026-12-25) ให้ถือว่าช่องทางนี้มีอยู่จริงเป็นสัญญาณให้ไปเช็คต่อ ไม่ใช่แผนที่หน้านี้คิดราคาให้ได้"
+        },
+        {
+          "id": "fee-and-channel",
+          "heading": "Fee and channel",
+          "kind": "prose",
+          "body": "**Retirement visas are non-immigrant visas: 2,000 baht single entry on the statutory schedule,** plus the portal's service charge [[v_fees]] (verified 2026-12-25). The application runs through the e-Visa channel, live worldwide since 1 January 2025, which does not accept applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28).",
+          "heading_th": "ค่าธรรมเนียมและช่องทาง",
+          "body_th": "**วีซ่าผู้เกษียณคือวีซ่าคนอยู่ชั่วคราว: ๒,๐๐๐ บาทต่อครั้งตามตารางค่าธรรมเนียมตามกฎหมาย** บวกค่าบริการของระบบ [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) คำร้องวิ่งผ่านระบบอิเล็กทรอนิกส์ที่เปิดใช้ทั่วโลกตั้งแต่ ๑ มกราคม ๒๕๖๘ ซึ่งไม่รับคำร้องที่ยื่นขณะอยู่ในราชอาณาจักร [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28)"
+        },
+        {
+          "id": "what-this-page-leaves-open",
+          "heading": "What this page leaves open",
+          "kind": "prose",
+          "body": "**The yearly paperwork after you arrive is Immigration-side and partly outside this corpus.** The retained portal record covers the application from abroad — the annual retirement extension it does not describe, so nothing here quotes its documents or its schedule [[v_docs_retire]]. Two clocks the corpus does own carry over to every long stay, though: the host's 24-hour residence report on moving in [[v_tm30]] (verified 2026-12-25) and your own 90-day address report, running every ninety days from arrival [[v_90report]] (verified 2026-12-25). Whatever you read about extensions, from any source, should carry its own date. The portal record behind this page is re-pulled every six months.",
+          "heading_th": "สิ่งที่หน้านี้เปิดค้างไว้",
+          "body_th": "**เอกสารประจำปีหลังเข้ามาแล้วอยู่กับฝ่ายตรวจคนเข้าเมือง และบางส่วนยังไม่เข้าคลังนี้** บันทึกที่เก็บไว้ครอบคลุมคำขอจากนอกประเทศเท่านั้น การอยู่ต่อรายปีหลังถึงระบบไม่ได้อธิบายไว้ ที่นี้จึงไม่อ้างเอกสารหรือตารางของมัน [[v_docs_retire]] แต่สองนาฬิกาที่คลังนี้มีอยู่จริงเดินตามทุกการพำนักระยะยาว: การแจ้งที่พักภายใน ๒๔ ชั่วโมงโดยเจ้าบ้านเมื่อย้ายเข้า [[v_tm30]] (ตรวจสอบแล้ว 2026-12-25) และการรายงานที่อยู่ทุก ๙๐ วันซึ่งเป็นหน้าที่ของคุณเองนับแต่ออกจากจุดเริ่ม [[v_90report]] (ตรวจสอบแล้ว 2026-12-25) สิ่งที่อ่านจากแหล่งไหนเกี่ยวกับการต่ออายุควรมีวันที่กำกับมาเอง บันทึกของหน้านี้ดึงซ้ำทุกหกเดือน"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_docs_retire]] — **pick the lane first:** 65,000 a month or 800,000 in bank buys one year; 3,000,000 (or 1,800,000 plus 1,200,000 a year) buys five plus five (verified 2026-12-25)\n- [[v_docs_retire]] — **insurance is a paper requirement, not an afterthought:** O-A wants 100,000 USD of cover, O-X wants a Thai issuer with 40,000/400,000 limits (verified 2026-12-25)\n- [[v_evisa_no_incountry]] — **start the file from outside Thailand** (verified 2026-11-28)\n- [[v_fees]] — **2,000 baht plus service charge** on the application [[v_fees]] (verified 2026-12-25)\n- [[v_ltr_lanes]] — **check the LTR pensioner lane before committing** to either portal class (verified 2026-12-25)\n- [[v_categories]] — **your application files under code O** in the portal's category map (verified 2026-12-25)",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_docs_retire]] — **เลือกช่องก่อนเก็บเอกสาร:** ๖๕,๐๐๐ ต่อเดือนหรือ ๘๐๐,๐๐๐ คงเหลือซื้อหนึ่งปี ๓,๐๐๐,๐๐๐ (หรือ ๑,๘๐๐,๐๐๐ บวก ๑,๒๐๐,๐๐๐ ต่อปี) ซื้อห้าบวกห้า (ตรวจสอบแล้ว 2026-12-25)\n- [[v_docs_retire]] — **ประกันคือเอกสาร ไม่ใช่ ของแถม:** โอ-เอต้องการวงเงิน ๑๐๐,๐๐๐ ดอลลาร์สหรัฐ โอ-เอ็กซ์ต้องการผู้ออกไทย ๔๐,๐๐๐/๔๐๐,๐๐๐ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_evisa_no_incountry]] — **เริ่มไฟล์จากนอกประเทศไทย** (ตรวจสอบแล้ว 2026-11-28)\n- [[v_fees]] — **๒,๐๐๐ บาทบวกค่าบริการระบบ** (ตรวจสอบแล้ว 2026-12-25)\n- [[v_ltr_lanes]] — **เช็คช่องทางผู้รับบำนาญของแอลทีอาร์** ก่อนเลือกสองประเภทข้างบน (ตรวจสอบแล้ว 2026-12-25)\n- [[v_categories]] — **คำร้องของคุณอยู่ใต้รหัสกลุ่มโอ** ในผังประเภทของระบบ (ตรวจสอบแล้ว 2026-12-25)"
+        }
+      ],
+      "title_th": "วีซ่าผู้สูงอายุไทย: เทียบ โอ-เอ กับ โอ-เอ็กซ์ ทีละเอกสาร",
+      "summary_th": "สองช่องทางบนระบบวีซ่าอิเล็กทรอนิกส์สำหรับผู้มีอายุ ๕๐ ปีขึ้นไป — โอ-เอหนึ่งปีด้วยรายได้ ๖๕,๐๐๐ บาทหรือเงินฝาก ๘๐๐,๐๐๐ และโอ-เอ็กซ์ห้าบวกห้าด้วย ๓,๐๐๐,๐๐๐ รายการเอกสารทุกบรรทัดอ้างจากบันทึกที่มีวันที่"
+    },
+    {
+      "id": "thai-education-visa",
+      "area": "arrive",
+      "title": "Thailand Education (ED) Visa: Which Code, Which Documents",
+      "summary": "The portal splits study into five education codes and each one carries its own paper trail — this page maps the codes, lists the enrollment, money and ministry documents, and names what the record does not answer.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nothing"
+      ],
+      "sources": [
+        "s_evisa_docs",
+        "s_evisa_purpose",
+        "s_imm_fees"
+      ],
+      "sections": [
+        {
+          "id": "which-ed-code-is-yours",
+          "heading": "Which ED code is yours",
+          "kind": "prose",
+          "body": "**The portal files every study application under the education code ED, and splits it into five lanes: the lane decides your paperwork.** ED1 covers school study and short courses, ED2 vocational or sub-degree study, ED3 internships, exchanges and workshops, ED4 dharma and religious study, and ED PLUS degree-level study and above [[v_docs_ed]] (verified 2026-12-25) [[v_categories]].",
+          "heading_th": "รหัสไหนคือของคุณ",
+          "body_th": "**ระบบจัดคำร้องศึกษาทุกรายการไว้ใต้รหัสกลุ่มศึกษา และแยกเป็นห้าช่องทาง ซึ่งช่องทางเป็นตัวกำหนดเอกสาร** ระดับโรงเรียนและหลักสูตรระยะสั้นคือหนึ่ง อาชีวะหรือประกาศนียบัตรต่ำกว่าปริญญาตรีคือสอง ฝึกงาน แลกเปลี่ยน และเวิร์กช็อปคือสาม การศึกษาทางธรรมคือสี่ และระดับปริญญาตรีขึ้นไปคือช่องทางแยกอีกชั้น [[v_docs_ed]] (ตรวจสอบแล้ว 2026-12-25) [[v_categories]]"
+        },
+        {
+          "id": "the-common-paper-list",
+          "heading": "The common paper list",
+          "kind": "checklist",
+          "body": "Whatever the lane, the portal's education rosters share this spine [[v_docs_ed]] (verified 2026-12-25):\n\n- **An enrollment or acceptance letter signed by an authorised person, plus that person's ID copy** [[v_docs_ed]]\n- **Financial evidence covering tuition and living costs** [[v_docs_ed]]\n- **For school study: the education-ministry or international-school letter** [[v_docs_ed]]\n- **Passport page and photograph** [[v_docs_ed]]",
+          "heading_th": "รายการเอกสารแกนร่วม",
+          "body_th": "ไม่ว่าช่องทางไหน บันทึกของระบบใช้แกนเดียวกันนี้ [[v_docs_ed]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **หนังสือตอบรับหรือรับเข้าศึกษาที่ผู้มีอำนาจลงนาม พร้อมสำเนาบัตรประจำตัวของผู้ลงนาม** [[v_docs_ed]]\n- **หลักฐานการเงินที่ครอบคลุมทั้งค่าเล่าเรียนและค่าครองชีพ** [[v_docs_ed]]\n- **สายโรงเรียน: หนังสือจากหน่วยงานสังกัดกระทรวงศึกษาธิการหรือโรงเรียนนานาชาติ** [[v_docs_ed]]\n- **หน้าหนังสือเดินทางและรูปถ่าย** [[v_docs_ed]]"
+        },
+        {
+          "id": "the-ed-plus-lane",
+          "heading": "The ED PLUS lane",
+          "kind": "prose",
+          "body": "**Degree students file in a lane of their own.** The portal carries the purpose \"To study (Bachelor's degree or higher) (ED PLUS)\" beside the older ED4 degree code, and the enrollment-letter-plus-financial-evidence shape is the same [[v_docs_ed]] (verified 2026-12-25). If your university offers an ED PLUS designation, use it; the difference lives in the portal's lists, not in what you gather.",
+          "heading_th": "ช่องทางปริญญาตรีขึ้นไป",
+          "body_th": "**นักศึกษาปริญญามีช่องทางของตัวเอง** ระบบมีจุดประสงค์ \"ศึกษาต่อระดับปริญญาตรีขึ้นไป\" ในชื่อช่องทางที่ระบบเรียกว่า อีดี-พลัส ขนานกับรหัสปริญญาแบบเดิม และรูปทรงเอกสารยังเหมือนเดิม คือหนังสือตอบรับจากผู้มีอำนาจบวกหลักฐานการเงิน [[v_docs_ed]] (ตรวจสอบแล้ว 2026-12-25) ถ้ามหาวิทยาลัยระบุช่องทางนี้ให้เลือกตาม มันต่างกันในรายการของระบบ ไม่ต่างในสิ่งที่คุณต้องเตรียม"
+        },
+        {
+          "id": "fee-and-channel",
+          "heading": "Fee and channel",
+          "kind": "prose",
+          "body": "**Education visas are non-immigrant: 2,000 baht single entry on the statutory schedule,** plus the portal's service charge [[v_fees]] (verified 2026-12-25). Applications run through the e-Visa channel — live worldwide since 1 January 2025, and it does not accept applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28). You arrive on the visa; the school-year clock starts after.",
+          "heading_th": "ค่าธรรมเนียมและช่องทาง",
+          "body_th": "**วีซ่านักเรียนคือกลุ่มคนอยู่ชั่วคราว: ๒,๐๐๐ บาทต่อครั้งตามตารางค่าธรรมเนียมตามกฎหมาย** บวกค่าบริการของระบบ [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) คำร้องวิ่งผ่านระบบอิเล็กทรอนิกส์ที่เปิดใช้ทั่วโลกตั้งแต่ ๑ มกราคม ๒๕๖๘ และไม่รับคำร้องที่ยื่นขณะอยู่ในราชอาณาจักร [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28) เข้ามาด้วยวีซ่าแล้ว นาฬิกาปีการศึกษาถึงเริ่มเดิน"
+        },
+        {
+          "id": "what-the-record-does-not-say",
+          "heading": "What the record does not say",
+          "kind": "prose",
+          "body": "**The retained portal record gives no length of stay per education code and no extension roster.** The study-extension paperwork sits Immigration-side and is not yet in this corpus, so this page prints nothing about how long a student stay runs or what its renewals cost [[v_docs_ed]] (verified 2026-12-25). The portal record here is re-pulled every six months.",
+          "heading_th": "สิ่งที่บันทึกที่มีไม่ตอบ",
+          "body_th": "**บันทึกที่เก็บไว้ไม่ระบุความยาวพำนักต่อรหัสการศึกษา และไม่มีรายการเอกสารต่ออายุ** การอยู่ต่อตามการศึกษาอยู่ฝั่งตรวจคนเข้าเมืองและยังไม่เข้าคลังนี้ หน้านี้จึงไม่พิมพ์ว่าสถานะนักเรียนเดินได้กี่ปีหรือการต่อราคาเท่าไร [[v_docs_ed]] (ตรวจสอบแล้ว 2026-12-25) ดึงบันทึกซ้ำทุกหกเดือน"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_docs_ed]] — **identify your lane first** — school, vocational, internship, dharma, or degree (ED PLUS) (verified 2026-12-25)\n- [[v_docs_ed]] — **the letter must be signed by an authorised person with their ID copy attached** — an unsigned admission email is not the document (verified 2026-12-25)\n- [[v_docs_ed]] — **financial evidence must cover tuition and living costs,** not just fees (verified 2026-12-25)\n- [[v_evisa_no_incountry]] — **apply before entry;** the channel is closed to in-country requests (verified 2026-11-28)\n- [[v_fees]] — **2,000 baht on the schedule plus service charge** (verified 2026-12-25)\n- [[v_categories]] — **your file sits under code ED** in the portal's ten-category map (verified 2026-12-25)",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_docs_ed]] — **ระบุช่องทางก่อน:** โรงเรียน อาชีวะ ฝึกงาน ธรรมศึกษา หรือปริญญา (ตรวจสอบแล้ว 2026-12-25)\n- [[v_docs_ed]] — **หนังสือตอบรับต้องลงนามโดยผู้มีอำนาจพร้อมแนบสำเนาบัตร** อีเมลตอบรับไม่เซ็นไม่ใช่เอกสารนี้ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_docs_ed]] — **หลักฐานการเงินต้องครอบคลุมค่าเล่าเรียนและค่าครองชีพ** ไม่ใช่ค่าเทอมอย่างเดียว (ตรวจสอบแล้ว 2026-12-25)\n- [[v_evisa_no_incountry]] — **ยื่นก่อนเข้าประเทศ** ช่องทางปิดสำหรับคำร้องจากในราชอาณาจักร (ตรวจสอบแล้ว 2026-11-28)\n- [[v_fees]] — **๒,๐๐๐ บาทตามตารางบวกค่าบริการ** (ตรวจสอบแล้ว 2026-12-25)\n- [[v_categories]] — **ไฟล์ของคุณอยู่ใต้รหัสกลุ่มศึกษา** ในผังสิบประเภทของระบบ (ตรวจสอบแล้ว 2026-12-25)"
+        }
+      ],
+      "title_th": "วีซ่าศึกษาต่อไทย (ED): เลือกรหัสไหน ใช้เอกสารอะไร",
+      "summary_th": "ระบบวีซ่าอิเล็กทรอนิกส์แยกคำร้องศึกษาออกเป็นห้ารหัสและแต่ละรหัสมีเอกสารของตัวเอง — หน้านี้แมพรหัส รายการหนังสือตอบรับ หลักฐานการเงิน และหนังสือจากหน่วยงาน พร้อมระบุชัดว่าบันทึกที่มีไม่ตอบคำถามใด"
+    },
+    {
+      "id": "thai-marriage-visa",
+      "area": "arrive",
+      "title": "Thailand Marriage Visa (Non-O): Entering on a Thai-Spouse File",
+      "summary": "The portal's family lane for staying with Thai family more than 60 days, its four-document roster, and the two different money tests — the one the embassy applies and the wider one Immigration applies to the extension.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_pr",
+        "r_company"
+      ],
+      "sources": [
+        "s_evisa_docs",
+        "s_evisa_purpose",
+        "s_imm_fees"
+      ],
+      "sections": [
+        {
+          "id": "what-the-lane-is",
+          "heading": "What the lane is",
+          "kind": "prose",
+          "body": "**The visa gets the family file started; the yearly file is a different instrument.** The portal's family lane is the purpose \"to stay with Thai family residing in Thailand, more than 60 days\", filed under the O code, and the marriage track is its O2 sub-class [[v_docs_family]] (verified 2026-12-25). The entry visa and the in-country marriage extension match on the headline money numbers but are separate filings under separate rules [[x_fin_marriage]] (verified 2026-11-28).",
+          "heading_th": "ช่องทางนี้คืออะไร",
+          "body_th": "**วีซ่าเริ่มต้นไฟล์ครอบครัว ส่วนไฟล์รายปีคือคนละเครื่องมือ** ช่องทางครอบครัวของระบบคือจุดประสงค์ \"มาอยู่ร่วมกับครอบครัวชาวไทยที่พำนักในไทยเกินหกสิบวัน\" ใต้รหัสกลุ่มโอ และเส้นทางของการสมรสคือประเภทย่อยโอสองของมัน [[v_docs_family]] (ตรวจสอบแล้ว 2026-12-25) วีซ่าขาเข้ากับการขออยู่ต่อฐานสมรสใช้ตัวเลขเงินตัวเดียวกันแต่เป็นคนละการยื่น คนละกฎ [[x_fin_marriage]] (ตรวจสอบแล้ว 2026-11-28)"
+        },
+        {
+          "id": "the-document-list",
+          "heading": "The document list",
+          "kind": "checklist",
+          "body": "The portal asks a family-lane application for [[v_docs_family]] (verified 2026-12-25):\n\n- **Applicant's passport page and photograph** [[v_docs_family]]\n- **A personal-details statement of the family in Thailand** [[v_docs_family]]\n- **The Thai-side family's ID card, passport, and stay-permit pages** [[v_docs_family]]\n- **Proof of the relationship: marriage, birth or adoption certificate** [[v_docs_family]]\n- **Financial evidence: 40,000 baht a month of income or a 400,000-baht balance** [[v_docs_family]]",
+          "heading_th": "รายการเอกสาร",
+          "body_th": "ระบบร้องขอจากคำร้องช่องทางครอบครัวดังนี้ [[v_docs_family]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **หน้าหนังสือเดินทางและรูปถ่ายของผู้ยื่น** [[v_docs_family]]\n- **แบบบันทึกข้อมูลส่วนตัวของครอบครัวในไทย** [[v_docs_family]]\n- **สำเนาบัตรประชาชน หนังสือเดินทาง และตราอนุญาตให้อยู่ต่อของฝ่ายครอบครัวไทย** [[v_docs_family]]\n- **หลักฐานความสัมพันธ์: ทะเบียนสมรส สูติบัตร หรือใบรับบุตรบุญธรรม** [[v_docs_family]]\n- **หลักฐานการเงิน: รายได้เดือนละ ๔๐,๐๐๐ บาท หรือเงินคงเหลือ ๔๐๐,๐๐๐ บาท** [[v_docs_family]]"
+        },
+        {
+          "id": "the-money-test-at-the-embassy",
+          "heading": "The money test at the embassy",
+          "kind": "prose",
+          "body": "**The portal states the test in two options: income or balance.** 40,000 baht per month, or 400,000 baht on deposit [[v_docs_family]] (verified 2026-12-25). What the mission's form shows is what the mission will check.",
+          "heading_th": "ข้อทดสอบเงินที่ฝั่งสถานทูต",
+          "body_th": "**ระบบเขียนข้อทดสอบเป็นสองตัวเลือก: รายได้ หรือเงินฝาก** เดือนละ ๔๐,๐๐๐ บาท หรือคงเหลือ ๔๐๐,๐๐๐ บาท [[v_docs_family]] (ตรวจสอบแล้ว 2026-12-25) แบบฟอร์มของสถานทูตแสดงการตรวจแบบใด สถานทูตก็จะตรวจแบบนั้น"
+        },
+        {
+          "id": "the-money-test-at-immigration",
+          "heading": "The money test at Immigration",
+          "kind": "prose",
+          "body": "**The extension-side test carries a third option the visa form does not show.** Immigration Bureau Order 12/2568 requires average income of at least 40,000 baht a month across the year, OR a Thai bank deposit of at least 400,000 baht held through the preceding two months, OR income and deposit combining to at least 400,000 for the year [[x_fin_marriage]] (verified 2026-11-28). Same headline figures, different instrument — and one boundary worth repeating where people keep tripping: the marriage-based extension is a stay right, never a work right [[w_marriage_no_right]] (verified 2026-11-27).",
+          "heading_th": "ข้อทดสอบเงินที่ฝั่งตรวจคนเข้าเมือง",
+          "body_th": "**ข้อทดสอบฝั่งการอยู่ต่อมีตัวเลือกที่สามที่แบบฟอร์มวีซ่าไม่แสดง** คำสั่งสำนักงานตรวจคนเข้าเมืองที่ ๑๒/๒๕๖๘ กำหนดรายได้เฉลี่ยไม่น้อยกว่าเดือนละ ๔๐,๐๐๐ บาทตลอดปี หรือเงินฝากในธนาคารพาณิชย์ไทยคงอยู่ตลอดสองเดือนย้อนหลังไม่น้อยกว่า ๔๐๐,๐๐๐ บาท หรือรายได้รวมกับเงินฝากคำนวณรวมกันได้ไม่น้อยกว่า ๔๐๐,๐๐๐ ต่อปี [[x_fin_marriage]] (ตรวจสอบแล้ว 2026-11-28) ตัวเลขพาดหัวเดียวกัน คนละเครื่องมือ — และขอบเขตที่ต้องพูดซ้ำในจุดที่คนสะดอกบ่อย: การอยู่ต่อฐานสมรสคือสิทธิ์พำนัก ไม่เคยเป็นสิทธิ์ทำงาน [[w_marriage_no_right]] (ตรวจสอบแล้ว 2026-11-27)"
+        },
+        {
+          "id": "fee-and-channel",
+          "heading": "Fee and channel",
+          "kind": "prose",
+          "body": "**The entry visa is a non-immigrant visa: 2,000 baht single entry on the statutory schedule;** the later extension is the 1,900-baht line [[v_fees]] (verified 2026-12-25). The application runs through the e-Visa channel, which does not accept applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28) — the family file starts from a consular post.",
+          "heading_th": "ค่าธรรมเนียมและช่องทาง",
+          "body_th": "**วีซ่าขาเข้าคือกลุ่มคนอยู่ชั่วคราว: ๒,๐๐๐ บาทต่อครั้งตามตารางตามกฎหมาย** ส่วนการอยู่ต่อภายหลังคือรายการ ๑,๙๐๐ บาท [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) คำร้องวิ่งผ่านระบบอิเล็กทรอนิกส์ซึ่งไม่รับคำร้องที่ยื่นขณะอยู่ในราชอาณาจักร [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28) — ไฟล์ครอบครัวเริ่มที่สำนักงานกงสุล"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_docs_family]] — **collect the Thai-side pages early:** ID, passport and stay-permit pages of the family come from their holders, not from you (verified 2026-12-25)\n- [[v_docs_family]] — **prove the relationship with the registered certificate,** not photographs or ceremonies (verified 2026-12-25)\n- [[x_fin_marriage]] — **read the money test for the stage you are actually at** — embassy or extension desk (verified 2026-11-28)\n- [[w_marriage_no_right]] — **plan work separately;** the extension confers none (verified 2026-11-27)\n- [[v_evisa_no_incountry]] — **the entry visa is applied for abroad** (verified 2026-11-28)\n- [[v_fees]] — **2,000 baht in, 1,900 baht to extend** [[v_fees]] (verified 2026-12-25)\n\n**Refresh note:** portal record pulled 2026-12-25, re-pulled six-monthly; Order 12/2568 has already been amended three times, so the extension test is the one to re-date before filing.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_docs_family]] — **เก็บเอกสารฝั่งไทยให้เร็ว:** บัตรประชาชน หนังสือเดินทาง และตราอยู่ต่อของครอบครัว อยู่ในมือเจ้าของไม่ใช่ของคุณ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_docs_family]] — **พิสูจน์ความสัมพันธ์ด้วยเอกสารที่จดทะเบียน** ไม่ใช่ภาพถ่ายหรืองานพิธี (ตรวจสอบแล้ว 2026-12-25)\n- [[x_fin_marriage]] — **อ่านข้อทดสอบเงินตามขั้นที่คุณอยู่จริง** สถานทูตหรือช่องต่ออายุ (ตรวจสอบแล้ว 2026-11-28)\n- [[w_marriage_no_right]] — **วางแผนเรื่องงานแยกต่างหาก** การอยู่ต่อไม่ให้สิทธิ์นั้น (ตรวจสอบแล้ว 2026-11-27)\n- [[v_evisa_no_incountry]] — **ยื่นวีซ่าขาเข้าจากนอกประเทศ** (ตรวจสอบแล้ว 2026-11-28)\n- [[v_fees]] — **ขาเข้า ๒,๐๐๐ บาท ต่ออยู่ต่อ ๑,๙๐๐ บาท** (ตรวจสอบแล้ว 2026-12-25)\n\n**หมายเหตุรอบตรวจสอบ:** บันทึกของระบบดึงเมื่อ 2026-12-25 ดึงซ้ำทุกหกเดือน คำสั่ง ๑๒/๒๕๖๘ ถูกแก้ไขแล้วสามครั้ง จึงต้องเช็ควันที่ของฝั่งต่ออายุให้ใหม่ก่อนยื่นเสมอ"
+        }
+      ],
+      "title_th": "วีซ่าตามคู่สมรสไทย (นอน-โอ): เริ่มไฟล์ครอบครัวที่สถานทูต",
+      "summary_th": "ช่องทางครอบครัวของระบบสำหรับผู้มาอยู่ร่วมกับครอบครัวชาวไทยเกินหกสิบวัน รายการเอกสารห้าชิ้น และข้อทดสอบเรื่องเงินสองฉบับที่ไม่เหมือนเสียทีเดียว — ฉบับที่สถานทูตใช้กับฉบับที่ตรวจคนเข้าเมืองใช้ตอนขออยู่ต่อ"
+    },
+    {
+      "id": "thai-business-visa",
+      "area": "arrive",
+      "title": "Thailand Non-B Visa: Meetings, Business, and Taking a Job",
+      "summary": "One portal code covers two very different stays — the business visit and employment — and the lists differ in exactly one document, the labour-side paper, with the permit run as its own separate filing.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_employer",
+        "r_company"
+      ],
+      "sources": [
+        "s_evisa_docs",
+        "s_evisa_purpose",
+        "s_imm_fees"
+      ],
+      "sections": [
+        {
+          "id": "two-stays-one-code",
+          "heading": "Two stays, one code",
+          "kind": "prose",
+          "body": "**\"Business\" on the portal answers two different questions: attending, or being employed.** Both file under the code B in the portal's ten-category map [[v_categories]] (verified 2026-12-25), but the application splits by purpose into the business-visit lane and the employment lane, and their document rosters differ in exactly one place — the labour-side paper [[v_docs_business]] (verified 2026-12-25).",
+          "heading_th": "สองการพำนัก หนึ่งรหัส",
+          "body_th": "**คำว่า \"ธุรกิจ\" บนระบบตอบคนละคำถาม: มาเข้าร่วม หรือ มาเป็นลูกจ้าง** ทั้งคู่ยื่นใต้รหัสของกลุ่มธุรกิจตามผังสิบประเภทของระบบ [[v_categories]] (ตรวจสอบแล้ว 2026-12-25) แต่คำร้องแยกตามจุดประสงค์เป็นช่องเยือนธุรกิจและช่องการทำงาน และรายการเอกสารต่างกันหนึ่งจุดคือกระดาษฝั่งแรงงาน [[v_docs_business]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "if-it-is-meetings-not-a-job",
+          "heading": "If it is meetings, not a job",
+          "kind": "prose",
+          "body": "**The business-visit lane swaps the labour paper for company correspondence.** Its roster carries letters between companies instead of any work-permit document [[v_docs_business]] (verified 2026-12-25). Mind the line, though: the visit buys the right to attend, and the work test runs separately from the visa — engaging in any occupation, paid from abroad or unpaid, is work under the Emergency Decree definition and needs a permit whatever your visa says [[w_def]] (verified 2026-11-28).",
+          "heading_th": "ถ้ามาประชุม ไม่ใช่มาทำงาน",
+          "body_th": "**ช่องเยือนธุรกิจเปลี่ยนเอกสารแรงงานเป็นหนังสือรับรองระหว่างบริษัท** รายการของช่องนี้ใช้หนังสือจากบริษัทถึงบริษัทแทนเอกสารใบอนุญาตใด ๆ [[v_docs_business]] (ตรวจสอบแล้ว 2026-12-25) แต่จงขีดเส้นให้ชัด: วีซ่าซื้อสิทธิ์เข้าร่วมเท่านั้น ส่วนข้อทดสอบเรื่องงานวิ่งแยกจากวีซ่า — การประกอบอาชีพหรือรับจ้างใด ๆ ได้เงินจากต่างประเทศหรือไม่ได้เงิน ล้วนเป็น \"การทำงาน\" ตามนิยามในพระราชกำหนดฯ และต้องมีใบอนุญาตไม่ว่าวีซ่าจะเขียนว่าอะไร [[w_def]] (ตรวจสอบแล้ว 2026-11-28)"
+        },
+        {
+          "id": "if-it-is-a-job-the-paper-list",
+          "heading": "If it is a job: the paper list",
+          "kind": "checklist",
+          "body": "The portal's employment lane (purpose \"employment\", sub-class B1) asks for [[v_docs_business]] (verified 2026-12-25):\n\n- **Passport page and photograph** [[v_docs_business]]\n- **Financial evidence of at least 30,000 baht** [[v_docs_business]]\n- **The Minister of Labour's approval letter for a work-permit application, or an existing work permit** [[v_docs_business]]",
+          "heading_th": "ถ้ามาทำงาน: รายการเอกสาร",
+          "body_th": "ช่องการทำงานของระบบ (จุดประสงค์การทำงาน ประเภทย่อยบีหนึ่ง) เรียกเอกสารดังนี้ [[v_docs_business]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **หน้าหนังสือเดินทางและรูปถ่าย** [[v_docs_business]]\n- **หลักฐานการเงินไม่ต่ำกว่า ๓๐,๐๐๐ บาท** [[v_docs_business]]\n- **หนังสือเห็นชอบจากรัฐมนตรีว่าการกระทรวงแรงงานสำหรับการขอใบอนุญาตทำงาน หรือใบอนุญาตทำงานที่มีอยู่เดิม** [[v_docs_business]]"
+        },
+        {
+          "id": "the-visa-is-not-the-permit",
+          "heading": "The visa is not the permit",
+          "kind": "prose",
+          "body": "**The employment lane demands labour-side approval before you even enter — and the permit filing itself runs through the employer.** The published route is section 59 of the Emergency Decree on form บต.25, submitted by the employing side [[w_form]] (verified 2026-11-27), and a permit binds one occupation, one employer, one place [[w_scope]] (verified 2026-11-27). A Non-B in the passport settles nothing about the permit file.",
+          "heading_th": "วีซ่าไม่ใช่ใบอนุญาต",
+          "body_th": "**ช่องการทำงานเรียกเอกสารเห็นชอบฝั่งแรงงานตั้งแต่ก่อนเข้าประเทศ — และการยื่นใบอนุญาตจริงวิ่งผ่านนายจ้าง** เส้นทางที่ประกาศไว้คือมาตรา ๕๙ แห่งพระราชกำหนดฯ ใช้แบบ บต.25 และฝ่ายจ้างเป็นผู้ยื่น [[w_form]] (ตรวจสอบแล้ว 2026-11-27) ส่วนตัวใบอนุญาตผูกอาชีพเดียว นายจ้างเดียว สถานที่เดียว [[w_scope]] (ตรวจสอบแล้ว 2026-11-27) นอน-บีในหนังสือเดินทางจึงไม่ได้ตัดสินไฟล์ใบอนุญาตแม้แต่หน้าเดียว"
+        },
+        {
+          "id": "fee-and-channel",
+          "heading": "Fee and channel",
+          "kind": "prose",
+          "body": "**Non-immigrant visas cost 2,000 baht for single entry, or 5,000 for multiple entries within a year,** on the statutory schedule, plus the portal's service charge [[v_fees]] (verified 2026-12-25). Applications run through the e-Visa channel, which does not accept applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28).",
+          "heading_th": "ค่าธรรมเนียมและช่องทาง",
+          "body_th": "**กลุ่มคนอยู่ชั่วคราวคิด ๒,๐๐๐ บาทต่อครั้ง หรือ ๕,๐๐๐ บาทสำหรับใช้ได้หลายครั้งภายในหนึ่งปี** ตามตารางค่าธรรมเนียมตามกฎหมาย บวกค่าบริการของระบบ [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) คำร้องวิ่งผ่านระบบอิเล็กทรอนิกส์ซึ่งไม่รับคำร้องที่ยื่นขณะอยู่ในราชอาณาจักร [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28)"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_docs_business]] — **answer the right question first:** attending meetings or taking a job — the rosters differ in one document (verified 2026-12-25)\n- [[w_form]] — **line up the employer before anything is filed;** they submit the permit application, not you (verified 2026-11-27)\n- [[w_scope]] — **the permit will name occupation, employer and place** — plan changes around that (verified 2026-11-27)\n- [[v_fees]] — **2,000 single / 5,000 multiple-entry** on the schedule (verified 2026-12-25)\n- [[v_evisa_no_incountry]] — **apply from outside Thailand** (verified 2026-11-28)\n- [[w_def]] — **don't let a meeting visa drift into work;** the definition is wider than it feels (verified 2026-11-28)\n\n**Refresh note:** the portal rosters behind this page were pulled 2026-12-25 and re-pull every six months; the fee law moves only by new ministerial regulation.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_docs_business]] — **ตอบคำถามให้ถูกก่อน:** มาประชุมหรือมาทำงาน เพราะรายการต่างกันหนึ่งเอกสาร (ตรวจสอบแล้ว 2026-12-25)\n- [[w_form]] — **หาฝั่งนายจ้างก่อนยื่นเอกสารใด ๆ** เพราะผู้ยื่นคำขอใบอนุญาตคือฝ่ายจ้าง ไม่ใช่คุณ (ตรวจสอบแล้ว 2026-11-27)\n- [[w_scope]] — **ใบอนุญาตจะระบุอาชีพ นายจ้าง และสถานที่** วางแผนการเปลี่ยนรอบกรอบนั้น (ตรวจสอบแล้ว 2026-11-27)\n- [[v_fees]] — **๒,๐๐๐ ต่อครั้ง / ๕,๐๐๐ หลายครั้ง** ตามตาราง (ตรวจสอบแล้ว 2026-12-25)\n- [[v_evisa_no_incountry]] — **ยื่นจากนอกประเทศไทย** (ตรวจสอบแล้ว 2026-11-28)\n- [[w_def]] — **อย่าปล่อยให้ความประชุมเลื่อนเป็นงาน** นิยามกว้างกว่าที่รู้สึก (ตรวจสอบแล้ว 2026-11-28)\n\n**หมายเหตุรอบตรวจสอบ:** รายการของระบบเบื้องหลังหน้านี้ดึงเมื่อ 2026-12-25 และดึงซ้ำทุกหกเดือน ส่วนตารางค่าธรรมเนียมขยับได้ด้วยการออกกฎกระทรวงใหม่เท่านั้น"
+        }
+      ],
+      "title_th": "วีซ่าธุรกิจไทย (นอน-บี): มาประชุม หรือ มาทำงาน",
+      "summary_th": "รหัสเดียวบนระบบครอบคลุมการพำนักคนละแบบ — เยือนธุรกิจกับการเข้าทำงาน — รายการเอกสารต่างกันหนึ่งชิ้นคือเอกสารฝั่งแรงงาน และใบอนุญาตทำงานคือการยื่นแยกอีกเรื่องทั้งหมด"
+    },
+    {
+      "id": "thai-dtv-visa",
+      "area": "arrive",
+      "title": "Thailand DTV: What the 5-Year Visa Requires",
+      "summary": "The Destination Thailand Visa in one screen: five years of multiple entries at 180 days a go, the two portal strands and their documents, and the two conversion traps that trip holders up.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_dtv"
+      ],
+      "sources": [
+        "s_evisa_docs",
+        "s_evisa_purpose",
+        "s_dtv_moi",
+        "s_imm_fees"
+      ],
+      "sections": [
+        {
+          "id": "what-the-dtv-buys",
+          "heading": "What the DTV buys",
+          "kind": "prose",
+          "body": "**Five years, multiple entries, 180 days per entry plus one 180-day extension, and a 500,000-baht funds evidence — spouse and children under 20 may register as dependants.** Those are the terms of the gazetted Ministry of Interior notification under section 17, the instrument the DTV runs on [[dtv_params]] (verified 2026-11-28). Read the clock carefully: it is five years of the right to enter, not five years of continuous stay.",
+          "heading_th": "DTV ซื้ออะไรให้คุณ",
+          "body_th": "**ห้าปี เข้าออกหลายครั้ง พำนักครั้งละ ๑๘๐ วันขออยู่ต่อได้อีกหนึ่งครั้ง ๑๘๐ วัน แสดงเงินทุน ๕๐๐,๐๐๐ บาท และจดทะเบียนคู่สมรสกับบุตรอายุต่ำกว่า ๒๐ ปีเป็นผู้ติดตามได้** เงื่อนไขเหล่านี้มาจากประกาศกระทรวงมหาดไทยตามความในมาตรา ๑๗ ซึ่งเป็นเครื่องมือกฎหมายของ DTV โดยตรง [[dtv_params]] (ตรวจสอบแล้ว 2026-11-28) อ่านนาฬิกาให้แม่น: ห้าปีคือสิทธิ์เดินทางเข้าตลอดห้าปี ไม่ใช่พำนักต่อเนื่องห้าปี"
+        },
+        {
+          "id": "two-strands-one-visa",
+          "heading": "Two strands, one visa",
+          "kind": "prose",
+          "body": "**The portal admits DTV applications under three purposes and they collapse into two real doors.** The workcation strand covers the remote worker, digital nomad, foreign talent and freelancer; the Thai soft-power strand covers Muay Thai, culinary and medical activities; a third purpose registers the spouse and children under 20 [[v_docs_dtv]] (verified 2026-12-25). All of it files under the portal's single DTV category [[v_categories]] (verified 2026-12-25).",
+          "heading_th": "สองสาย หนึ่งวีซ่า",
+          "body_th": "**ระบบรับคำร้อง DTV ภายใต้สามจุดประสงค์ และยุบเหลือประตูจริงสองบาน** สายทำงานทางไกล ครอบคลุมผู้ทำงานระยะไกล ผู้ทำงานเดินทางแบบดิจิทัล ผู้มีความสามารถต่างชาติ และรับจ้างอิสระ ส่วนสายอำนาจละมุนไทยครอบคลุมมวยไทย อาหาร และพยาบาล ขณะที่จุดประสงค์ที่สามใช้ขึ้นทะเบียนคู่สมรสและบุตรอายุต่ำกว่า ๒๐ ปี [[v_docs_dtv]] (ตรวจสอบแล้ว 2026-12-25) ทั้งหมดอยู่ใต้หมวด DTV หมวดเดียวตามผังของระบบ [[v_categories]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "the-document-list",
+          "heading": "The document list",
+          "kind": "checklist",
+          "body": "From the portal's DTV rosters [[v_docs_dtv]] (verified 2026-12-25):\n\n- **Proof of permanent residence in the country you apply from** [[v_docs_dtv]]\n- **A three-month bank statement showing at least 500,000 baht, or a sponsor letter** [[v_docs_dtv]]\n- **Workcation strand: employment contract, employment certificate or professional portfolio** [[v_docs_dtv]]\n- **Soft-power strand: confirmation of participation in the activity** [[v_docs_dtv]]\n- **A criminal-clearance certificate** [[v_docs_dtv]]\n- **Dependants: proof of the relationship** [[v_docs_dtv]]",
+          "heading_th": "รายการเอกสาร",
+          "body_th": "จากรายการ DTV ของระบบ [[v_docs_dtv]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **หลักฐานถิ่นที่อยู่ถาวรในประเทศที่ใช้ยื่น** [[v_docs_dtv]]\n- **สำเนาบัญชีธนาคารสามเดือนมียอดไม่ต่ำกว่า ๕๐๐,๐๐๐ บาท หรือหนังสือรับรองการเงิน** [[v_docs_dtv]]\n- **สายทำงานทางไกล: สัญญาจ้าง หนังสือรับรองการทำงาน หรือแฟ้มผลงาน** [[v_docs_dtv]]\n- **สายอำนาจละมุนไทย: หนังสือยืนยันการเข้าร่วมกิจกรรม** [[v_docs_dtv]]\n- **ใบรับรองความประพฤติ** [[v_docs_dtv]]\n- **ผู้ติดตาม: หลักฐานความสัมพันธ์** [[v_docs_dtv]]"
+        },
+        {
+          "id": "work-and-the-conversion-trap",
+          "heading": "Work and the conversion trap",
+          "kind": "prose",
+          "body": "**A DTV does not carry Thai employment — and taking a Thai job runs the visa through a door that closes it.** The gazetted instrument expressly contemplates a DTV holder or spouse changing visa type in-country to take Thai employment, and that conversion terminates the DTV; a working spouse must move to the Non-Immigrant (work) category before filing for a permit [[dtv_params]] (verified 2026-11-28). The mirror question — converting into a DTV from inside Thailand — has no documented yes: the change-of-type mechanism is real, but no text states that a resident on another category may change INTO a DTV, and the e-Visa channel that issues the DTV does not accept applications made from inside the country [[dtv_convert]] [[v_evisa_no_incountry]] (verified 2026-11-28). Plan on exiting and applying.",
+          "heading_th": "การทำงาน กับกับดักการเปลี่ยนประเภท",
+          "body_th": "**DTV ไม่พ่วงสิทธิ์ทำงานในไทย และการรับงานไทยคือการวิ่งผ่านประตูที่ปิดตัวเอง** ประกาศที่ราชกิจจานุเบกษาตีพิมพ์เขียนไว้ชัดว่าผู้ถือ DTV หรือคู่สมรสอาจขอเปลี่ยนประเภทการตรวจลงตราในราชอาณาจักรเพื่อทำงานได้ และการเปลี่ยนนั้นเป็นอันยุติ DTV ส่วนคู่สมรสที่ต้องการทำงานต้องย้ายไปกลุ่มคนอยู่ชั่วคราว (ประเภททำงาน) ก่อนยื่นขอใบอนุญาต [[dtv_params]] (ตรวจสอบแล้ว 2026-11-28) คำถามกลับด้าน — การเปลี่ยนเป็น DTV จากภายในประเทศ — ไม่มีข้อความใดรองรับ: กลไกเปลี่ยนประเภทมีอยู่จริง แต่ไม่มีกฎระบุว่าผู้อยู่ประเภทอื่นจะเปลี่ยนเข้าเป็น DTV ได้ และระบบอิเล็กทรอนิกส์ที่ออก DTV ไม่รับคำร้องจากในราชอาณาจักร [[dtv_convert]] [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28) วางแผนออกแบบออกจากแล้วยื่นใหม่"
+        },
+        {
+          "id": "costs-clocks-and-the-other-ten-year-question",
+          "heading": "Costs, clocks, and the other long-stay question",
+          "kind": "prose",
+          "body": "**Inside the stay, the 180-day extension is the standard extension-of-stay transaction on the fee schedule** — 1,900 baht [[v_fees]] (verified 2026-12-25) — and every re-entry passes the arrival card like any other entrant [[v_tdac]] (verified 2026-11-28). If your employer is a long-established overseas company and the income is portable, the long-term resident programme is the other product in this bracket, running lanes that include remote workers for established foreign firms, with at most four dependants per holder [[v_ltr_lanes]] (verified 2026-12-25); its work-from-Thailand income bar, USD 80,000 average over two years or 40,000 with a master's degree, sits with its own rule page [[ltr_criteria]] (verified 2026-11-27).",
+          "heading_th": "ค่าธรรมเนียม นาฬิกา และคำถามระยะยาวอีกอัน",
+          "body_th": "**การอยู่ต่อ ๑๘๐ วันคือคำขออยู่ต่อมาตรฐานในตารางค่าธรรมเนียม — ๑,๙๐๐ บาท** [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) และการเดินทางเข้าทุกครั้งต้องกรอกบัตรเข้าเมืองเหมือนคนอื่น [[v_tdac]] (ตรวจสอบแล้ว 2026-11-28) ถ้านายจ้างของคุณเป็นบริษัทต่างประเทศที่ดำเนินกิจการมั่นคงและรายได้ย้ายตามได้ โครงการผู้พำนักระยะยาวคือผลิตภัณฑ์อีกตัวในกลุ่มเดียวกัน มีช่องทางครอบคลุมพนักงานทางไกลของบริษัทนอกประเทศดังกล่าว และพาผู้อยู่ติดตามได้สูงสุดสี่คนต่อผู้ถือหนึ่งคน [[v_ltr_lanes]] (ตรวจสอบแล้ว 2026-12-25) ส่วนเกณฑ์รายได้ของช่องทางทำงานจากประเทศไทย — เฉลี่ย ๘๐,๐๐๐ ดอลลาร์สหรัฐสองปี หรือ ๔๐,๐๐๐ พร้อมปริญญาโท — อยู่ในหน้ากฎของมันเอง [[ltr_criteria]] (ตรวจสอบแล้ว 2026-11-27)"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[dtv_params]] — **budget the stay as 180 + 180, renewable entries — not a continuous five years** (verified 2026-11-28)\n- [[v_docs_dtv]] — **the 500,000-baht evidence and the strand paper (contract, portfolio, or activity confirmation) decide the file** (verified 2026-12-25)\n- [[dtv_convert]] — **treat in-country conversion INTO a DTV as undocumented,** and conversion out of one into employment as terminal (verified 2026-11-28)\n- [[v_evisa_no_incountry]] — **the application starts outside Thailand** (verified 2026-11-28)\n- [[v_tdac]] — **file the arrival card before every re-entry** (verified 2026-11-28)\n- [[v_ltr_lanes]] — **read the LTR lanes before buying certainty about either product** (verified 2026-12-25)\n\n**Refresh note:** the portal rosters behind this page re-pull every six months; the stay terms sit on the gazetted notification, which moves only by new instrument.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[dtv_params]] — **นับการพำนักเป็น ๑๘๐ บวก ๑๘๐ ต่อการเข้า** ไม่ใช่ห้าปีต่อเนื่อง (ตรวจสอบแล้ว 2026-11-28)\n- [[v_docs_dtv]] — **หลักฐาน ๕๐๐,๐๐๐ บาทกับเอกสารประจำสาย (สัญญา แฟ้มผลงาน หรือหนังสือยืนยันกิจกรรม) คือตัวตัดสินไฟล์** (ตรวจสอบแล้ว 2026-12-25)\n- [[dtv_convert]] — **การเปลี่ยนเป็น DTV จากในประเทศไม่มีเอกสารรองรับ** และการเปลี่ยนออกเพื่อทำงานเป็นอันยุติ DTV (ตรวจสอบแล้ว 2026-11-28)\n- [[v_evisa_no_incountry]] — **เริ่มยื่นจากนอกประเทศไทย** (ตรวจสอบแล้ว 2026-11-28)\n- [[v_tdac]] — **กรอกบัตรก่อนเข้าทุกครั้ง** (ตรวจสอบแล้ว 2026-11-28)\n- [[v_ltr_lanes]] — **อ่านช่องทาง LTR ก่อนเชื่อมั่นในผลิตภัณฑ์ใดผลิตภัณฑ์หนึ่ง** (ตรวจสอบแล้ว 2026-12-25)\n\n**หมายเหตุรอบตรวจสอบ:** รายการของระบบเบื้องหลังหน้านี้ดึงซ้ำทุกหกเดือน ส่วนเงื่อนไขการพำนักอยู่บนประกาศที่ราชกิจจานุเบกษาตีพิมพ์ ซึ่งขยับได้ต่อเมื่อมีตราใหม่"
+        }
+      ],
+      "title_th": "วีซ่า DTV ไทย: เงื่อนไขห้าปี เอกสาร และกับดักการเปลี่ยนประเภท",
+      "summary_th": "ปลายทางหนึ่งของวีซ่าระยะยาวในหนึ่งหน้าจอ: เข้าออกหลายครั้งห้าปี พำนักครั้งละ ๑๘๐ วันบวกต่ออีก ๑๘๐ เงินแสดง ๕๐๐,๐๐๐ บาท พร้อมสองประตูย่อย และกับดักการเปลี่ยนประเภทที่คนถือ DTV สะดุดบ่อยที่สุด"
+    },
+    {
+      "id": "thailand-privilege-visa",
+      "area": "arrive",
+      "title": "Thailand Privilege Visa: Membership Tiers and the Entry Paper",
+      "summary": "The paid-membership route to a long stay — the five tiers and their prices as published, the certification letter with its ninety-day clock, and the one thing membership never buys.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nothing"
+      ],
+      "sources": [
+        "s_tp_home",
+        "s_evisa_docs",
+        "s_evisa_purpose"
+      ],
+      "sections": [
+        {
+          "id": "what-the-programme-is",
+          "heading": "What the programme is",
+          "kind": "prose",
+          "body": "**Thailand Privilege — the former Thailand Elite — sells memberships that carry a visa.** The operator's published products run from a five-year Bronze to a twenty-year, invitation-only Reserve [[v_privilege]] (verified 2026-12-25), and the portal keys the entry applications to the programme's own codes, SE and PE, inside its privilege category [[v_categories]] (verified 2026-12-25). Agents and press call the product a \"golden visa\" — that is a marketing name; the official record speaks of Privilege membership [[v_privilege]].",
+          "heading_th": "โปรแกรมนี้คืออะไร",
+          "body_th": "**บัตรไทยพริวิเลจ หรือชื่อเดิมไทยอีลีท ขายสมาชิกภาพที่มาพร้อมวีซ่า** ผลิตภัณฑ์ที่ผู้ให้บริการประกาศไว้เริ่มจากระดับบรอนซ์ห้าปีไปถึงเรเซิร์ฟยี่สิบปีเฉพาะผู้ได้รับเชิญ [[v_privilege]] (ตรวจสอบแล้ว 2026-12-25) และระบบวีซ่าอิเล็กทรอนิกส์ผูกคำร้องเข้าประเทศของโปรแกรมไว้ที่รหัสเฉพาะ คือกลุ่มพิเศษและกลุ่มเข้าพำนักระยะยาว ในหมวดพริวิเลจของผังสิบประเภท [[v_categories]] (ตรวจสอบแล้ว 2026-12-25) นายหน้าและสื่อมักเรียกผลิตภัณฑ์นี้ว่า \"โกลเดนวีซ่า\" — นั่นคือชื่อการตลาด ไม่ใช่ถ้อยคำในบันทึกทางการซึ่งพูดเรื่องสมาชิกภาพพริวิเลจเท่านั้น [[v_privilege]]"
+        },
+        {
+          "id": "the-five-tiers",
+          "heading": "The five tiers, as published",
+          "kind": "checklist",
+          "body": "From the operator's page retained 2026-12-25 [[v_privilege]] (verified 2026-12-25):\n\n- **Bronze — 650,000 baht, five years** [[v_privilege]]\n- **Gold — 900,000 baht, five years** [[v_privilege]]\n- **Platinum — 1,500,000 baht, ten years** [[v_privilege]]\n- **Diamond — 2,500,000 baht, fifteen years** [[v_privilege]]\n- **Reserve — 5,000,000 baht, twenty years, by invitation** [[v_privilege]]\n\nThe same page advertises a 750,000-baht promotion and lists pre-October-2023 packages as discontinued: these prices move, and the retained page is re-checked yearly [[v_privilege]].",
+          "heading_th": "ห้าระดับ ตามที่ประกาศ",
+          "body_th": "จากหน้าผู้ให้บริการที่เก็บไว้เมื่อ 2026-12-25 [[v_privilege]] (ตรวจสอบแล้ว 2026-12-25):\n\n- **บรอนซ์ — ๖๕๐,๐๐๐ บาท ห้าปี** [[v_privilege]]\n- **โกลด์ — ๙๐๐,๐๐๐ บาท ห้าปี** [[v_privilege]]\n- **แพลทินัม — ๑,๕๐๐,๐๐๐ บาท สิบปี** [[v_privilege]]\n- **ไดมอนด์ — ๒,๕๐๐,๐๐๐ บาท สิบห้าปี** [[v_privilege]]\n- **เรเซิร์ฟ — ๕,๐๐๐,๐๐๐ บาท ยี่สิบปี เฉพาะได้รับเชิญ** [[v_privilege]]\n\nหน้าเดียวกันนี้ยังโฆษณาส่งเสริมการขายที่ ๗๕๐,๐๐๐ บาท และระบุแพ็กเกจก่อนตุลาคม ๒๕๖๖ ว่ายุติการขายแล้ว ราคาเหล่านี้ขยับได้ และหน้าที่เก็บไว้ถูกตรวจใหม่ทุกปี [[v_privilege]]"
+        },
+        {
+          "id": "the-entry-paper",
+          "heading": "The entry paper",
+          "kind": "checklist",
+          "body": "**Membership itself is not the visa; the certification letter is.** The portal's SE and PE applications each require a certification letter issued by Thailand Privilege Card, valid only ninety days from its date of issue, beside the passport page and photograph [[v_docs_privilege]] (verified 2026-12-25).",
+          "heading_th": "เอกสารขาเข้า",
+          "body_th": "**ตัวสมาชิกภาพไม่ใช่วีซ่า หนังสือต่างหาก** คำร้องสองรหัสด้านบนของแต่ละระบบต้องแนบหนังสือรับรองความเป็นสมาชิกที่บริษัทบัตรไทยพริวิเลจออก ซึ่งใช้ได้เพียงเก้าสิบวันนับแต่วันออก ประกอบหน้าหนังสือเดินทางและรูปถ่าย [[v_docs_privilege]] (ตรวจสอบแล้ว 2026-12-25)"
+        },
+        {
+          "id": "the-ninety-day-clock",
+          "heading": "The ninety-day clock",
+          "kind": "prose",
+          "body": "**Buy, then move.** Because the certification letter expires ninety days after issue, the visa application has to follow the membership quickly — the letter, not the membership card, sets the deadline [[v_docs_privilege]] (verified 2026-12-25). Like every long-stay visa on the portal, the application runs through the e-Visa channel, which does not accept applications made from inside Thailand [[v_evisa_no_incountry]] (verified 2026-11-28).",
+          "heading_th": "นาฬิกาเก้าสิบวัน",
+          "body_th": "**ซื้อแล้วต้องเดินเร็ว** เพราะหนังสือรับรองสิ้นอายุในเก้าสิบวันนับแต่วันออก การยื่นวีซ่าต้องตามหลังการสมัครสมาชิกทันที — กำหนดเส้นตายคือหนังสือ ไม่ใช่บัตรสมาชิก [[v_docs_privilege]] (ตรวจสอบแล้ว 2026-12-25) และเช่นเดียวกับวีซาระยะยาวอื่นบนระบบ คำร้องวิ่งผ่านช่องทางอิเล็กทรอนิกส์ซึ่งไม่รับคำร้องที่ยื่นขณะอยู่ในราชอาณาจักร [[v_evisa_no_incountry]] (ตรวจสอบแล้ว 2026-11-28)"
+        },
+        {
+          "id": "what-membership-does-not-buy",
+          "heading": "What membership does not buy",
+          "kind": "prose",
+          "body": "**A stay right and services — never the right to work.** Engaging in any occupation or business, with or without an employer, paid from abroad or unpaid, is work under the Emergency Decree definition and needs a permit whatever the membership tier says [[w_def]] (verified 2026-11-28). The membership answers the immigration clock; the labour law keeps its own separate count.",
+          "heading_th": "สิ่งที่สมาชิกภาพไม่ซื้อ",
+          "body_th": "**สิทธิ์พำนักกับบริการ — แต่ไม่สิทธิ์ทำงานเด็ดขาด** การประกอบอาชีพหรือกิจการใด ๆ มีนายจ้างหรือไม่มี ได้รับเงินจากต่างประเทศหรือไม่ได้เงิน ล้วนเป็น \"การทำงาน\" ตามนิยามในพระราชกำหนดฯ และต้องมีใบอนุญาตไม่ว่าระดับสมาชิกจะเขียนไว้ว่าอย่างไร [[w_def]] (ตรวจสอบแล้ว 2026-11-28) สมาชิกภาพตอบนาฬิกาฝ่ายตรวจคนเข้าเมือง ส่วนกฎหมายแรงงานมีนาฬิกาของตัวเอง"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_privilege]] — **confirm the price the week you sign** — promotions and discontinuations live on the page (verified 2026-12-25)\n- [[v_docs_privilege]] — **time the certification letter to the application:** ninety days from issue, no more (verified 2026-12-25)\n- [[v_evisa_no_incountry]] — **apply from outside Thailand** (verified 2026-11-28)\n- [[w_def]] — **if the plan includes working, this product is not the answer to that question** (verified 2026-11-28)\n- [[v_fees]] — **consular fee schedule aside:** this route's money is the membership, and extensions stay the standard 1,900-baht transaction if ever needed (verified 2026-12-25)\n\n**Refresh note:** the operator page behind this tier list is re-checked yearly because prices move; the portal's SE/PE document list rides the six-month portal pull.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_privilege]] — **ยืนยันราคาสัปดาห์ที่คุณเซ็น** เพราะโปรโมชันและการยุติแพ็กเกจปรากฏบนหน้าผู้ให้บริการ (ตรวจสอบแล้ว 2026-12-25)\n- [[v_docs_privilege]] — **จูงเวลาหนังสือรับรองให้ชิดคำร้อง:** ใช้ได้เก้าสิบวันนับแต่วันออก ไม่มากกว่านั้น (ตรวจสอบแล้ว 2026-12-25)\n- [[v_evisa_no_incountry]] — **ยื่นจากนอกประเทศไทย** (ตรวจสอบแล้ว 2026-11-28)\n- [[w_def]] — **ถ้าแผนรวมถึงการทำงาน ผลิตภัณฑ์นี้ไม่ใช่คำตอบของคำถามนั้น** (ตรวจสอบแล้ว 2026-11-28)\n- [[v_fees]] — **ตารางค่าธรรมเนียมกงสุลคนละเรื่อง:** เงินของเส้นทางนี้คือค่าสมาชิก และการอยู่ต่อถ้าจำเป็นก็ยังเป็นรายการ ๑,๙๐๐ บาทตามตาราง (ตรวจสอบแล้ว 2026-12-25)\n\n**หมายเหตุรอบตรวจสอบ:** หน้าผู้ให้บริการเบื้องหลังบัญชีราคานี้ตรวจใหม่ทุกปีเพราะราคาขยับ ส่วนรายการเอกสารของระบบวิ่งตามรอบดึงหกเดือน"
+        }
+      ],
+      "title_th": "บัตรไทยพริวิเลจ: ระดับสมาชิก ราคา และเอกสารเข้าประเทศ",
+      "summary_th": "เส้นทางสมาชิกภาพแบบเสียเงินสู่การพำนักระยะยาว — ห้าระดับพร้อมราคาตามที่ผู้ให้บริการประกาศ หนังสือรับรองอายุเก้าสิบวัน และหนึ่งสิ่งที่สมาชิกภาพไม่ขายให้เด็ดขาด"
+    },
+    {
+      "id": "thai-stay-reporting",
+      "area": "arrive",
+      "title": "Thailand's Four Stay Clocks: TDAC, TM.30, the 90-Day Report, Re-Entry",
+      "summary": "Four filings people constantly swap — who owes which one, on what deadline, and what each miss costs — from the arrival card you file yourself to the residence report your hotel files for you.",
+      "verified": "2026-12-25",
+      "routes": [
+        "r_nothing"
+      ],
+      "sources": [
+        "s_imm_act2522"
+      ],
+      "sections": [
+        {
+          "id": "one-screen-four-clocks",
+          "heading": "One screen, four clocks",
+          "kind": "prose",
+          "body": "**Each clock fires at a different moment, and two of them are not even your duty.** The arrival card comes due before you land [[v_tdac]]; the residence report belongs to whoever houses you [[v_tm30]]; the 90-day report is yours once the stay runs long [[v_90report]]; and the re-entry permission has to exist before you leave, or the stay ends at the departure gate [[v_reentry]]. Treating them as one \"immigration paperwork\" task is where people lose days.",
+          "heading_th": "หนึ่งหน้าจอ สี่นาฬิกา",
+          "body_th": "**แต่ละเรือนเดินคนละจังหวะ และสองในสี่ไม่ใช่หน้าที่ของคุณด้วยซ้ำ** บัตรเข้าเมืองครบกำหนดก่อนลงเครื่อง [[v_tdac]] รายงานที่พักเป็นของผู้ให้คุณพำนัก [[v_tm30]] รายงาน ๙๐ วันเป็นของคุณเองเมื่อพำนักนานพอ [[v_90report]] และสิทธิ์กลับเข้ามาต้องมีอยู่ก่อนออกเดินทาง ไม่งั้นการพำนักจบที่ประตูขาออก [[v_reentry]] การเหมารวมทั้งหมดว่า \"เอกสารตม.\" คือจุดที่คนเสียวันโดยไม่รู้ตัว"
+        },
+        {
+          "id": "on-arrival-the-card",
+          "heading": "On arrival: the card",
+          "kind": "prose",
+          "body": "**The Thailand Digital Arrival Card, free, within 72 hours before arrival, every foreigner, every entry** [[v_tdac]] (verified 2026-11-28). It replaces the paper TM.6 and nothing else — filing it is not reporting your stay, and it does not touch the other three clocks on this page [[v_tdac]].",
+          "heading_th": "ก่อนถึง: บัตรเข้าเมือง",
+          "body_th": "**บัตรเข้าเมืองแบบอิเล็กทรอนิกส์ ฟรี ภายใน ๗๒ ชั่วโมงก่อนถึง ทุกคน ทุกครั้ง** [[v_tdac]] (ตรวจสอบแล้ว 2026-11-28) บัตรนี้แทนแบบ ตม.๖ กระดาษเพียงอย่างเดียว การกรอกบัตรไม่ใช่การรายงานการพำนัก และไม่แตะอีกสามนาฬิกาในหน้านี้ [[v_tdac]]"
+        },
+        {
+          "id": "on-moving-in-the-host-report",
+          "heading": "On moving in: the report your host files",
+          "kind": "prose",
+          "body": "**If you stay at a hotel, this is not your paperwork — the manager owes it.** Under section 38, the householder, the owner or possessor of the residence, or the hotel manager taking in a temporarily admitted alien must notify Immigration within 24 hours of the alien moving in; in Bangkok the report goes to the Immigration Division, elsewhere to the local immigration office or police station [[v_tm30]] (verified 2026-12-25). A miss costs the host up to 2,000 baht, and a hotel manager 2,000 to 10,000 [[v_tm30]]. The practical edge for residents: when you move into a condo or a house, the duty sits with the householder — agree in advance who files, because the fine does not land on you.",
+          "heading_th": "เมื่อย้ายเข้า: รายงานที่เจ้าบ้านเป็นผู้ยื่น",
+          "body_th": "**ถ้าคุณพักโรงแรม นี่คือเอกสารที่ไม่ใช่ของคุณ — หน้าที่ตกที่ผู้จัดการ** ตามมาตรา ๓๘ เจ้าบ้าน เจ้าของหรือผู้ครอบครองเคหสถาน หรือผู้จัดการโรงแรมที่รับคนต่างด้าวซึ่งได้รับอนุญาตให้อยู่ชั่วคราวเข้าพัก ต้องแจ้งต่อพนักงานเจ้าหน้าที่ภายใน ๒๔ ชั่วโมงนับแต่เข้าพัก ในกรุงเทพฯ แจ้งกองตรวจคนเข้าเมือง ที่อื่นแจ้งที่ทำการตรวจคนเข้าเมืองท้องที่หรือสถานีตำรวจ [[v_tm30]] (ตรวจสอบแล้ว 2026-12-25) ผู้ไม่แจ้งโดนปรับถึงสองพันบาท และผู้จัดการโรงแรมสองพันถึงหนึ่งหมื่นบาท [[v_tm30]] ประเด็นสำหรับผู้อยู่ระยะยาวในห้องเช่าหรือบ้าน: หน้าที่อยู่นายบ้านหรือเจ้าบ้าน ตกลงกันก่อนย้ายเข้าว่าใครเป็นผู้ยื่น เพราะค่าปรับไม่ตกที่ตัวคุณ"
+        },
+        {
+          "id": "every-90-days-your-report",
+          "heading": "Every 90 days: your report",
+          "kind": "prose",
+          "body": "**Once your permission to stay runs past 90 days, the address report is your own standing duty.** Section 37(5): notify Immigration of your address without delay at the ninetieth day and every 90 days after, in person or by letter, at the division or the provincial office where one exists [[v_90report]] (verified 2026-12-25). Ignoring it runs a fine up to 5,000 baht plus up to 200 baht for every day until cured [[v_90report]] — and it keeps running whatever visa or extension you hold underneath.",
+          "heading_th": "ทุก ๙๐ วัน: รายงานของคุณเอง",
+          "body_th": "**เมื่อการอนุญาตให้อยู่เดินเกิน ๙๐ วัน การรายงานที่พักคือหน้าที่ประจำตัวของคุณ** มาตรา ๓๗ (๕): แจ้งที่พักต่อพนักงานเจ้าหน้าที่โดยไม่ชักช้าเมื่อครบเก้าสิบวัน และซ้ำทุกระยะเก้าสิบวัน จะไปเองหรือส่งหนังสือก็ได้ ณ กองตรวจคนเข้าเมืองหรือที่ทำการในจังหวัดที่มี [[v_90report]] (ตรวจสอบแล้ว 2026-12-25) เพิกเฉยมีโทษปรับถึงห้าพันบาท และเพิ่มวันละไม่เกินสองร้อยบาทจนกว่าจะแก้ไขให้ถูกต้อง [[v_90report]] — และมันเดินต่อไปไม่ว่าด้านล่างจะเป็นวีซ่าหรือการอยู่ต่อประเภทใด"
+        },
+        {
+          "id": "before-you-leave-re-entry",
+          "heading": "Before you leave: re-entry",
+          "kind": "prose",
+          "body": "**Leaving ends a temporary admission the moment you depart, unless a re-entry permission was obtained beforehand** — with one, and a return not barred under section 12, the remainder of your stay survives the trip [[v_reentry]] (verified 2026-12-25). The schedule prices the permission at 1,000 baht single or 3,800 multiple [[v_fees]] (verified 2026-12-25). Two fine-print cases: if you entered visa-exempt, stepping out ends that grant outright — re-entry buys nothing, and the land-entry counter keeps counting [[v_exemption_30]] (verified 2026-11-28); and for permanent residents the stakes are status itself — leave without a re-entry permit and the residence certificate is void, while the TM.30 and 90-day duties continue across the trip [[pr_reentry]] (verified 2026-12-19).",
+          "heading_th": "ก่อนออกนอกประเทศ: รีเอนทรี",
+          "body_th": "**การอนุญาตให้อยู่ชั่วคราวสิ้นสุดทันทีที่เดินทางออก เว้นแต่จะได้รับอนุญาตให้กลับเข้ามาได้อีกก่อนออก** — ถ้ามี และกลับเข้ามาโดยไม่เข้าข่ายต้องห้ามตามมาตรา ๑๒ ระยะเวลาที่เหลืออยู่จะเดินต่อหลังการเดินทาง [[v_reentry]] (ตรวจสอบแล้ว 2026-12-25) ตารางค่าธรรมเนียมกำหนดไว้ ๑,๐๐๐ บาทต่อครั้ง หรือ ๓,๘๐๐ บาทสำหรับหลายครั้ง [[v_fees]] (ตรวจสอบแล้ว 2026-12-25) ขอย่อยสองกรณี: ถ้าเข้ามาแบบยกเว้นวีซ่า การออกคือการจบสิทธิ์นั้นทันที รีเอนทรีไม่ช่วย และตัวนับการเข้าทางบกยังนับต่อไป [[v_exemption_30]] (ตรวจสอบแล้ว 2026-11-28) ส่วนผู้ถือถิ่นที่อยู่ถาวร เดิมพันคือสถานะทั้งก้อน — ออกไปโดยไม่มีรีเอนทรีคือใบสำคัญถิ่นที่อยู่เป็นโมฆะ ขณะที่หน้าที่ ตม.๓๐ และการรายงาน ๙๐ วันยังเดินต่อระหว่างการเดินทาง [[pr_reentry]] (ตรวจสอบแล้ว 2026-12-19)"
+        },
+        {
+          "id": "the-short-list",
+          "heading": "The short list",
+          "kind": "checklist",
+          "body": "- [[v_tdac]] — **before every arrival:** the card, 72 hours, free — and nothing else it stands in for (verified 2026-11-28)\n- [[v_tm30]] — **on every move-in:** make sure the host, landlord or hotel actually filed within 24 hours — the duty and the fine are theirs (verified 2026-12-25)\n- [[v_90report]] — **every 90 days:** your own report, on the day it comes due; the daily fine punishes the gap, not the intent (verified 2026-12-25)\n- [[v_reentry]] [[v_fees]] — **before any trip abroad while a visa runs:** permission first, then depart (verified 2026-12-25)\n- [[v_exemption_30]] — **exempt entries:** exit means the grant is over, not paused (verified 2026-11-28)\n- [[pr_reentry]] — **PR holders:** no re-entry permit, no re-entry status (verified 2026-12-19)\n\n**Refresh note:** these four rest on the retained Immigration Act mirror, checked 2026-12-25; the form-level practice (online filing windows, counters) is channel detail the corpus does not yet own and gets re-checked with the portal on its six-month pull.",
+          "heading_th": "บัญชีสั้น",
+          "body_th": "- [[v_tdac]] — **ก่อนทุกการเดินทางเข้า:** บัตร ๗๒ ชั่วโมง ฟรี และไม่ใช่ตัวแทนของอะไรอื่น (ตรวจสอบแล้ว 2026-11-28)\n- [[v_tm30]] — **ทุกการย้ายเข้า:** เช็คให้แน่ว่าเจ้าบ้าน เจ้าของ หรือโรงแรมยื่นภายใน ๒๔ ชั่วโมงจริง เพราะหน้าที่และค่าปรับเป็นของเขา (ตรวจสอบแล้ว 2026-12-25)\n- [[v_90report]] — **ทุก ๙๐ วัน:** รายงานของคุณเอง ถึงวันคือยื่น โทษรายวันนับตามช่องว่าง ไม่ได้ถามเจตนา (ตรวจสอบแล้ว 2026-12-25)\n- [[v_reentry]] [[v_fees]] — **ก่อนออกนอกประเทศระหว่างการอนุญาตยังมีอายุ:** ขอสิทธิ์ก่อน แล้วค่อยเดินทาง (ตรวจสอบแล้ว 2026-12-25)\n- [[v_exemption_30]] — **คนเข้าแบบยกเว้น:** ออกคือจบ ไม่ใช่พักเวลา (ตรวจสอบแล้ว 2026-11-28)\n- [[pr_reentry]] — **ผู้ถือถาวร:** ไม่มีรีเอนทรี ไม่มีสถานะเดิมให้กลับเข้า (ตรวจสอบแล้ว 2026-12-19)\n\n**หมายเหตุรอบตรวจสอบ:** ทั้งสี่นาฬิกาตั้งอยู่บนไฟล์กฎหมายคนเข้าเมืองที่เก็บไว้ ตรวจล่าสุด 2026-12-25 ส่วนปฏิบัติระดับแบบฟอร์ม (ช่องทางออนไลน์ รอบยื่น) ยังไม่อยู่ในคลังนี้ และจะตรวจใหม่ตามรอบดึงข้อมูลระบบทุกหกเดือน"
+        }
+      ],
+      "title_th": "สี่นาฬิกาการพำนักในไทย: TDAC, ตม.๓๐, รายงาน ๙๐ วัน และรีเอนทรี",
+      "summary_th": "สี่เอกสารที่คนสับสนบ่อยที่สุด — ใครเป็นหนี้ชิ้นไหน ครบกำหนดเมื่อไร และพลาดแล้วราคาเท่าไร เริ่มจากบัตรที่คุณยื่นเองก่อนลงเครื่อง ไปจนถึงรายงานที่โรงแรมยื่นแทนคุณ"
+    }
+  ]
+}
