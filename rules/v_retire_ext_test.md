@@ -1,0 +1,24 @@
+# The annual retirement extension is Immigration Bureau Order 12/2568, annex clause ๒.๒๒: permission of up to one year at a time, for applicants aged 50 or more who show one of three money tests - income of at least 65,000 baht a month; a Thai bank deposit of at least 800,000 baht held two months before filing and three months after, drawable to a 400,000 floor; or income plus deposit together reaching 800,000 for the year, drawable to half. O-A entrants add insurance of at least 100,000 US dollars or 3,000,000 baht covering the whole stay.
+
+*การขออยู่ต่อเพื่อเกษียณอายุรายปีอยู่ภายใต้คำสั่งสำนักงานตรวจคนเข้าเมือง ที่ ๑๒/๒๕๖๘ เอกสารแนบข้อ ๒.๒๒: อนุญาตครั้งละไม่เกิน ๑ ปี ผู้ร้องต้องมีอายุตั้งแต่ ๕๐ ปีบริบูรณ์ขึ้นไป และแสดงหลักฐานการเงินข้อใดข้อหนึ่ง — เงินได้ไม่น้อยกว่าเดือนละ ๖๕,๐๐๐ บาท, หรือเงินฝากธนาคารพาณิชย์หรือสถาบันการเงินเฉพาะกิจในไทยไม่น้อยกว่า ๘๐๐,๐๐๐ บาท คงก่อนยื่นไม่น้อยกว่า ๒ เดือนและหลังได้รับอนุญาตไม่น้อยกว่า ๓ เดือน ถอนเหลือได้ไม่น้อยกว่า ๔๐๐,๐๐๐ บาท, หรือเงินได้รวมเงินฝากครบ ๘๐๐,๐๐๐ บาทนับถึงวันยื่น (ถอนเหลือกึ่งหนึ่งได้) ผู้ถือ O-A เพิ่มเงื่อนไขประกันสุขภาพวงเงินไม่น้อยกว่า ๑๐๐,๐๐๐ ดอลลาร์สหรัฐ หรือ ๓,๐๐๐,๐๐๐ บาท คุ้มครองตลอดระยะเวลาพำนัก*
+
+`v_retire_ext_test` · status **published** · confidence **high** · read **2026-12-28**
+
+**Source.** คำสั่ง ตร. 12/2568 ลง 23 ม.ค. 2568 — หลักเกณฑ์การพิจารณาอนุญาตให้อยู่ในราชอาณาจักร (temporary-stay criteria) — Immigration Bureau, Royal Thai Police (read from the Phrae Immigration official mirror) (primary). <https://phrae.immigration.go.th/wp-content/uploads/2025/04/%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%AA%E0%B8%95%E0%B8%A1.-%E0%B8%97%E0%B8%B5%E0%B9%88-12.68-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%84%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A7.pdf>
+
+Bytes retained by the project (digest: `32af4d2bf049611a7a77758067a1ef69406a9a1a458539e4ae0bc99b0a9c5a8c`); the official document is at <https://phrae.immigration.go.th/wp-content/uploads/2025/04/%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%AA%E0%B8%95%E0%B8%A1.-%E0%B8%97%E0%B8%B5%E0%B9%88-12.68-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%84%E0%B8%99%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AD%E0%B8%B2%E0%B8%93%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A7.pdf>.
+Retrieved 2026-11-28.
+
+```
+(๒) มีอายุตั้งแต่ ๕๐ ปีบริบูรณ์ขึ้นไป (๓) มีหลักฐานการมีเงินได้ไม่น้อยกว่าเดือนละ ๖๕,๐๐๐ บาท หรือ (๔) ก่อนยื่นคำขอไม่น้อยกว่า 2 เดือน และหลังจากได้รับ อนุญาตไม่น้อยกว่า 3 เดือน จะต้องมีเงินฝากคงอยู่ในบัญชีธนาคาร พาณิชย์ที่ตั้งอยู่ในประเทศไทย หรือสถาบันการเงินเฉพาะกิจที่จัดตั้ง ขึ้นตามกฎหมายเฉพาะ ไม่น้อยกว่า 800,000 บาท โดยเมื่อได้รับ อนุญาตแล้ว 3 เดือน สามารถถอนเงินฝากนั้นได้ โดยต้องมีเงิน คงเหลือในบัญชีไม่น้อยกว่า 400,000 บาท
+```
+
+> Read 2026-12-28 from the retained s_ord12.pdf text layer; numerals second-read (๖๕,๐๐๐ and ๘๐๐,๐๐๐ Thai as printed; 800,000/400,000 Arabic as printed). Whether Order 146/2569 touched clause ๒.๒๒ is not readable from the retained bytes (that order body is image-only) - current-until-checked. This closes the old v_docs_retire gap note: the annual extension test was in the corpus all along.
+
+Cited in: [Thailand Retirement Visa: O-A and O-X Requirements Compared](/guides/thai-retirement-visa/)
+
+Part of the rule corpus 0.39.0, researched 2027-01-02.
+
+Not legal advice. thairulebook is an independent reference; it is not affiliated with any Thai government agency and does not guarantee currency. Every rule states what a named, dated source says — flagged, cited, and last verified on the shown date. Official practice may differ from the text, vary by office, or involve discretion. Research results are computed readings of those sources for the answers given, not determinations about anyone’s status. Rules change: verify against the cited instrument before relying on anything here, and take decisions about your stay, work or taxes to a qualified Thai lawyer. The project accepts no liability for actions taken on this material.
+
+Licensed CC BY 4.0 — attribution: "thairulebook rule corpus", https://thairulebook.com/dataset/rules.json.

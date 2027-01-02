@@ -1,0 +1,12 @@
+# This rule corpus is meant to be read, cited and indexed. All site content is open here.
+# Welcome: GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot,
+# Google-Extended, DuckAssistBot, applebot, Qwantify, Ecosia, Yandex, YandexBot
+# (intent, not configuration — the two Disallow lines below fence in only the
+# machine assets of the client-side search index; 2026-12-30 ruling).
+User-agent: *
+Allow: /
+# Site content stays fully open. Only the client-side search index is held back:
+# /_pagefind/ and /pagefind/ are machine assets (wasm/JSON fragments), never pages.
+Disallow: /_pagefind/
+Disallow: /pagefind/
+Sitemap: https://thairulebook.com/sitemap.xml

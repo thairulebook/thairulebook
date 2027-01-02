@@ -1,0 +1,55 @@
+# Cloudflare Workers static-asset headers. First match per name wins per path.
+#
+# The privacy promise in the page copy is "this page loads only its own files — no
+# third-party requests unless you accept analytics, fonts included". CSP is what turns
+# that from a claim into an enforced property: with default-src 'none' and font-src 'self'
+# the page cannot exfiltrate a form or reach an origin on its own.
+#
+# v0.12.6 (owner ruling 2026-12-21) narrowed the promise ON PURPOSE, in the open, for the
+# Cloudflare Web Analytics beacon; v0.36.23 (owner ruling 2027-01-01) moved that beacon from
+# consent-gated to DEFAULT-ON with a one-click opt-out. Two origins are permitted here —
+# static.cloudflareinsights.com (the script) and cloudflareinsights.com (its beacon POST).
+# The CSP is unchanged by that move: it merely allows the origins the loader in
+# app/publish.js analyticsNotice already uses. The opt-out is the JavaScript (localStorage
+# trb-analytics==='off'), checkable in devtools: opt out and the network tab shows no
+# cloudflareinsights.com on the next load. What is still banned outright, in this header:
+# every ad network, every cookie-based analytics, every cross-site identifier. Cloudflare's
+# own auto_install stays OFF so this loader can honor the opt-out before any request. If a
+# future feature needs another origin, this file is where the promise narrows again.
+#
+# v0.14.0 (D-37/D-39, owner ruling 2026-12-22): the CSP moved exactly once — three grants,
+# all same-origin, for the /rules/ index's inlined Pagefind 1.6.0 core (D-39 adoption; the
+# integration contract is D-37, the spike recorded in notes/design/). The grants and why:
+#   worker-src 'self'        — pagefind spawns its index worker from /_pagefind/pagefind-worker.js.
+#   'wasm-unsafe-eval'       — the search wasm ships same-origin but, like any wasm, cannot be
+#                              validated by hash; the grant lets same-origin bytes run, nothing else.
+#   connect-src 'self' (add) — the worker fetches the index blobs from this origin. Queries never
+#                              leave the page: the index is static, built into the deploy, so a search
+#                              cannot phone anything home. No wildcard was added to any source list;
+#                              script-src 'self' stays banned, default-src 'none' and the privacy
+#                              spine above are unchanged. (Revised v0.36.16 below: 'self' was granted.)
+#
+# v0.36.16 (owner-approved UI round, 2026-12-31): the CSP moved a second time — one grant,
+#   script-src 'self' — for /vendor/alpine-csp.js, the digest-pinned @alpinejs/csp 3.17.6 the
+#   home tabs island loads with <script defer> (guides keep inlining it; the home byte cap
+#   cannot absorb 72.7 KB inline). The privacy spine is untouched: 'self' adds no off-origin
+#   request, so with no analytics consent the page still loads only its own files, exactly as
+#   the form hint promises. default-src 'none' and every other source list are unchanged.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  # clipboard-write=(self) exists for the citation copy button on the engine page;
+  # clipboard-read stays denied and no shipped page reads the clipboard at all.
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), clipboard-read=(), clipboard-write=(self)
+  Cross-Origin-Opener-Policy: same-origin
+
+# One file carries the whole corpus, so a stale copy is a factual error, not a cosmetic
+# problem. Revalidate always: the payload is a single file that compresses well, so
+# freshness costs nothing here.
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: index, follow
+
+/robots.txt
+  Cache-Control: public, max-age=3600
